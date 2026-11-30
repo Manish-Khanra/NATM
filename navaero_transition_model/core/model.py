@@ -242,20 +242,30 @@ class NATMModel(mesa.Model):
             or self.maritime_cargo_inputs is not None
             or self.maritime_passenger_inputs is not None
         ):
+            # Carbon prices are per-pathway: read the realized world's value so the
+            # model-level policy signal (summary + aggregate layer) reflects the
+            # pathway each case actually realizes, not a (now removed) common row.
+            realized_world = getattr(
+                getattr(self.scenario, "ambiguity_aware_decision", None),
+                "realized_scenario_id", None,
+            )
             aviation_carbon_price = self._aviation_scenario_value(
                 "carbon_price",
                 self.current_year,
+                scenario_id=realized_world,
                 default=None,
             )
             maritime_carbon_price = self._maritime_scenario_value(
                 "carbon_tax",
                 self.current_year,
+                scenario_id=realized_world,
                 default=None,
             )
             if maritime_carbon_price is None:
                 maritime_carbon_price = self._maritime_scenario_value(
                     "carbon_price",
                     self.current_year,
+                    scenario_id=realized_world,
                     default=None,
                 )
             carbon_candidates = [
