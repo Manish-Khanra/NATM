@@ -43,7 +43,9 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
         scenario_price = agent.scenario_value("carbon_price", year)
         if scenario_price is None:
             return float(agent.model.current_policy_signal.carbon_price)
-        return max(float(scenario_price), float(agent.model.current_policy_signal.carbon_price))
+        # Per-pathway carbon: the active decision scenario's price is authoritative
+        # (model-level carbon is the realized-world value, used only as the None fallback above).
+        return float(scenario_price)
 
     def current_mandate_share(
         self,
@@ -507,7 +509,9 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
         scenario_price = agent.scenario_value("carbon_price", year)
         if scenario_price is None:
             return float(agent.model.current_policy_signal.carbon_price)
-        return max(float(scenario_price), float(agent.model.current_policy_signal.carbon_price))
+        # Per-pathway carbon: the active decision scenario's price is authoritative
+        # (model-level carbon is the realized-world value, used only as the None fallback above).
+        return float(scenario_price)
 
     def current_mandate_share(
         self,
@@ -907,7 +911,9 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
             scenario_price = agent.scenario_value("carbon_price", year)
         if scenario_price is None:
             return float(agent.model.current_policy_signal.carbon_price)
-        return max(float(scenario_price), float(agent.model.current_policy_signal.carbon_price))
+        # Per-pathway carbon: the active decision scenario's price is authoritative
+        # (model-level carbon is the realized-world value, used only as the None fallback above).
+        return float(scenario_price)
 
     def current_biofuel_mandate(
         self,
@@ -1501,7 +1507,9 @@ class LegacyWeightedUtilityMaritimePassengerLogic(
             scenario_price = agent.scenario_value("carbon_price", year)
         if scenario_price is None:
             return float(agent.model.current_policy_signal.carbon_price)
-        return max(float(scenario_price), float(agent.model.current_policy_signal.carbon_price))
+        # Per-pathway carbon: the active decision scenario's price is authoritative
+        # (model-level carbon is the realized-world value, used only as the None fallback above).
+        return float(scenario_price)
 
     def current_biofuel_mandate(
         self,
