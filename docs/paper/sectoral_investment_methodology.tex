@@ -1,0 +1,282 @@
+% Thesis methodology, Chapter 2, Section 2.4:
+%   "Sectoral investment and technology adoption" (transport sectors).
+%
+% Standalone, compilable document for preview. To use it in the thesis, lift the
+% \section* block into Chapter 2 as \subsection{...}. The cross-references
+% eq:actor-ambiguity-set and eq:actor-worst-case-es are defined in the
+% behavioural-cases section of the thesis; in standalone compilation they
+% resolve to "??".
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,array,tabularx}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.6em}
+\setlist[itemize]{nosep,leftmargin=*}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+\section*{2.4\quad Sectoral investment and technology adoption}
+\label{sec:sectoral-investment}
+
+This section sets out the investment model that governs technology adoption
+in the transport sectors---passenger aviation, air cargo and maritime cargo.
+Each sector is represented as a population of individual assets held by
+operators. The model advances in annual steps from the base year to the end
+of the horizon; in every step it operates the existing fleet, retires and
+replaces assets that are due, adds assets where demand requires them, and
+---at each of these decisions---selects a technology for the asset by
+appraising its discounted cash flows. We first describe the fleet and its
+dynamics, then the per-candidate net-present-value (NPV) appraisal, and
+finally the decision criteria that turn those appraisals into a choice,
+where the risk-neutral and risk-averse behavioural cases enter.
+
+\paragraph{Fleet state and technology catalogue.}
+The fleet is a set of assets, each carrying a segment (for example short-,
+medium- and long-haul in aviation, or regional and deep-sea in maritime), an
+operator, the technology it currently uses, and the year its current
+technology is due for replacement, defined as its installation year plus the
+technology's economic lifetime. The initial inventory is the observed
+base-year fleet. Technologies are drawn from a sector catalogue; each entry
+specifies a capital cost, an economic lifetime $L_k$, a straight-line
+depreciation share $\delta_k$, a discount (hurdle) rate $r_k$---set to a
+uniform $7\%$ across all technologies, pathways and years---a primary and an
+optional secondary energy carrier with their specific consumption and
+emission factors, and a first year of service. A technology is
+\emph{conventional} when its carrier is the sector's fossil fuel (kerosene in
+aviation, marine diesel in maritime) with no low-carbon secondary carrier, and
+\emph{alternative} otherwise.
+
+\paragraph{Annual cycle: operation, replacement and growth.}
+Within a year, every asset not facing a decision is operated on its current
+technology, and its energy use, emissions and costs are recorded. Assets
+that face a decision (next paragraph) are re-technologised through the
+appraisal below. Finally, the fleet is sized to demand: for each segment the
+model compares the operator's allocated transport demand with the capacity
+of its current fleet and, where a shortfall remains, adds assets until the
+gap is closed, taking any exogenously planned deliveries first and choosing
+the technology of each addition through the same appraisal. Passenger
+aviation is effectively \emph{replacement-only}---demand is met by renewing a
+fleet of constant size---whereas air cargo and maritime grow modestly along
+their activity projections.
+
+\paragraph{Investment timing and the choice set.}
+An asset faces a decision in a given year when it is \emph{due}, that is when
+its replacement year has arrived, or---because early replacement is
+enabled---when the annual re-optimisation schedule reaches it and its minimum
+holding period has elapsed. At a decision the asset's choice set comprises
+\emph{continuing} its current technology, available only while its remaining
+lifetime is positive, and \emph{investing} in any eligible technology from
+the catalogue, including reinvestment in the same technology. A technology is
+eligible for an asset if it belongs to the asset's segment, can serve the
+asset's operating profile (for example the required stage length), has
+reached its first year of service, and passes the technology-,
+infrastructure- and fuel-availability conditions that apply in that year and
+pathway. An asset at the end of its lifetime can no longer continue and must
+therefore invest, so the end of life forces a decision; the minimum holding
+period, set to ten years, blocks only voluntary early switching within ten
+years of an investment and never defers an end-of-life replacement. The
+renewal schedule, the eligibility rules and the candidate menu are common to
+all behavioural cases; only the ranking of the choice set differs between
+them.
+
+\paragraph{Candidate appraisal: discounted cash flows.}
+Each candidate technology $k$ for an asset $a$, decided in year $y$ and
+evaluated under a pathway $s$, is appraised by its net present value. The
+capital cost combines the catalogue price with pathway- and year-dependent
+cost factors,
+\begin{equation}
+I_{k,s,y} \;=\; \bar{C}^{\mathrm{cap}}_{k}\,
+\bigl(1+\pi_{k,s,y}\bigr)\,\mu_{k,s,y},
+\label{eq:natm-capex}
+\end{equation}
+where $\pi$ is a dynamic price index and $\mu$ a capital-cost multiplier. The
+operating cost in a future year $y+t$ is the sum of energy, carbon and other
+operating terms,
+\begin{equation}
+C^{\mathrm{op}}_{a,k,s,t} \;=\;
+\sum_{e}\varphi_{a,k,e,\,y+t}\,p^{\mathrm{fuel}}_{e,s,y+t}
+\;+\; p^{\mathrm{CO_2}}_{s,y+t}\,\hat{E}_{a,k,s,\,y+t}
+\;+\; C^{\mathrm{oth}}_{a,k,\,y+t},
+\label{eq:natm-opcost}
+\end{equation}
+in which $\varphi_{a,k,e}$ is the asset's consumption of energy carrier $e$
+and $p^{\mathrm{fuel}}_{e,s}$ its pathway-specific delivered price, quoted
+\emph{exclusive} of any carbon charge. The carbon term prices the asset's
+\emph{chargeable} emissions
+\begin{equation}
+\hat{E}_{a,k,s,\,y+t}
+\;=\;
+\Bigl[\textstyle\sum_{e}\varphi_{a,k,e,\,y+t}\,\eta_{e}\Bigr]^{\!\star}
+\label{eq:natm-emissions}
+\end{equation}
+at the pathway carbon price $p^{\mathrm{CO_2}}_{s}$: each carrier's energy is
+multiplied by its carbon-dioxide emission factor $\eta_e$ and summed, and the
+bracket $[\cdot]^{\star}$ denotes that this physical total is then netted of
+the free emissions-trading allowance and of the share zero-rated under the
+trading rules for sustainable low-carbon fuels---sustainable aviation fuel,
+e-kerosene, maritime biofuel and renewable hydrogen---whose combustion is not
+surrendered against allowances.\footnote{For the subset of maritime assets
+carrying measured monitoring data, the chargeable base uses the asset's
+reported emissions in place of the catalogue product $\sum_e\varphi_e\eta_e$,
+scaled by the same utilisation; the pricing step is identical.} Carbon
+therefore enters the appraisal as carbon price $\times$ emission factor
+$\times$ energy, layered \emph{on top of} the carbon-excluded fuel prices
+rather than embedded within them, so that fuels and the carbon they release
+are priced from independent, pathway-specific inputs. $C^{\mathrm{oth}}$
+collects the sector-specific maintenance, crew and charge components.
+
+The net present value discounts the resulting cash flows over the
+technology's economic life and credits an end-of-life residual value,
+\begin{equation}
+\mathrm{NPV}_{k,s}(a,y) \;=\;
+-\,I_{k,s,y}
+\;+\; \sum_{t=1}^{L_k}
+\frac{R_{a,k,s,\,y+t}-C^{\mathrm{op}}_{a,k,s,t}}{(1+r_k)^{t}}
+\;+\; \frac{V_{k,s,y}}{(1+r_k)^{L_k}},
+\label{eq:natm-npv}
+\end{equation}
+where $R_{a,k,s,\,y+t}$ is the sector-specific revenue the asset earns and
+\begin{equation}
+V_{k,s,y}=\max\!\bigl(I_{k,s,y}(1-\delta_k L_k),\,0\bigr)
+\label{eq:natm-residual}
+\end{equation}
+is the undepreciated book value of the capital at the end of the technology's
+life. Capital enters the appraisal once, as the upfront outlay $-I_{k,s,y}$ in
+\eqref{eq:natm-npv}; the depreciation share $\delta_k$ is a non-cash accounting
+allocation and is not entered as an operating cash flow, affecting the appraisal
+only through the end-of-life residual \eqref{eq:natm-residual}. Because the
+catalogue parameters satisfy $\delta_k L_k \ge 1$, each asset is fully written
+down by the end of its economic life, so $V_{k,s,y}=0$ throughout the present
+study. The cash flows are accumulated over the technology's full economic life
+$L_k$, so the appraisal measures lifetime value and is comparable across
+candidates; the payback year is recorded only as a reported diagnostic.
+
+The continue option shares this horizon rather than stopping at the asset's
+shorter remaining life. The asset is operated on its current technology for its
+remaining life and then, at retirement, replaced like-for-like with the same
+technology for the balance of the horizon; continuing is therefore charged, at
+its discounted value, for the replacement its end of life forces, and
+keep-versus-replace is compared over equal horizons. Because every technology
+within a sector shares one economic lifetime $L_k$, the investment candidates
+are already mutually horizon-consistent, so the only capital the continue option
+carries is that single forced like-for-like replacement: a still-serviceable
+asset is not charged a fresh investment merely to keep running, but nor is
+deferral credited with operating years and avoided capital it does not have.
+The model additionally records payback and environmental-performance
+diagnostics for each candidate, but the binding selection criterion is the net
+present value in \eqref{eq:natm-npv}.
+
+\paragraph{From one pathway to six: beliefs and the ambiguity set.}
+Prices, policies and activity are not known with certainty: they are
+represented by the six Ariadne pathways $s\in S$, and the appraisal
+\eqref{eq:natm-capex}--\eqref{eq:natm-npv} is carried out under each one, so
+every candidate is summarised by a vector of six pathway net present values
+$\{\mathrm{NPV}_{k,s}\}_{s\in S}$. A behavioural case turns this vector into a
+single score through its beliefs and its ranking rule. Beliefs are expressed
+as probability vectors over the pathways. We define six \emph{belief sets},
+one centred on each pathway, each placing the majority of its mass on its
+focal pathway; a belief set is a full distribution over $S$. A risk-neutral
+case adopts one belief set as its probability vector $p$. The two robust
+cases instead use the \emph{ambiguity set} built from all six belief sets:
+for each pathway the admissible probability ranges between the smallest and
+largest value any belief set assigns it,
+\begin{equation}
+p^{-}(s)=\min_{b} \,p_b(s), \qquad
+p^{+}(s)=\max_{b}\,p_b(s), \qquad
+\mathcal{Q}=\Bigl\{q:\;p^{-}(s)\le q(s)\le p^{+}(s)\ \forall s,\ \textstyle\sum_{s}q(s)=1\Bigr\},
+\label{eq:natm-ambiguity-box}
+\end{equation}
+which is the probability-box instance of the ambiguity set in
+\eqref{eq:actor-ambiguity-set}. Under the present calibration the lower
+bounds sum to $\sum_s p^{-}(s)=0.50$, so half of the probability mass is
+pinned and the remaining $\varepsilon=0.50$ is free to move within the box;
+every pathway retains a floor of at least $6.25\%$.
+
+\paragraph{Decision criteria: risk-neutral and risk-averse.}
+Each case ranks the choice set by the score its criterion assigns, and
+selects the highest-scoring option (ties broken by the expected net present
+value). A \emph{risk-neutral} case scores a candidate by its expected net
+present value under the case's belief vector,
+\begin{equation}
+U^{\mathrm{RN}}_{k} \;=\; \sum_{s\in S} p(s)\,\mathrm{NPV}_{k,s}.
+\label{eq:natm-expected-npv}
+\end{equation}
+The \emph{worst-case mean} case scores a candidate by the lowest expected net
+present value an admissible belief in the box could give it,
+\begin{equation}
+U^{\mathrm{WCM}}_{k} \;=\; \min_{q\in\mathcal{Q}}\;\sum_{s\in S} q(s)\,\mathrm{NPV}_{k,s}.
+\label{eq:natm-worst-case-mean}
+\end{equation}
+The minimising belief places each pathway at its lower bound $p^{-}(s)$ and
+pours the free mass $\varepsilon$ onto the lowest-NPV pathways, up to their
+upper bounds $p^{+}(s)$; this is the worst-case expected (max-min) criterion
+of equation~\eqref{eq:actor-ambiguity-set}. The \emph{worst-case expected
+shortfall} case scores a candidate by its worst-case lower-tail average net
+present value: over the admissible beliefs $q\in\mathcal{Q}$, the average net
+present value in the worst $\beta=1-\alpha$ of the probability mass, with
+$\alpha=0.95$, as defined in equation~\eqref{eq:actor-worst-case-es}. It is
+obtained by jointly optimising the belief and the tail weights as a linear
+programme. Because every pathway's probability floor ($\ge 6.25\%$) exceeds
+the tail fraction $\beta=5\%$, the whole tail can be loaded onto the single
+lowest-NPV pathway, so under this calibration the worst-case expected
+shortfall reduces to that pathway's net present value,
+$U^{\mathrm{WCES}}_{k}=\min_{s\in S}\mathrm{NPV}_{k,s}$. The three criteria
+nest the same primitive: the risk-neutral score
+\eqref{eq:natm-expected-npv} is the special case of a singleton belief,
+worst-case mean \eqref{eq:natm-worst-case-mean} replaces that belief by the
+adverse expectation over the ambiguity box, and worst-case expected shortfall
+further concentrates the adverse belief on the lower tail---so the behavioural
+cases differ only in how cautiously they aggregate the \emph{same} six
+pathway net present values of a \emph{common} choice set.
+
+\paragraph{Realised operation and reported outcomes.}
+The selected technology is applied to the asset: in an investment it resets
+the asset's technology, installation year and replacement year; in a continue
+decision it is retained at no new capital cost. The asset is then operated
+under the realised assessment pathway (Section~\ref{sec:behavioural-cases-assessment}),
+and its energy by carrier, emissions and costs are recorded. Reported fleet
+outcomes---fleet composition, alternative-fuel share, and the
+electricity-equivalent demand obtained by converting each carrier's energy at
+its conversion efficiency---are the sector quantities carried into the
+cross-pathway comparison and the coupled electricity-system analysis.
+
+\paragraph{Notation.}
+Table~\ref{tab:natm-notation} collects the symbols used above.
+
+\begin{table}[htbp]
+\centering
+\caption{Symbols used in the sectoral investment appraisal.}
+\label{tab:natm-notation}
+\small
+\begin{tabularx}{\linewidth}{lY}
+\toprule
+Symbol & Meaning\\
+\midrule
+$I_{k,s,y}$ & Capital outlay for technology $k$ under pathway $s$, decided in year $y$ \eqref{eq:natm-capex}\\
+$\bar C^{\mathrm{cap}}_k,\ \pi_{k,s,y},\ \mu_{k,s,y}$ & Catalogue capital cost, dynamic price index, capital-cost multiplier\\
+$L_k,\ r_k,\ \delta_k$ & Economic lifetime, discount (hurdle) rate ($7\%$, uniform), straight-line depreciation share of $k$\\
+$\varphi_{a,k,e,\,y+t}$ & Energy of carrier $e$ consumed by asset $a$ on technology $k$ in year $y+t$\\
+$p^{\mathrm{fuel}}_{e,s,y+t}$ & Pathway-specific delivered price of carrier $e$, excluding carbon\\
+$p^{\mathrm{CO_2}}_{s,y+t}$ & Pathway-specific carbon price\\
+$\eta_e$ & Carbon-dioxide emission factor of carrier $e$\\
+$\hat E_{a,k,s,\,y+t}$ & Chargeable emissions: $\sum_e\varphi_e\eta_e$, net of free allowances and zero-rated fuels \eqref{eq:natm-emissions}\\
+$C^{\mathrm{oth}}_{a,k,\,y+t}$ & Other operating costs (maintenance, crew, charges)\\
+$R_{a,k,s,\,y+t}$ & Sector-specific revenue earned by the asset\\
+$V_{k,s,y}$ & End-of-life residual (undepreciated) book value \eqref{eq:natm-residual}\\
+$S,\ p,\ \mathcal Q$ & Pathway set; belief (probability) vector; ambiguity set \eqref{eq:natm-ambiguity-box}\\
+$p^{-}(s),\ p^{+}(s),\ \varepsilon$ & Lower/upper probability bounds; free (movable) probability mass\\
+$\alpha,\ \beta$ & Expected-shortfall confidence level ($0.95$) and tail fraction ($\beta=1-\alpha$)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\end{document}
