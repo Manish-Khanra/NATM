@@ -462,21 +462,32 @@ class NATMDecisionScorer:
         year: int,
         initial_ets_balance: float | None = None,
     ) -> CandidateEvaluation:
-        """Evaluate keeping the asset on its current technology, at zero capex.
+        """Evaluate keeping the asset on its current technology.
 
-        Mirrors `calc_payback_year` but with no fresh investment: the asset is
-        assumed sunk, so there is no depreciation/salvage schedule to restart, and
-        the projection only covers the asset's already-scheduled remaining
-        lifetime (`replacement_year - year`) rather than a fresh full lifetime.
+        Mirrors `calc_payback_year` and shares its horizon: the asset is operated
+        for its remaining life and then replaced like-for-like with the same
+        technology when it retires, so that "continue" and "invest" are appraised
+        over the same number of years and "continue" is charged for the replacement
+        its end of life forces. The existing asset's own historical capital is sunk;
+        the only capital charged is that forced like-for-like replacement.
         """
         technology_row = agent.technology_row(str(asset["current_technology"]))
+        life_time = max(int(technology_row["lifetime_years"]), 1)
         remaining_lifetime = max(int(asset["replacement_year"]) - year, 0)
+        end_year = agent.model.scenario.end_year
         residual_value_method = agent.model.scenario.investment_timing.residual_value_method
+        # Horizon consistency with calc_payback_year: continuing is appraised over the
+        # same horizon a fresh investment would use (the technology lifetime, or the
+        # model horizon under straight_line_remaining_life), not merely the asset's
+        # remaining life. All technologies share one lifetime, so the invest candidates
+        # are already mutually horizon-consistent; appraising continue over that same
+        # horizon -- and charging it for the forced replacement below -- removes the
+        # unequal-lives bias that otherwise made deferral look artificially cheap.
         if residual_value_method == "straight_line_remaining_life":
-            horizon_periods = max(agent.model.scenario.end_year - year + 1, 0)
-            evaluated_periods = min(remaining_lifetime, horizon_periods)
+            horizon_periods = max(end_year - year + 1, 0)
+            evaluated_periods = min(life_time, horizon_periods)
         else:
-            evaluated_periods = remaining_lifetime
+            evaluated_periods = life_time
 
         total_costs: list[float] = []
         revenues: list[float] = []
@@ -511,7 +522,42 @@ class NATMDecisionScorer:
         for offset, (revenue, cost) in enumerate(zip(revenues, total_costs, strict=False), start=1):
             npv += (revenue - cost) / ((1.0 + interest_rate) ** offset)
 
-        # No capex was spent, so there is no capital to pay back: continuing is
+        # The asset's retirement inside the appraisal horizon forces a like-for-like
+        # replacement: charge its capital cost at the retirement year and credit back
+        # the undepreciated book value it still carries at the horizon, exactly as a
+        # fresh investment is treated in calc_payback_year. Without this, continuing was
+        # appraised over a shorter horizon than investing and never paid for the
+        # replacement it makes unavoidable, so deferral was systematically understated.
+        if 0 <= remaining_lifetime < evaluated_periods:
+            replacement_year = min(year + remaining_lifetime, end_year)
+            replacement_dpi = agent.scenario_value(
+                "technology_dynamic_price_index",
+                replacement_year,
+                segment=clean_scope_value(asset["segment"]),
+                technology_name=clean_scope_value(technology_row["technology_name"]),
+                default=0.0,
+            )
+            replacement_mult = agent.scenario_value(
+                "capex_multiplier",
+                replacement_year,
+                segment=clean_scope_value(asset["segment"]),
+                technology_name=clean_scope_value(technology_row["technology_name"]),
+                default=1.0,
+            )
+            replacement_capex = (
+                float(technology_row["capex_eur"])
+                * (1.0 + float(replacement_dpi))
+                * float(replacement_mult)
+            )
+            unused_fraction = (
+                max(life_time - (evaluated_periods - remaining_lifetime), 0) / life_time
+            )
+            npv -= replacement_capex / ((1.0 + interest_rate) ** remaining_lifetime)
+            npv += (replacement_capex * unused_fraction) / (
+                (1.0 + interest_rate) ** evaluated_periods
+            )
+
+        # No upfront capex was spent, so there is no capital to pay back: continuing is
         # always scored as maximally payback-efficient on the economic axis. Whether
         # continuing is actually cash-flow positive still shows up in `net_present_value`,
         # which the ambiguity-aware NPV-based selection uses directly.
