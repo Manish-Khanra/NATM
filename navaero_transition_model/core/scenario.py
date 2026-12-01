@@ -258,6 +258,16 @@ class InvestmentTimingConfig:
     include_continue_option: bool = False
     residual_value_method: str = "none"
     minimum_holding_period: int = 0
+    # AURIS-parity dynamic-timing knobs. When allow_early_replacement is True an
+    # asset is re-scored on a `step_years` calendar grid (and always at
+    # end-of-life), so it can switch technology before its lifetime ends if an
+    # alternative beats "continue current"; minimum_holding_period locks a newly
+    # invested asset for that many years first. When False, the legacy behaviour
+    # (decide only at end-of-life plus the policy-signal acceleration window)
+    # is used. Mirrors AURIS DynamicInvestmentTimingEvaluator._is_decision_year.
+    allow_early_replacement: bool = False
+    step_years: int = 1
+    include_reinvestment_same_technology: bool = True
     include_life_extension: bool = False
     include_shutdown: bool = False
     cashflow_mode: str = "component_based"
@@ -273,6 +283,8 @@ class InvestmentTimingConfig:
             )
         if self.minimum_holding_period < 0:
             raise ValueError("investment_timing.minimum_holding_period must be >= 0")
+        if self.step_years < 1:
+            raise ValueError("investment_timing.step_years must be >= 1")
         # AURIS itself does not implement these two knobs either (its own
         # validate_config raises NotImplementedError immediately when either
         # is set) - this ports the reserved, fail-fast surface, not a working
@@ -316,6 +328,11 @@ class InvestmentTimingConfig:
             residual_value_method=str(payload.get("residual_value_method", "none")).strip()
             or "none",
             minimum_holding_period=int(payload.get("minimum_holding_period", 0)),
+            allow_early_replacement=bool(payload.get("allow_early_replacement", False)),
+            step_years=int(payload.get("step_years", 1)),
+            include_reinvestment_same_technology=bool(
+                payload.get("include_reinvestment_same_technology", True),
+            ),
             include_life_extension=bool(payload.get("include_life_extension", False)),
             include_shutdown=bool(payload.get("include_shutdown", False)),
             cashflow_mode=cashflow_mode,

@@ -35,3 +35,10 @@ preprocessing:
       mode: synthetic
       route_extension_factor: 1.05
       include_non_co2: true
+
+investment_timing:
+  include_continue_option: true
+  allow_early_replacement: true
+  step_years: 1
+  include_reinvestment_same_technology: true
+  minimum_holding_period: 10

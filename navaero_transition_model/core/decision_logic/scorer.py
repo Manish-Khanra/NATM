@@ -47,10 +47,14 @@ class NATMDecisionScorer:
         clean_fuel_subsidy = self.current_clean_fuel_subsidy(agent)
         sector_signal = getattr(agent.model.current_policy_signal, agent.sector_name)
         acceleration_window = int((sector_signal.adoption_mandate + clean_fuel_subsidy) * 5)
+        timing = agent.model.scenario.investment_timing
         due_rows = agent.fleet.due_replacement_indices(
             year,
             acceleration_window=acceleration_window,
-            minimum_holding_period=agent.model.scenario.investment_timing.minimum_holding_period,
+            minimum_holding_period=timing.minimum_holding_period,
+            allow_early_replacement=timing.allow_early_replacement,
+            step_years=timing.step_years,
+            start_year=agent.model.scenario.start_year,
         )
         planned_rows = agent.fleet.planned_investment_row_indices(year)
         if not planned_rows:

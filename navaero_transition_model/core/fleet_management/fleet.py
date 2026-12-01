@@ -433,23 +433,40 @@ class Fleet:
         *,
         acceleration_window: int = 0,
         minimum_holding_period: int = 0,
+        allow_early_replacement: bool = False,
+        step_years: int = 1,
+        start_year: int | None = None,
     ) -> list[int]:
         replacement_rows: list[int] = []
+        step_years = max(int(step_years), 1)
+        scheduled_year = start_year is None or (
+            (year - int(start_year)) % step_years == 0
+        )
         for row_index, aircraft in self._frame.iterrows():
-            is_conventional = self.technology_catalog.is_conventional(
-                str(aircraft["current_technology"]),
-            )
             due_now = int(aircraft["replacement_year"]) <= year
             investment_year = aircraft["investment_year"]
             holding_period_elapsed = pd.isna(investment_year) or (
                 year - int(investment_year) >= minimum_holding_period
             )
-            early_replacement = (
-                is_conventional
-                and acceleration_window > 0
-                and int(aircraft["replacement_year"]) <= year + acceleration_window
-                and holding_period_elapsed
-            )
+            if allow_early_replacement:
+                # AURIS dynamic-timing parity: a not-yet-expired asset is
+                # re-scored on the step_years calendar grid, provided its
+                # minimum holding period has elapsed. Expired assets (due_now)
+                # are always decided; their age >= lifetime >= holding period,
+                # so the holding gate never blocks an end-of-life decision.
+                early_replacement = (
+                    not due_now and scheduled_year and holding_period_elapsed
+                )
+            else:
+                is_conventional = self.technology_catalog.is_conventional(
+                    str(aircraft["current_technology"]),
+                )
+                early_replacement = (
+                    is_conventional
+                    and acceleration_window > 0
+                    and int(aircraft["replacement_year"]) <= year + acceleration_window
+                    and holding_period_elapsed
+                )
             if due_now or early_replacement:
                 replacement_rows.append(int(row_index))
         return replacement_rows
