@@ -373,12 +373,16 @@ class NATMDecisionScorer:
                     technology_row,
                     future_year,
                 )
-                total_costs.append(net_operating_cost + depreciation_cost)
+                # Capital enters the NPV once, as the upfront `-asset_price` outlay
+                # (see `npv = -asset_price` below). Depreciation is a non-cash
+                # accounting allocation and is deliberately NOT added to the cash
+                # flow again here: including both double-counts capital in a DCF.
+                total_costs.append(net_operating_cost)
             else:
                 revenue = self._compute_revenue(agent, asset, technology_row, future_year)
                 additional_costs = self._additional_operating_costs(revenue, technology_row)
                 total_costs.append(
-                    operation_metrics.total_cost + additional_costs + depreciation_cost,
+                    operation_metrics.total_cost + additional_costs,
                 )
             revenues.append(revenue)
 
@@ -386,17 +390,22 @@ class NATMDecisionScorer:
         payback_year = life_time
         max_npv = float("-inf")
         max_npv_year = life_time - 1
-        broke_early = False
+        paid_back = False
         for offset, (revenue, cost) in enumerate(zip(revenues, total_costs, strict=False), start=1):
             npv += (revenue - cost) / ((1.0 + interest_rate) ** offset)
             if npv > max_npv:
                 max_npv = npv
                 max_npv_year = offset - 1
-            if npv > 0:
+            if not paid_back and npv > 0:
+                # Record the payback year for the diagnostic economic-utility axis,
+                # but DO NOT stop accumulating. `net_present_value` must be the
+                # full-horizon NPV; truncating the sum at payback made the NPV-based
+                # robust selection conflate payback timing with lifetime value and
+                # (because the truncation point differs per candidate) produced
+                # candidate-specific distortions rather than a comparable NPV.
                 payback_year = offset - 1
-                broke_early = True
-                break
-        if not broke_early:
+                paid_back = True
+        if not paid_back:
             payback_year = self._payback_year_fallback(life_time, max_npv_year)
         npv += residual_value / ((1.0 + interest_rate) ** evaluated_periods)
 
