@@ -36,6 +36,60 @@ if TYPE_CHECKING:
 AVERAGE_PASSENGER_WEIGHT_KG = 100.0
 
 
+def _esaf_blend(
+    agent,
+    year: int,
+    technology_row: pd.Series,
+    total_energy: float,
+    secondary_share: float,
+    clean_fuel_subsidy: float,
+) -> tuple[float, float, float]:
+    """ReFuelEU Aviation Art. 5 synthetic-fuel (e-SAF / RFNBO) sub-mandate.
+
+    A binding share of jet-fuel energy must be supplied as e-kerosene. That share
+    (``saf_mandate`` for carrier ``e_kerosene``/``ptl``, already floored to the
+    ReFuelEU schedule in the scenario) is carved from the fossil-kerosene portion
+    of any kerosene-burning aircraft; the bio-SAF (HEFA) secondary blend is left
+    untouched. e-kerosene is ETS zero-rated, so it adds to reported emissions and
+    to fuel cost but not to the ETS-chargeable base.
+
+    Returns ``(esaf_energy, esaf_energy_cost, esaf_reported_emission)``.
+    """
+    if clean_scope_value(technology_row["primary_energy_carrier"]) != "kerosene":
+        return 0.0, 0.0, 0.0
+    # The e-SAF obligation is legislated (ReFuelEU), so it is read under the
+    # REALIZED world, not the belief scenario transiently active while scoring
+    # investment candidates. Without this, aircraft that persist a belief-scored
+    # "continue" evaluation would blend the baseline e-SAF share instead of the
+    # realized world's, under-delivering the mandate in transition years.
+    aad = getattr(agent.model.scenario, "ambiguity_aware_decision", None)
+    realized_scenario = getattr(aad, "realized_scenario_id", None)
+    mandate = agent.scenario_value(
+        "saf_mandate",
+        year,
+        scenario_id=realized_scenario,
+        secondary_energy_carrier="e_kerosene",
+        saf_pathway="ptl",
+    )
+    share = clamp(float(mandate)) if mandate is not None else 0.0
+    # e-kerosene can only displace the fossil kerosene left after the HEFA blend.
+    share = min(share, max(1.0 - secondary_share, 0.0))
+    if share <= 0.0:
+        return 0.0, 0.0, 0.0
+    esaf_energy = total_energy * share
+    price = agent.scenario_value(
+        "secondary_energy_price",
+        year,
+        country=agent.operator_country,
+        secondary_energy_carrier="e_kerosene",
+        saf_pathway="ptl",
+        default=0.0,
+    )
+    price = float(price) * (1.0 - clean_fuel_subsidy)  # e-kerosene is a clean fuel
+    emission_factor = agent.technology_catalog.secondary_emission_factor_for("e_kerosene") or 0.0
+    return esaf_energy, esaf_energy * price, esaf_energy * emission_factor
+
+
 class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLogic):
     name = "legacy_weighted_utility"
 
@@ -171,19 +225,24 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
         elif is_alternative:
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
+        esaf_energy_quantity, esaf_energy_cost, esaf_emission = _esaf_blend(
+            agent, year, technology_row, total_energy, secondary_share, clean_fuel_subsidy
+        )
+        primary_energy_quantity = max(primary_energy_quantity - esaf_energy_quantity, 0.0)
         primary_emission = primary_energy_quantity * float(
             technology_row["primary_energy_emission_factor"],
         )
         secondary_emission = secondary_energy_quantity * float(
             technology_row["secondary_energy_emission_factor"]
         )
-        total_emission = primary_emission + secondary_emission
+        total_emission = primary_emission + secondary_emission + esaf_emission
         # EU ETS zero-rates a compliant fuel's biomass/RFNBO share (SAF,
         # e-kerosene, renewable hydrogen) for allowance-surrender purposes,
         # even though its true lifecycle emissions are nonzero. total_emission
         # (used for reporting) stays the real figure; only the ETS-chargeable
         # base excludes whichever carrier(s) -- primary and/or secondary --
-        # are zero-rated.
+        # are zero-rated. The e-SAF blend (e-kerosene) is ETS zero-rated, so it
+        # adds to total_emission but never to ets_relevant_emission.
         ets_relevant_emission = 0.0
         if not is_ets_zero_rated_primary(technology_row):
             ets_relevant_emission += primary_emission
@@ -199,7 +258,7 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
         remaining_ets_allowance = max(remaining_ets_allowance - ets_relevant_emission, 0.0)
         energy_cost = primary_energy_quantity * float(
             primary_price
-        ) + secondary_energy_quantity * float(secondary_price)
+        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost
         # carbon_price is EUR/tonne CO2 (scenario unit: eur_per_tco2), but
         # chargeable_emission is kg CO2 (emission factors are kg CO2/kWh --
         # e.g. kerosene's 0.2636 matches the real ~3.15 kgCO2/kg fuel figure
@@ -213,6 +272,7 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
             secondary_energy_quantity=secondary_energy_quantity,
             chargeable_emission=chargeable_emission,
             remaining_ets_allowance=remaining_ets_allowance,
+            esaf_energy_quantity=esaf_energy_quantity,
         )
 
     def yearly_ets_allowance(self, agent: AviationPassengerAirlineAgent, year: int) -> float:
@@ -637,19 +697,24 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
         elif is_alternative:
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
+        esaf_energy_quantity, esaf_energy_cost, esaf_emission = _esaf_blend(
+            agent, year, technology_row, total_energy, secondary_share, clean_fuel_subsidy
+        )
+        primary_energy_quantity = max(primary_energy_quantity - esaf_energy_quantity, 0.0)
         primary_emission = primary_energy_quantity * float(
             technology_row["primary_energy_emission_factor"],
         )
         secondary_emission = secondary_energy_quantity * float(
             technology_row["secondary_energy_emission_factor"]
         )
-        total_emission = primary_emission + secondary_emission
+        total_emission = primary_emission + secondary_emission + esaf_emission
         # EU ETS zero-rates a compliant fuel's biomass/RFNBO share (SAF,
         # e-kerosene, renewable hydrogen) for allowance-surrender purposes,
         # even though its true lifecycle emissions are nonzero. total_emission
         # (used for reporting) stays the real figure; only the ETS-chargeable
         # base excludes whichever carrier(s) -- primary and/or secondary --
-        # are zero-rated.
+        # are zero-rated. The e-SAF blend (e-kerosene) is ETS zero-rated, so it
+        # adds to total_emission but never to ets_relevant_emission.
         ets_relevant_emission = 0.0
         if not is_ets_zero_rated_primary(technology_row):
             ets_relevant_emission += primary_emission
@@ -665,7 +730,7 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
         remaining_ets_allowance = max(remaining_ets_allowance - ets_relevant_emission, 0.0)
         energy_cost = primary_energy_quantity * float(
             primary_price
-        ) + secondary_energy_quantity * float(secondary_price)
+        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost
         # carbon_price is EUR/tonne CO2 (scenario unit: eur_per_tco2), but
         # chargeable_emission is kg CO2 (emission factors are kg CO2/kWh --
         # e.g. kerosene's 0.2636 matches the real ~3.15 kgCO2/kg fuel figure
@@ -679,6 +744,7 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
             secondary_energy_quantity=secondary_energy_quantity,
             chargeable_emission=chargeable_emission,
             remaining_ets_allowance=remaining_ets_allowance,
+            esaf_energy_quantity=esaf_energy_quantity,
         )
 
     def yearly_ets_allowance(self, agent: AviationCargoAirlineAgent, year: int) -> float:

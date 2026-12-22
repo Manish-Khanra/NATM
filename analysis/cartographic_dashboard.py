@@ -158,11 +158,15 @@ CATEGORICAL_PALETTE = (
 # `efficiency` is fuel energy out per unit of electricity in (both kWh).
 ELECTRICITY_SOURCES = {
     "e_kerosene": {
+        # ReFuelEU e-SAF blend: e-kerosene is carved from jet fuel on every
+        # kerosene-burning aircraft and recorded in its own column, not the
+        # secondary-carrier slot (which stays bio-SAF/HEFA). carrier_column=None
+        # means "sum the whole field column", no carrier-string match.
         "label": "E-kerosene (PtL)",
-        "carrier_column": "secondary_energy_carrier",
-        "field": "secondary_energy_consumption",
+        "carrier_column": None,
+        "field": "esaf_energy_consumption",
         "efficiency": 0.48,
-        "note": "power-to-liquid, electricity to finished jet fuel",
+        "note": "power-to-liquid, electricity to finished jet fuel (ReFuelEU e-SAF)",
     },
     "hydrogen": {
         "label": "Renewable hydrogen",
@@ -762,6 +766,7 @@ def electricity_fuel_energy(folder: str) -> pd.DataFrame:
 
     columns = ["year", "primary_energy_carrier", "secondary_energy_carrier"]
     columns += ["primary_energy_consumption", "secondary_energy_consumption"]
+    columns += ["esaf_energy_consumption"]  # ReFuelEU e-SAF (e-kerosene) blend column
     try:
         frame = pd.read_csv(path, usecols=lambda column: column in columns)
     except Exception:
@@ -773,12 +778,18 @@ def electricity_fuel_energy(folder: str) -> pd.DataFrame:
     for source, spec in ELECTRICITY_SOURCES.items():
         carrier_column = spec["carrier_column"]
         field = spec["field"]
-        if carrier_column not in frame.columns or field not in frame.columns:
+        if field not in frame.columns:
             continue
-        match_value = spec.get("match_value", source)
-        matched = frame.loc[
-            frame[carrier_column].astype(str).str.strip().str.lower().eq(match_value)
-        ]
+        if carrier_column is None:
+            # Whole-column source (e-kerosene e-SAF blend): no carrier match.
+            matched = frame.loc[pd.to_numeric(frame[field], errors="coerce").fillna(0.0) > 0.0]
+        elif carrier_column not in frame.columns:
+            continue
+        else:
+            match_value = spec.get("match_value", source)
+            matched = frame.loc[
+                frame[carrier_column].astype(str).str.strip().str.lower().eq(match_value)
+            ]
         if matched.empty:
             continue
         totals = (

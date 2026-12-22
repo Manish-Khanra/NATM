@@ -56,6 +56,7 @@ class Fleet:
         self._frame["total_emission"] = 0.0
         self._frame["primary_energy_consumption"] = 0.0
         self._frame["secondary_energy_consumption"] = 0.0
+        self._frame["esaf_energy_consumption"] = 0.0
         self._frame["economic_utility"] = 0.0
         self._frame["environmental_utility"] = 0.0
         self._frame["total_utility"] = 0.0
@@ -413,6 +414,9 @@ class Fleet:
             self._frame.loc[row_index, "secondary_energy_consumption"] = (
                 operation_metrics.secondary_energy_quantity
             )
+            self._frame.loc[row_index, "esaf_energy_consumption"] = (
+                operation_metrics.esaf_energy_quantity
+            )
             self._frame.loc[row_index, "chargeable_emission"] = (
                 operation_metrics.chargeable_emission
             )
@@ -502,6 +506,9 @@ class Fleet:
         self._frame.loc[row_index, "secondary_energy_consumption"] = (
             evaluation.secondary_energy_quantity
         )
+        self._frame.loc[row_index, "esaf_energy_consumption"] = (
+            evaluation.esaf_energy_quantity
+        )
         self._frame.loc[row_index, "chargeable_emission"] = evaluation.chargeable_emission
         self._frame.loc[row_index, "remaining_ets_allocation"] = evaluation.remaining_ets_allowance
         self._frame.loc[row_index, "economic_utility"] = evaluation.economic_utility
@@ -544,6 +551,9 @@ class Fleet:
         )
         self._frame.loc[row_index, "secondary_energy_consumption"] = (
             evaluation.secondary_energy_quantity
+        )
+        self._frame.loc[row_index, "esaf_energy_consumption"] = (
+            evaluation.esaf_energy_quantity
         )
         self._frame.loc[row_index, "chargeable_emission"] = evaluation.chargeable_emission
         self._frame.loc[row_index, "remaining_ets_allocation"] = (

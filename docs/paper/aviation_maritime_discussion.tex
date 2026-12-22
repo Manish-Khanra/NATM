@@ -1,0 +1,161 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,subcaption,tabularx}
+\usepackage[hidelinks]{hyperref}
+\captionsetup[subfigure]{hypcap=true}
+
+\title{Discussion: transport investment under uncertainty}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Discussion}\label{sec:discussion}
+
+The transport results give a narrow answer to the question of how beliefs and
+ambiguity aversion shape investment. Beliefs rarely change which technology a
+firm buys. They change when it gives up the asset it already owns, and only one
+belief matters much for that: whether current policies will persist. Ambiguity
+aversion adds little beyond this, for a reason that can be identified exactly.
+
+\subsection{Passenger aviation, air cargo and maritime cargo}
+
+\textbf{Passenger aviation} reaches the same fleet in all eight cases: almost
+entirely drop-in SAF aircraft by 2050. The cases differ in pace. In 2035 the
+alternative share spans $22$ percentage points across the six ambiguity-neutral
+cases, but this spread comes almost wholly from the firm that weights current
+policies (AN--ExPol, $62\%$ against $82$--$84\%$ in the other five). Without
+that case the spread is $1.6$~pp. AN--ExPol converts an aircraft on average two
+years later than AN--Mix; in the other cases the average delay is at most
+about four months.
+
+\textbf{Air cargo} shows the same division, with a more lasting effect. In 2050
+the alternative share is $81\%$ under AN--ExPol and $95$--$97\%$ in the other
+five cases. The difference is not a preference for new kerosene freighters. The
+28 kerosene freighters left in the AN--ExPol fleet were all less than six years
+old in 2025, have been kept throughout, and are due for replacement only between
+2052 and 2058. The gap is therefore a delay that outlasts the model horizon, not
+evidence of a permanently different technology route. The five other cases also
+separate for a time, by up to $11.5$~pp in 2045, before closing to $2$~pp.
+
+\textbf{Maritime cargo} hardly responds. The fleet is $52\%$ marine diesel,
+$23\%$ LNG and $25\%$ battery-assisted hybrid in every case, to within about
+$1.2$~pp, or three vessels. The fleet is old (mean age 22 years, against 11 in passenger aviation),
+so most vessels that convert do so in one early wave. Where they convert, the
+new vessel is worth more than the old one in every pathway for at least $96\%$
+of decisions, which leaves beliefs nothing to alter.
+
+\subsection{Beliefs govern retirement, not technology}
+
+An investment decision combines two comparisons: which new asset is best, and
+whether any new asset is better than keeping the old one. Separating them, at
+the points where the AN--Mix firm converts, explains the pattern above
+(Table~\ref{tab:margins}). A new SAF aircraft is worth more than a new kerosene
+aircraft in every ambitious pathway, and in about $96\%$ of cases or more even under
+current policies. The technology ranking is robust. The retirement decision is
+not: under current policies, keeping the existing aircraft is worth more than
+replacing it early in three quarters of passenger cases and in every air-cargo
+case.
+
+\begin{table}[ht]
+\centering
+\caption{Share of conversions in which the chosen alternative has the higher
+net present value, by the pathway that materialises. Evaluated at the decisions
+where the AN--Mix firm converts; the second comparison covers those made before
+the end of the asset's life. AN--Mix favours conversion at these points by
+construction, so the informative contrast is between pathways.}
+\label{tab:margins}
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Against a new fossil asset} & \multicolumn{2}{c}{Against keeping the old asset} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+ & Current policies & High demand & Current policies & High demand \\
+\midrule
+Passenger aviation & $98\%$ & $100\%$ & $25\%$ & $80\%$ \\
+Air cargo          & $96\%$ & $100\%$ & $0\%$  & $29\%$ \\
+Maritime cargo     & $97\%$ & $100\%$ & $96\%$ & $99\%$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The pathways differ in this way largely because of the carbon price. From 2035
+to 2050 it lies between about EUR~340 and EUR~560 per tonne in the five
+ambitious pathways, but falls from EUR~60 to below EUR~20 under current
+policies, while kerosene and SAF prices stay close to each other within every
+pathway. The six pathways thus act on aviation investment mainly as two regimes.
+What a firm needs to judge is less which transition will happen than whether
+the carbon price will hold.
+
+\subsection{What ambiguity aversion does, and does not, add}
+
+Within the belief set used here, ambiguity aversion is equivalent to pessimism
+about a single pathway. We re-scored every recorded decision of the
+worst-case-mean firm under each of the six single beliefs. The high-demand belief
+(AN--HighDem) reproduces all of its choices, in all three sectors. The same
+procedure reproduces every choice of the six ambiguity-neutral firms from their
+own beliefs, which validates the test. The two simulated fleets accordingly
+coincide in more than $99.7\%$ of aircraft-years.
+
+The reason is structural. Costs are highest under high demand for most
+investment options, whichever technology is chosen. The criterion therefore
+moves all the probability it is free to move, one half, onto that pathway, and
+the result is the AN--HighDem belief itself. In the remaining cases the
+technology-mix pathway is worst, but no choice changes. The delay of
+ambiguity-averse air-cargo firms in 2045 ($79\%$ alternative share against a
+mean of $85\%$) should be read in this light. AN--HighDem shows exactly the same
+share. The delay reflects the economics of the high-demand pathway, not a
+separate preference for waiting.
+
+This also explains why the two robust criteria give nearly the same fleet.
+Expected shortfall is taken over the worst $5\%$ of outcomes, while the
+belief set allows any pathway a probability of at least $56\%$. The tail is then
+filled by the single worst pathway, and the criterion reduces to
+maximising the worst-pathway outcome. Where high demand is worst, worst-case mean
+puts $56\%$ on it and worst-case ES in effect puts $100\%$ on it. They are two strengths of
+the same pessimism.
+
+\subsection{The risk that the robust criteria overlook}
+
+The two findings combine into a less obvious one. Current policies is the
+pathway in which early retirement does not pay, but it is also the pathway in
+which every option costs least. A worst-case criterion looks at the level of
+outcomes, so it treats current policies as the favourable state and gives it the
+least weight allowed. The ambiguity-averse firm is protected against an
+expensive transition, but not against the possibility that the transition policy
+is abandoned after it has invested.
+
+The regrets show this directly. For every conversion by the worst-case-mean firm
+in passenger aviation and air cargo, the largest regret arises under current
+policies, averaging EUR~18~million and EUR~63~million per aircraft; under the
+other five pathways it is below EUR~0.5~million on average. A minimax-regret
+rule applied to the same decision points would have converted 196 rather than
+474 passenger aircraft and 27 rather than 71 freighters, but 87 rather than 89
+vessels. These counts evaluate each decision as the worst-case-mean firm met it;
+they are not a simulated regret-minimising fleet. They indicate that the
+\emph{type} of robustness matters more than the choice between the two criteria
+compared in this study.
+
+\subsection{Implications and limits}
+
+For policy, the results point to credibility. In aviation, firms need no
+persuasion about the technology, and disagreement among the ambitious pathways
+is of minor and mostly temporary importance. Doubt about whether carbon pricing
+will last is what keeps existing aircraft in service. Instruments that secure
+the carbon price, such as a price floor or carbon contracts for difference,
+therefore address the decisive margin more directly than support for a
+particular aircraft type. They matter most for young fleets, where the
+alternative to investing is an asset with decades of remaining life. In
+shipping, the same instruments would change little in the investments modelled
+here.
+
+Three limits apply. The equivalence between ambiguity aversion and a single
+belief depends on this belief set ($\varepsilon=0.50$) and on one pathway being
+the most costly for nearly all options; it is not a general property of robust
+criteria. Synthetic-fuel and hydrogen prices are exogenous and do not respond to
+the electricity price. Finally, the industrial results, where the two criteria
+differ at three clinker sites, have not been subjected to the same test, so the
+mechanism should not be carried over to them without it.
+
+\end{document}

@@ -1,0 +1,1788 @@
+sector,case,technology,year,count,share_pct
+Passenger aviation,AN-Mix,kerosene,2025,474.0,100.0
+Passenger aviation,AN-Mix,drop_in_saf,2026,249.0,45.355
+Passenger aviation,AN-Mix,kerosene,2026,300.0,54.645
+Passenger aviation,AN-Mix,drop_in_saf,2027,255.0,46.448
+Passenger aviation,AN-Mix,kerosene,2027,294.0,53.552
+Passenger aviation,AN-Mix,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-Mix,kerosene,2028,293.0,53.37
+Passenger aviation,AN-Mix,drop_in_saf,2029,263.0,47.905
+Passenger aviation,AN-Mix,kerosene,2029,286.0,52.095
+Passenger aviation,AN-Mix,drop_in_saf,2030,272.0,49.545
+Passenger aviation,AN-Mix,kerosene,2030,277.0,50.455
+Passenger aviation,AN-Mix,drop_in_saf,2031,297.0,54.098
+Passenger aviation,AN-Mix,kerosene,2031,252.0,45.902
+Passenger aviation,AN-Mix,drop_in_saf,2032,334.0,60.838
+Passenger aviation,AN-Mix,kerosene,2032,215.0,39.162
+Passenger aviation,AN-Mix,drop_in_saf,2033,369.0,67.213
+Passenger aviation,AN-Mix,kerosene,2033,180.0,32.787
+Passenger aviation,AN-Mix,drop_in_saf,2034,430.0,78.324
+Passenger aviation,AN-Mix,kerosene,2034,119.0,21.676
+Passenger aviation,AN-Mix,drop_in_saf,2035,459.0,83.607
+Passenger aviation,AN-Mix,hydrogen,2035,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2035,88.0,16.029
+Passenger aviation,AN-Mix,drop_in_saf,2036,479.0,87.25
+Passenger aviation,AN-Mix,hydrogen,2036,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2036,68.0,12.386
+Passenger aviation,AN-Mix,drop_in_saf,2037,493.0,89.8
+Passenger aviation,AN-Mix,hydrogen,2037,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2037,54.0,9.836
+Passenger aviation,AN-Mix,drop_in_saf,2038,504.0,91.803
+Passenger aviation,AN-Mix,hydrogen,2038,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2038,43.0,7.832
+Passenger aviation,AN-Mix,drop_in_saf,2039,508.0,92.532
+Passenger aviation,AN-Mix,hydrogen,2039,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2039,39.0,7.104
+Passenger aviation,AN-Mix,drop_in_saf,2040,516.0,93.989
+Passenger aviation,AN-Mix,hydrogen,2040,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2040,31.0,5.647
+Passenger aviation,AN-Mix,drop_in_saf,2041,518.0,94.353
+Passenger aviation,AN-Mix,hydrogen,2041,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2041,29.0,5.282
+Passenger aviation,AN-Mix,drop_in_saf,2042,524.0,95.446
+Passenger aviation,AN-Mix,hydrogen,2042,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2042,23.0,4.189
+Passenger aviation,AN-Mix,drop_in_saf,2043,530.0,96.539
+Passenger aviation,AN-Mix,hydrogen,2043,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2043,17.0,3.097
+Passenger aviation,AN-Mix,drop_in_saf,2044,539.0,98.179
+Passenger aviation,AN-Mix,hydrogen,2044,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2044,8.0,1.457
+Passenger aviation,AN-Mix,drop_in_saf,2045,540.0,98.361
+Passenger aviation,AN-Mix,hydrogen,2045,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2045,7.0,1.275
+Passenger aviation,AN-Mix,drop_in_saf,2046,541.0,98.543
+Passenger aviation,AN-Mix,hydrogen,2046,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2046,6.0,1.093
+Passenger aviation,AN-Mix,drop_in_saf,2047,544.0,99.089
+Passenger aviation,AN-Mix,hydrogen,2047,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2047,3.0,0.546
+Passenger aviation,AN-Mix,drop_in_saf,2048,544.0,99.089
+Passenger aviation,AN-Mix,hydrogen,2048,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2048,3.0,0.546
+Passenger aviation,AN-Mix,drop_in_saf,2049,544.0,99.089
+Passenger aviation,AN-Mix,hydrogen,2049,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2049,3.0,0.546
+Passenger aviation,AN-Mix,drop_in_saf,2050,546.0,99.454
+Passenger aviation,AN-Mix,hydrogen,2050,2.0,0.364
+Passenger aviation,AN-Mix,kerosene,2050,1.0,0.182
+Passenger aviation,AN-Elec,kerosene,2025,474.0,100.0
+Passenger aviation,AN-Elec,drop_in_saf,2026,248.0,45.173
+Passenger aviation,AN-Elec,kerosene,2026,301.0,54.827
+Passenger aviation,AN-Elec,drop_in_saf,2027,255.0,46.448
+Passenger aviation,AN-Elec,kerosene,2027,294.0,53.552
+Passenger aviation,AN-Elec,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-Elec,kerosene,2028,293.0,53.37
+Passenger aviation,AN-Elec,drop_in_saf,2029,263.0,47.905
+Passenger aviation,AN-Elec,kerosene,2029,286.0,52.095
+Passenger aviation,AN-Elec,drop_in_saf,2030,272.0,49.545
+Passenger aviation,AN-Elec,kerosene,2030,277.0,50.455
+Passenger aviation,AN-Elec,drop_in_saf,2031,297.0,54.098
+Passenger aviation,AN-Elec,kerosene,2031,252.0,45.902
+Passenger aviation,AN-Elec,drop_in_saf,2032,332.0,60.474
+Passenger aviation,AN-Elec,kerosene,2032,217.0,39.526
+Passenger aviation,AN-Elec,drop_in_saf,2033,367.0,66.849
+Passenger aviation,AN-Elec,kerosene,2033,182.0,33.151
+Passenger aviation,AN-Elec,drop_in_saf,2034,426.0,77.596
+Passenger aviation,AN-Elec,kerosene,2034,123.0,22.404
+Passenger aviation,AN-Elec,drop_in_saf,2035,458.0,83.424
+Passenger aviation,AN-Elec,hydrogen,2035,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2035,89.0,16.211
+Passenger aviation,AN-Elec,drop_in_saf,2036,476.0,86.703
+Passenger aviation,AN-Elec,hydrogen,2036,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2036,71.0,12.933
+Passenger aviation,AN-Elec,drop_in_saf,2037,493.0,89.8
+Passenger aviation,AN-Elec,hydrogen,2037,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2037,54.0,9.836
+Passenger aviation,AN-Elec,drop_in_saf,2038,503.0,91.621
+Passenger aviation,AN-Elec,hydrogen,2038,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2038,44.0,8.015
+Passenger aviation,AN-Elec,drop_in_saf,2039,508.0,92.532
+Passenger aviation,AN-Elec,hydrogen,2039,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2039,39.0,7.104
+Passenger aviation,AN-Elec,drop_in_saf,2040,516.0,93.989
+Passenger aviation,AN-Elec,hydrogen,2040,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2040,31.0,5.647
+Passenger aviation,AN-Elec,drop_in_saf,2041,518.0,94.353
+Passenger aviation,AN-Elec,hydrogen,2041,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2041,29.0,5.282
+Passenger aviation,AN-Elec,drop_in_saf,2042,523.0,95.264
+Passenger aviation,AN-Elec,hydrogen,2042,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2042,24.0,4.372
+Passenger aviation,AN-Elec,drop_in_saf,2043,530.0,96.539
+Passenger aviation,AN-Elec,hydrogen,2043,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2043,17.0,3.097
+Passenger aviation,AN-Elec,drop_in_saf,2044,539.0,98.179
+Passenger aviation,AN-Elec,hydrogen,2044,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2044,8.0,1.457
+Passenger aviation,AN-Elec,drop_in_saf,2045,540.0,98.361
+Passenger aviation,AN-Elec,hydrogen,2045,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2045,7.0,1.275
+Passenger aviation,AN-Elec,drop_in_saf,2046,541.0,98.543
+Passenger aviation,AN-Elec,hydrogen,2046,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2046,6.0,1.093
+Passenger aviation,AN-Elec,drop_in_saf,2047,544.0,99.089
+Passenger aviation,AN-Elec,hydrogen,2047,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2047,3.0,0.546
+Passenger aviation,AN-Elec,drop_in_saf,2048,544.0,99.089
+Passenger aviation,AN-Elec,hydrogen,2048,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2048,3.0,0.546
+Passenger aviation,AN-Elec,drop_in_saf,2049,544.0,99.089
+Passenger aviation,AN-Elec,hydrogen,2049,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2049,3.0,0.546
+Passenger aviation,AN-Elec,drop_in_saf,2050,546.0,99.454
+Passenger aviation,AN-Elec,hydrogen,2050,2.0,0.364
+Passenger aviation,AN-Elec,kerosene,2050,1.0,0.182
+Passenger aviation,AN-H2,kerosene,2025,474.0,100.0
+Passenger aviation,AN-H2,drop_in_saf,2026,248.0,45.173
+Passenger aviation,AN-H2,kerosene,2026,301.0,54.827
+Passenger aviation,AN-H2,drop_in_saf,2027,255.0,46.448
+Passenger aviation,AN-H2,kerosene,2027,294.0,53.552
+Passenger aviation,AN-H2,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-H2,kerosene,2028,293.0,53.37
+Passenger aviation,AN-H2,drop_in_saf,2029,263.0,47.905
+Passenger aviation,AN-H2,kerosene,2029,286.0,52.095
+Passenger aviation,AN-H2,drop_in_saf,2030,272.0,49.545
+Passenger aviation,AN-H2,kerosene,2030,277.0,50.455
+Passenger aviation,AN-H2,drop_in_saf,2031,295.0,53.734
+Passenger aviation,AN-H2,kerosene,2031,254.0,46.266
+Passenger aviation,AN-H2,drop_in_saf,2032,331.0,60.291
+Passenger aviation,AN-H2,kerosene,2032,218.0,39.709
+Passenger aviation,AN-H2,drop_in_saf,2033,358.0,65.209
+Passenger aviation,AN-H2,kerosene,2033,191.0,34.791
+Passenger aviation,AN-H2,drop_in_saf,2034,421.0,76.685
+Passenger aviation,AN-H2,kerosene,2034,128.0,23.315
+Passenger aviation,AN-H2,drop_in_saf,2035,455.0,82.878
+Passenger aviation,AN-H2,hydrogen,2035,3.0,0.546
+Passenger aviation,AN-H2,kerosene,2035,91.0,16.576
+Passenger aviation,AN-H2,drop_in_saf,2036,469.0,85.428
+Passenger aviation,AN-H2,hydrogen,2036,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2036,76.0,13.843
+Passenger aviation,AN-H2,drop_in_saf,2037,484.0,88.16
+Passenger aviation,AN-H2,hydrogen,2037,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2037,61.0,11.111
+Passenger aviation,AN-H2,drop_in_saf,2038,497.0,90.528
+Passenger aviation,AN-H2,hydrogen,2038,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2038,48.0,8.743
+Passenger aviation,AN-H2,drop_in_saf,2039,505.0,91.985
+Passenger aviation,AN-H2,hydrogen,2039,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2039,40.0,7.286
+Passenger aviation,AN-H2,drop_in_saf,2040,509.0,92.714
+Passenger aviation,AN-H2,hydrogen,2040,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2040,36.0,6.557
+Passenger aviation,AN-H2,drop_in_saf,2041,514.0,93.625
+Passenger aviation,AN-H2,hydrogen,2041,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2041,31.0,5.647
+Passenger aviation,AN-H2,drop_in_saf,2042,518.0,94.353
+Passenger aviation,AN-H2,hydrogen,2042,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2042,27.0,4.918
+Passenger aviation,AN-H2,drop_in_saf,2043,524.0,95.446
+Passenger aviation,AN-H2,hydrogen,2043,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2043,21.0,3.825
+Passenger aviation,AN-H2,drop_in_saf,2044,532.0,96.903
+Passenger aviation,AN-H2,hydrogen,2044,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2044,13.0,2.368
+Passenger aviation,AN-H2,drop_in_saf,2045,538.0,97.996
+Passenger aviation,AN-H2,hydrogen,2045,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2045,7.0,1.275
+Passenger aviation,AN-H2,drop_in_saf,2046,539.0,98.179
+Passenger aviation,AN-H2,hydrogen,2046,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2046,6.0,1.093
+Passenger aviation,AN-H2,drop_in_saf,2047,541.0,98.543
+Passenger aviation,AN-H2,hydrogen,2047,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2047,4.0,0.729
+Passenger aviation,AN-H2,drop_in_saf,2048,542.0,98.725
+Passenger aviation,AN-H2,hydrogen,2048,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2048,3.0,0.546
+Passenger aviation,AN-H2,drop_in_saf,2049,542.0,98.725
+Passenger aviation,AN-H2,hydrogen,2049,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2049,3.0,0.546
+Passenger aviation,AN-H2,drop_in_saf,2050,544.0,99.089
+Passenger aviation,AN-H2,hydrogen,2050,4.0,0.729
+Passenger aviation,AN-H2,kerosene,2050,1.0,0.182
+Passenger aviation,AN-LowDem,kerosene,2025,474.0,100.0
+Passenger aviation,AN-LowDem,drop_in_saf,2026,247.0,44.991
+Passenger aviation,AN-LowDem,kerosene,2026,302.0,55.009
+Passenger aviation,AN-LowDem,drop_in_saf,2027,255.0,46.448
+Passenger aviation,AN-LowDem,kerosene,2027,294.0,53.552
+Passenger aviation,AN-LowDem,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-LowDem,kerosene,2028,293.0,53.37
+Passenger aviation,AN-LowDem,drop_in_saf,2029,261.0,47.541
+Passenger aviation,AN-LowDem,kerosene,2029,288.0,52.459
+Passenger aviation,AN-LowDem,drop_in_saf,2030,271.0,49.362
+Passenger aviation,AN-LowDem,kerosene,2030,278.0,50.638
+Passenger aviation,AN-LowDem,drop_in_saf,2031,289.0,52.641
+Passenger aviation,AN-LowDem,kerosene,2031,260.0,47.359
+Passenger aviation,AN-LowDem,drop_in_saf,2032,329.0,59.927
+Passenger aviation,AN-LowDem,kerosene,2032,220.0,40.073
+Passenger aviation,AN-LowDem,drop_in_saf,2033,355.0,64.663
+Passenger aviation,AN-LowDem,kerosene,2033,194.0,35.337
+Passenger aviation,AN-LowDem,drop_in_saf,2034,417.0,75.956
+Passenger aviation,AN-LowDem,kerosene,2034,132.0,24.044
+Passenger aviation,AN-LowDem,drop_in_saf,2035,451.0,82.149
+Passenger aviation,AN-LowDem,hydrogen,2035,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2035,94.0,17.122
+Passenger aviation,AN-LowDem,drop_in_saf,2036,464.0,84.517
+Passenger aviation,AN-LowDem,hydrogen,2036,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2036,81.0,14.754
+Passenger aviation,AN-LowDem,drop_in_saf,2037,481.0,87.614
+Passenger aviation,AN-LowDem,hydrogen,2037,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2037,64.0,11.658
+Passenger aviation,AN-LowDem,drop_in_saf,2038,496.0,90.346
+Passenger aviation,AN-LowDem,hydrogen,2038,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2038,49.0,8.925
+Passenger aviation,AN-LowDem,drop_in_saf,2039,504.0,91.803
+Passenger aviation,AN-LowDem,hydrogen,2039,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2039,41.0,7.468
+Passenger aviation,AN-LowDem,drop_in_saf,2040,508.0,92.532
+Passenger aviation,AN-LowDem,hydrogen,2040,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2040,37.0,6.74
+Passenger aviation,AN-LowDem,drop_in_saf,2041,514.0,93.625
+Passenger aviation,AN-LowDem,hydrogen,2041,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2041,31.0,5.647
+Passenger aviation,AN-LowDem,drop_in_saf,2042,518.0,94.353
+Passenger aviation,AN-LowDem,hydrogen,2042,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2042,27.0,4.918
+Passenger aviation,AN-LowDem,drop_in_saf,2043,524.0,95.446
+Passenger aviation,AN-LowDem,hydrogen,2043,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2043,21.0,3.825
+Passenger aviation,AN-LowDem,drop_in_saf,2044,533.0,97.086
+Passenger aviation,AN-LowDem,hydrogen,2044,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2044,12.0,2.186
+Passenger aviation,AN-LowDem,drop_in_saf,2045,537.0,97.814
+Passenger aviation,AN-LowDem,hydrogen,2045,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2045,8.0,1.457
+Passenger aviation,AN-LowDem,drop_in_saf,2046,539.0,98.179
+Passenger aviation,AN-LowDem,hydrogen,2046,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2046,6.0,1.093
+Passenger aviation,AN-LowDem,drop_in_saf,2047,541.0,98.543
+Passenger aviation,AN-LowDem,hydrogen,2047,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2047,4.0,0.729
+Passenger aviation,AN-LowDem,drop_in_saf,2048,542.0,98.725
+Passenger aviation,AN-LowDem,hydrogen,2048,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2048,3.0,0.546
+Passenger aviation,AN-LowDem,drop_in_saf,2049,542.0,98.725
+Passenger aviation,AN-LowDem,hydrogen,2049,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2049,3.0,0.546
+Passenger aviation,AN-LowDem,drop_in_saf,2050,544.0,99.089
+Passenger aviation,AN-LowDem,hydrogen,2050,4.0,0.729
+Passenger aviation,AN-LowDem,kerosene,2050,1.0,0.182
+Passenger aviation,AN-HighDem,kerosene,2025,474.0,100.0
+Passenger aviation,AN-HighDem,drop_in_saf,2026,246.0,44.809
+Passenger aviation,AN-HighDem,kerosene,2026,303.0,55.191
+Passenger aviation,AN-HighDem,drop_in_saf,2027,255.0,46.448
+Passenger aviation,AN-HighDem,kerosene,2027,294.0,53.552
+Passenger aviation,AN-HighDem,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-HighDem,kerosene,2028,293.0,53.37
+Passenger aviation,AN-HighDem,drop_in_saf,2029,261.0,47.541
+Passenger aviation,AN-HighDem,kerosene,2029,288.0,52.459
+Passenger aviation,AN-HighDem,drop_in_saf,2030,271.0,49.362
+Passenger aviation,AN-HighDem,kerosene,2030,278.0,50.638
+Passenger aviation,AN-HighDem,drop_in_saf,2031,285.0,51.913
+Passenger aviation,AN-HighDem,kerosene,2031,264.0,48.087
+Passenger aviation,AN-HighDem,drop_in_saf,2032,325.0,59.199
+Passenger aviation,AN-HighDem,kerosene,2032,224.0,40.801
+Passenger aviation,AN-HighDem,drop_in_saf,2033,350.0,63.752
+Passenger aviation,AN-HighDem,kerosene,2033,199.0,36.248
+Passenger aviation,AN-HighDem,drop_in_saf,2034,412.0,75.046
+Passenger aviation,AN-HighDem,kerosene,2034,137.0,24.954
+Passenger aviation,AN-HighDem,drop_in_saf,2035,445.0,81.056
+Passenger aviation,AN-HighDem,hydrogen,2035,7.0,1.275
+Passenger aviation,AN-HighDem,kerosene,2035,97.0,17.668
+Passenger aviation,AN-HighDem,drop_in_saf,2036,455.0,82.878
+Passenger aviation,AN-HighDem,hydrogen,2036,7.0,1.275
+Passenger aviation,AN-HighDem,kerosene,2036,87.0,15.847
+Passenger aviation,AN-HighDem,drop_in_saf,2037,472.0,85.974
+Passenger aviation,AN-HighDem,hydrogen,2037,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2037,69.0,12.568
+Passenger aviation,AN-HighDem,drop_in_saf,2038,486.0,88.525
+Passenger aviation,AN-HighDem,hydrogen,2038,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2038,55.0,10.018
+Passenger aviation,AN-HighDem,drop_in_saf,2039,493.0,89.8
+Passenger aviation,AN-HighDem,hydrogen,2039,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2039,48.0,8.743
+Passenger aviation,AN-HighDem,drop_in_saf,2040,500.0,91.075
+Passenger aviation,AN-HighDem,hydrogen,2040,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2040,41.0,7.468
+Passenger aviation,AN-HighDem,drop_in_saf,2041,506.0,92.168
+Passenger aviation,AN-HighDem,hydrogen,2041,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2041,35.0,6.375
+Passenger aviation,AN-HighDem,drop_in_saf,2042,510.0,92.896
+Passenger aviation,AN-HighDem,hydrogen,2042,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2042,31.0,5.647
+Passenger aviation,AN-HighDem,drop_in_saf,2043,515.0,93.807
+Passenger aviation,AN-HighDem,hydrogen,2043,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2043,26.0,4.736
+Passenger aviation,AN-HighDem,drop_in_saf,2044,522.0,95.082
+Passenger aviation,AN-HighDem,hydrogen,2044,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2044,19.0,3.461
+Passenger aviation,AN-HighDem,drop_in_saf,2045,531.0,96.721
+Passenger aviation,AN-HighDem,hydrogen,2045,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2045,10.0,1.821
+Passenger aviation,AN-HighDem,drop_in_saf,2046,534.0,97.268
+Passenger aviation,AN-HighDem,hydrogen,2046,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2046,7.0,1.275
+Passenger aviation,AN-HighDem,drop_in_saf,2047,535.0,97.45
+Passenger aviation,AN-HighDem,hydrogen,2047,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2047,6.0,1.093
+Passenger aviation,AN-HighDem,drop_in_saf,2048,538.0,97.996
+Passenger aviation,AN-HighDem,hydrogen,2048,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2048,3.0,0.546
+Passenger aviation,AN-HighDem,drop_in_saf,2049,538.0,97.996
+Passenger aviation,AN-HighDem,hydrogen,2049,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2049,3.0,0.546
+Passenger aviation,AN-HighDem,drop_in_saf,2050,540.0,98.361
+Passenger aviation,AN-HighDem,hydrogen,2050,8.0,1.457
+Passenger aviation,AN-HighDem,kerosene,2050,1.0,0.182
+Passenger aviation,AN-ExPol,kerosene,2025,474.0,100.0
+Passenger aviation,AN-ExPol,drop_in_saf,2026,244.0,44.444
+Passenger aviation,AN-ExPol,kerosene,2026,305.0,55.556
+Passenger aviation,AN-ExPol,drop_in_saf,2027,252.0,45.902
+Passenger aviation,AN-ExPol,kerosene,2027,297.0,54.098
+Passenger aviation,AN-ExPol,drop_in_saf,2028,256.0,46.63
+Passenger aviation,AN-ExPol,kerosene,2028,293.0,53.37
+Passenger aviation,AN-ExPol,drop_in_saf,2029,257.0,46.812
+Passenger aviation,AN-ExPol,kerosene,2029,292.0,53.188
+Passenger aviation,AN-ExPol,drop_in_saf,2030,258.0,46.995
+Passenger aviation,AN-ExPol,kerosene,2030,291.0,53.005
+Passenger aviation,AN-ExPol,drop_in_saf,2031,267.0,48.634
+Passenger aviation,AN-ExPol,kerosene,2031,282.0,51.366
+Passenger aviation,AN-ExPol,drop_in_saf,2032,271.0,49.362
+Passenger aviation,AN-ExPol,kerosene,2032,278.0,50.638
+Passenger aviation,AN-ExPol,drop_in_saf,2033,281.0,51.184
+Passenger aviation,AN-ExPol,kerosene,2033,268.0,48.816
+Passenger aviation,AN-ExPol,drop_in_saf,2034,313.0,57.013
+Passenger aviation,AN-ExPol,kerosene,2034,236.0,42.987
+Passenger aviation,AN-ExPol,drop_in_saf,2035,341.0,62.113
+Passenger aviation,AN-ExPol,kerosene,2035,208.0,37.887
+Passenger aviation,AN-ExPol,drop_in_saf,2036,359.0,65.392
+Passenger aviation,AN-ExPol,kerosene,2036,190.0,34.608
+Passenger aviation,AN-ExPol,drop_in_saf,2037,402.0,73.224
+Passenger aviation,AN-ExPol,kerosene,2037,147.0,26.776
+Passenger aviation,AN-ExPol,drop_in_saf,2038,420.0,76.503
+Passenger aviation,AN-ExPol,kerosene,2038,129.0,23.497
+Passenger aviation,AN-ExPol,drop_in_saf,2039,443.0,80.692
+Passenger aviation,AN-ExPol,kerosene,2039,106.0,19.308
+Passenger aviation,AN-ExPol,drop_in_saf,2040,454.0,82.696
+Passenger aviation,AN-ExPol,kerosene,2040,95.0,17.304
+Passenger aviation,AN-ExPol,drop_in_saf,2041,456.0,83.06
+Passenger aviation,AN-ExPol,kerosene,2041,93.0,16.94
+Passenger aviation,AN-ExPol,drop_in_saf,2042,476.0,86.703
+Passenger aviation,AN-ExPol,kerosene,2042,73.0,13.297
+Passenger aviation,AN-ExPol,drop_in_saf,2043,489.0,89.071
+Passenger aviation,AN-ExPol,kerosene,2043,60.0,10.929
+Passenger aviation,AN-ExPol,drop_in_saf,2044,506.0,92.168
+Passenger aviation,AN-ExPol,kerosene,2044,43.0,7.832
+Passenger aviation,AN-ExPol,drop_in_saf,2045,513.0,93.443
+Passenger aviation,AN-ExPol,kerosene,2045,36.0,6.557
+Passenger aviation,AN-ExPol,drop_in_saf,2046,527.0,95.993
+Passenger aviation,AN-ExPol,kerosene,2046,22.0,4.007
+Passenger aviation,AN-ExPol,drop_in_saf,2047,537.0,97.814
+Passenger aviation,AN-ExPol,kerosene,2047,12.0,2.186
+Passenger aviation,AN-ExPol,drop_in_saf,2048,543.0,98.907
+Passenger aviation,AN-ExPol,kerosene,2048,6.0,1.093
+Passenger aviation,AN-ExPol,drop_in_saf,2049,546.0,99.454
+Passenger aviation,AN-ExPol,kerosene,2049,3.0,0.546
+Passenger aviation,AN-ExPol,drop_in_saf,2050,548.0,99.818
+Passenger aviation,AN-ExPol,kerosene,2050,1.0,0.182
+Passenger aviation,Worst-case mean,kerosene,2025,474.0,100.0
+Passenger aviation,Worst-case mean,drop_in_saf,2026,246.0,44.809
+Passenger aviation,Worst-case mean,kerosene,2026,303.0,55.191
+Passenger aviation,Worst-case mean,drop_in_saf,2027,255.0,46.448
+Passenger aviation,Worst-case mean,kerosene,2027,294.0,53.552
+Passenger aviation,Worst-case mean,drop_in_saf,2028,256.0,46.63
+Passenger aviation,Worst-case mean,kerosene,2028,293.0,53.37
+Passenger aviation,Worst-case mean,drop_in_saf,2029,261.0,47.541
+Passenger aviation,Worst-case mean,kerosene,2029,288.0,52.459
+Passenger aviation,Worst-case mean,drop_in_saf,2030,271.0,49.362
+Passenger aviation,Worst-case mean,kerosene,2030,278.0,50.638
+Passenger aviation,Worst-case mean,drop_in_saf,2031,285.0,51.913
+Passenger aviation,Worst-case mean,kerosene,2031,264.0,48.087
+Passenger aviation,Worst-case mean,drop_in_saf,2032,325.0,59.199
+Passenger aviation,Worst-case mean,kerosene,2032,224.0,40.801
+Passenger aviation,Worst-case mean,drop_in_saf,2033,351.0,63.934
+Passenger aviation,Worst-case mean,kerosene,2033,198.0,36.066
+Passenger aviation,Worst-case mean,drop_in_saf,2034,413.0,75.228
+Passenger aviation,Worst-case mean,kerosene,2034,136.0,24.772
+Passenger aviation,Worst-case mean,drop_in_saf,2035,448.0,81.603
+Passenger aviation,Worst-case mean,hydrogen,2035,6.0,1.093
+Passenger aviation,Worst-case mean,kerosene,2035,95.0,17.304
+Passenger aviation,Worst-case mean,drop_in_saf,2036,457.0,83.242
+Passenger aviation,Worst-case mean,hydrogen,2036,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2036,85.0,15.483
+Passenger aviation,Worst-case mean,drop_in_saf,2037,474.0,86.339
+Passenger aviation,Worst-case mean,hydrogen,2037,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2037,68.0,12.386
+Passenger aviation,Worst-case mean,drop_in_saf,2038,488.0,88.889
+Passenger aviation,Worst-case mean,hydrogen,2038,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2038,54.0,9.836
+Passenger aviation,Worst-case mean,drop_in_saf,2039,494.0,89.982
+Passenger aviation,Worst-case mean,hydrogen,2039,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2039,48.0,8.743
+Passenger aviation,Worst-case mean,drop_in_saf,2040,502.0,91.439
+Passenger aviation,Worst-case mean,hydrogen,2040,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2040,40.0,7.286
+Passenger aviation,Worst-case mean,drop_in_saf,2041,507.0,92.35
+Passenger aviation,Worst-case mean,hydrogen,2041,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2041,35.0,6.375
+Passenger aviation,Worst-case mean,drop_in_saf,2042,511.0,93.078
+Passenger aviation,Worst-case mean,hydrogen,2042,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2042,31.0,5.647
+Passenger aviation,Worst-case mean,drop_in_saf,2043,518.0,94.353
+Passenger aviation,Worst-case mean,hydrogen,2043,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2043,24.0,4.372
+Passenger aviation,Worst-case mean,drop_in_saf,2044,524.0,95.446
+Passenger aviation,Worst-case mean,hydrogen,2044,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2044,18.0,3.279
+Passenger aviation,Worst-case mean,drop_in_saf,2045,533.0,97.086
+Passenger aviation,Worst-case mean,hydrogen,2045,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2045,9.0,1.639
+Passenger aviation,Worst-case mean,drop_in_saf,2046,535.0,97.45
+Passenger aviation,Worst-case mean,hydrogen,2046,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2046,7.0,1.275
+Passenger aviation,Worst-case mean,drop_in_saf,2047,537.0,97.814
+Passenger aviation,Worst-case mean,hydrogen,2047,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2047,5.0,0.911
+Passenger aviation,Worst-case mean,drop_in_saf,2048,539.0,98.179
+Passenger aviation,Worst-case mean,hydrogen,2048,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2048,3.0,0.546
+Passenger aviation,Worst-case mean,drop_in_saf,2049,539.0,98.179
+Passenger aviation,Worst-case mean,hydrogen,2049,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2049,3.0,0.546
+Passenger aviation,Worst-case mean,drop_in_saf,2050,541.0,98.543
+Passenger aviation,Worst-case mean,hydrogen,2050,7.0,1.275
+Passenger aviation,Worst-case mean,kerosene,2050,1.0,0.182
+Passenger aviation,Worst-case ES,kerosene,2025,474.0,100.0
+Passenger aviation,Worst-case ES,drop_in_saf,2026,248.0,45.173
+Passenger aviation,Worst-case ES,kerosene,2026,301.0,54.827
+Passenger aviation,Worst-case ES,drop_in_saf,2027,255.0,46.448
+Passenger aviation,Worst-case ES,kerosene,2027,294.0,53.552
+Passenger aviation,Worst-case ES,drop_in_saf,2028,256.0,46.63
+Passenger aviation,Worst-case ES,kerosene,2028,293.0,53.37
+Passenger aviation,Worst-case ES,drop_in_saf,2029,263.0,47.905
+Passenger aviation,Worst-case ES,kerosene,2029,286.0,52.095
+Passenger aviation,Worst-case ES,drop_in_saf,2030,273.0,49.727
+Passenger aviation,Worst-case ES,kerosene,2030,276.0,50.273
+Passenger aviation,Worst-case ES,drop_in_saf,2031,296.0,53.916
+Passenger aviation,Worst-case ES,kerosene,2031,253.0,46.084
+Passenger aviation,Worst-case ES,drop_in_saf,2032,334.0,60.838
+Passenger aviation,Worst-case ES,kerosene,2032,215.0,39.162
+Passenger aviation,Worst-case ES,drop_in_saf,2033,365.0,66.485
+Passenger aviation,Worst-case ES,kerosene,2033,184.0,33.515
+Passenger aviation,Worst-case ES,drop_in_saf,2034,428.0,77.96
+Passenger aviation,Worst-case ES,kerosene,2034,121.0,22.04
+Passenger aviation,Worst-case ES,drop_in_saf,2035,453.0,82.514
+Passenger aviation,Worst-case ES,hydrogen,2035,7.0,1.275
+Passenger aviation,Worst-case ES,kerosene,2035,89.0,16.211
+Passenger aviation,Worst-case ES,drop_in_saf,2036,466.0,84.882
+Passenger aviation,Worst-case ES,hydrogen,2036,9.0,1.639
+Passenger aviation,Worst-case ES,kerosene,2036,74.0,13.479
+Passenger aviation,Worst-case ES,drop_in_saf,2037,480.0,87.432
+Passenger aviation,Worst-case ES,hydrogen,2037,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2037,59.0,10.747
+Passenger aviation,Worst-case ES,drop_in_saf,2038,491.0,89.435
+Passenger aviation,Worst-case ES,hydrogen,2038,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2038,48.0,8.743
+Passenger aviation,Worst-case ES,drop_in_saf,2039,495.0,90.164
+Passenger aviation,Worst-case ES,hydrogen,2039,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2039,44.0,8.015
+Passenger aviation,Worst-case ES,drop_in_saf,2040,500.0,91.075
+Passenger aviation,Worst-case ES,hydrogen,2040,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2040,39.0,7.104
+Passenger aviation,Worst-case ES,drop_in_saf,2041,504.0,91.803
+Passenger aviation,Worst-case ES,hydrogen,2041,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2041,35.0,6.375
+Passenger aviation,Worst-case ES,drop_in_saf,2042,509.0,92.714
+Passenger aviation,Worst-case ES,hydrogen,2042,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2042,30.0,5.464
+Passenger aviation,Worst-case ES,drop_in_saf,2043,514.0,93.625
+Passenger aviation,Worst-case ES,hydrogen,2043,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2043,25.0,4.554
+Passenger aviation,Worst-case ES,drop_in_saf,2044,520.0,94.718
+Passenger aviation,Worst-case ES,hydrogen,2044,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2044,19.0,3.461
+Passenger aviation,Worst-case ES,drop_in_saf,2045,529.0,96.357
+Passenger aviation,Worst-case ES,hydrogen,2045,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2045,10.0,1.821
+Passenger aviation,Worst-case ES,drop_in_saf,2046,532.0,96.903
+Passenger aviation,Worst-case ES,hydrogen,2046,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2046,7.0,1.275
+Passenger aviation,Worst-case ES,drop_in_saf,2047,533.0,97.086
+Passenger aviation,Worst-case ES,hydrogen,2047,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2047,6.0,1.093
+Passenger aviation,Worst-case ES,drop_in_saf,2048,536.0,97.632
+Passenger aviation,Worst-case ES,hydrogen,2048,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2048,3.0,0.546
+Passenger aviation,Worst-case ES,drop_in_saf,2049,536.0,97.632
+Passenger aviation,Worst-case ES,hydrogen,2049,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2049,3.0,0.546
+Passenger aviation,Worst-case ES,drop_in_saf,2050,538.0,97.996
+Passenger aviation,Worst-case ES,hydrogen,2050,10.0,1.821
+Passenger aviation,Worst-case ES,kerosene,2050,1.0,0.182
+Air cargo,AN-Mix,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-Mix,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-Mix,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-Mix,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-Mix,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-Mix,drop_in_saf_freight,2028,57.0,51.351
+Air cargo,AN-Mix,kerosene_freight,2028,54.0,48.649
+Air cargo,AN-Mix,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-Mix,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-Mix,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-Mix,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-Mix,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-Mix,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-Mix,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-Mix,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-Mix,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-Mix,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-Mix,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-Mix,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-Mix,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-Mix,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-Mix,drop_in_saf_freight,2034,73.0,57.48
+Air cargo,AN-Mix,hydrogen_freight,2034,9.0,7.087
+Air cargo,AN-Mix,kerosene_freight,2034,45.0,35.433
+Air cargo,AN-Mix,drop_in_saf_freight,2035,89.0,60.135
+Air cargo,AN-Mix,hydrogen_freight,2035,19.0,12.838
+Air cargo,AN-Mix,kerosene_freight,2035,40.0,27.027
+Air cargo,AN-Mix,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,AN-Mix,hydrogen_freight,2036,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2036,39.0,26.351
+Air cargo,AN-Mix,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,AN-Mix,hydrogen_freight,2037,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2037,39.0,26.351
+Air cargo,AN-Mix,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,AN-Mix,hydrogen_freight,2038,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2038,39.0,26.351
+Air cargo,AN-Mix,drop_in_saf_freight,2039,90.0,60.811
+Air cargo,AN-Mix,hydrogen_freight,2039,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2039,38.0,25.676
+Air cargo,AN-Mix,drop_in_saf_freight,2040,91.0,61.486
+Air cargo,AN-Mix,hydrogen_freight,2040,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2040,37.0,25.0
+Air cargo,AN-Mix,drop_in_saf_freight,2041,92.0,62.162
+Air cargo,AN-Mix,hydrogen_freight,2041,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2041,36.0,24.324
+Air cargo,AN-Mix,drop_in_saf_freight,2042,93.0,62.838
+Air cargo,AN-Mix,hydrogen_freight,2042,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2042,35.0,23.649
+Air cargo,AN-Mix,drop_in_saf_freight,2043,103.0,69.595
+Air cargo,AN-Mix,hydrogen_freight,2043,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2043,25.0,16.892
+Air cargo,AN-Mix,drop_in_saf_freight,2044,109.0,73.649
+Air cargo,AN-Mix,hydrogen_freight,2044,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2044,19.0,12.838
+Air cargo,AN-Mix,drop_in_saf_freight,2045,114.0,77.027
+Air cargo,AN-Mix,hydrogen_freight,2045,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2045,14.0,9.459
+Air cargo,AN-Mix,drop_in_saf_freight,2046,116.0,78.378
+Air cargo,AN-Mix,hydrogen_freight,2046,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2046,12.0,8.108
+Air cargo,AN-Mix,drop_in_saf_freight,2047,118.0,79.73
+Air cargo,AN-Mix,hydrogen_freight,2047,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2047,10.0,6.757
+Air cargo,AN-Mix,drop_in_saf_freight,2048,121.0,81.757
+Air cargo,AN-Mix,hydrogen_freight,2048,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2048,7.0,4.73
+Air cargo,AN-Mix,drop_in_saf_freight,2049,121.0,81.757
+Air cargo,AN-Mix,hydrogen_freight,2049,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2049,7.0,4.73
+Air cargo,AN-Mix,drop_in_saf_freight,2050,124.0,83.784
+Air cargo,AN-Mix,hydrogen_freight,2050,20.0,13.514
+Air cargo,AN-Mix,kerosene_freight,2050,4.0,2.703
+Air cargo,AN-Elec,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-Elec,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-Elec,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-Elec,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-Elec,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-Elec,drop_in_saf_freight,2028,57.0,51.351
+Air cargo,AN-Elec,kerosene_freight,2028,54.0,48.649
+Air cargo,AN-Elec,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-Elec,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-Elec,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-Elec,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-Elec,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-Elec,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-Elec,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-Elec,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-Elec,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-Elec,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-Elec,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-Elec,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-Elec,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-Elec,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-Elec,drop_in_saf_freight,2034,73.0,57.48
+Air cargo,AN-Elec,hydrogen_freight,2034,9.0,7.087
+Air cargo,AN-Elec,kerosene_freight,2034,45.0,35.433
+Air cargo,AN-Elec,drop_in_saf_freight,2035,89.0,60.135
+Air cargo,AN-Elec,hydrogen_freight,2035,19.0,12.838
+Air cargo,AN-Elec,kerosene_freight,2035,40.0,27.027
+Air cargo,AN-Elec,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,AN-Elec,hydrogen_freight,2036,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2036,39.0,26.351
+Air cargo,AN-Elec,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,AN-Elec,hydrogen_freight,2037,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2037,39.0,26.351
+Air cargo,AN-Elec,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,AN-Elec,hydrogen_freight,2038,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2038,39.0,26.351
+Air cargo,AN-Elec,drop_in_saf_freight,2039,90.0,60.811
+Air cargo,AN-Elec,hydrogen_freight,2039,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2039,38.0,25.676
+Air cargo,AN-Elec,drop_in_saf_freight,2040,91.0,61.486
+Air cargo,AN-Elec,hydrogen_freight,2040,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2040,37.0,25.0
+Air cargo,AN-Elec,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,AN-Elec,hydrogen_freight,2041,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2041,37.0,25.0
+Air cargo,AN-Elec,drop_in_saf_freight,2042,93.0,62.838
+Air cargo,AN-Elec,hydrogen_freight,2042,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2042,35.0,23.649
+Air cargo,AN-Elec,drop_in_saf_freight,2043,103.0,69.595
+Air cargo,AN-Elec,hydrogen_freight,2043,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2043,25.0,16.892
+Air cargo,AN-Elec,drop_in_saf_freight,2044,108.0,72.973
+Air cargo,AN-Elec,hydrogen_freight,2044,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2044,20.0,13.514
+Air cargo,AN-Elec,drop_in_saf_freight,2045,114.0,77.027
+Air cargo,AN-Elec,hydrogen_freight,2045,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2045,14.0,9.459
+Air cargo,AN-Elec,drop_in_saf_freight,2046,115.0,77.703
+Air cargo,AN-Elec,hydrogen_freight,2046,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2046,13.0,8.784
+Air cargo,AN-Elec,drop_in_saf_freight,2047,118.0,79.73
+Air cargo,AN-Elec,hydrogen_freight,2047,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2047,10.0,6.757
+Air cargo,AN-Elec,drop_in_saf_freight,2048,121.0,81.757
+Air cargo,AN-Elec,hydrogen_freight,2048,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2048,7.0,4.73
+Air cargo,AN-Elec,drop_in_saf_freight,2049,121.0,81.757
+Air cargo,AN-Elec,hydrogen_freight,2049,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2049,7.0,4.73
+Air cargo,AN-Elec,drop_in_saf_freight,2050,124.0,83.784
+Air cargo,AN-Elec,hydrogen_freight,2050,20.0,13.514
+Air cargo,AN-Elec,kerosene_freight,2050,4.0,2.703
+Air cargo,AN-H2,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-H2,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-H2,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-H2,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-H2,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-H2,drop_in_saf_freight,2028,56.0,50.45
+Air cargo,AN-H2,kerosene_freight,2028,55.0,49.55
+Air cargo,AN-H2,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-H2,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-H2,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-H2,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-H2,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-H2,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-H2,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-H2,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-H2,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-H2,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-H2,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-H2,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-H2,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-H2,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-H2,drop_in_saf_freight,2034,72.0,56.693
+Air cargo,AN-H2,hydrogen_freight,2034,9.0,7.087
+Air cargo,AN-H2,kerosene_freight,2034,46.0,36.22
+Air cargo,AN-H2,drop_in_saf_freight,2035,89.0,60.135
+Air cargo,AN-H2,hydrogen_freight,2035,19.0,12.838
+Air cargo,AN-H2,kerosene_freight,2035,40.0,27.027
+Air cargo,AN-H2,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,AN-H2,hydrogen_freight,2036,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2036,39.0,26.351
+Air cargo,AN-H2,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,AN-H2,hydrogen_freight,2037,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2037,39.0,26.351
+Air cargo,AN-H2,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,AN-H2,hydrogen_freight,2038,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2038,39.0,26.351
+Air cargo,AN-H2,drop_in_saf_freight,2039,90.0,60.811
+Air cargo,AN-H2,hydrogen_freight,2039,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2039,38.0,25.676
+Air cargo,AN-H2,drop_in_saf_freight,2040,90.0,60.811
+Air cargo,AN-H2,hydrogen_freight,2040,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2040,38.0,25.676
+Air cargo,AN-H2,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,AN-H2,hydrogen_freight,2041,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2041,37.0,25.0
+Air cargo,AN-H2,drop_in_saf_freight,2042,92.0,62.162
+Air cargo,AN-H2,hydrogen_freight,2042,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2042,36.0,24.324
+Air cargo,AN-H2,drop_in_saf_freight,2043,97.0,65.541
+Air cargo,AN-H2,hydrogen_freight,2043,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2043,31.0,20.946
+Air cargo,AN-H2,drop_in_saf_freight,2044,102.0,68.919
+Air cargo,AN-H2,hydrogen_freight,2044,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2044,26.0,17.568
+Air cargo,AN-H2,drop_in_saf_freight,2045,107.0,72.297
+Air cargo,AN-H2,hydrogen_freight,2045,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2045,21.0,14.189
+Air cargo,AN-H2,drop_in_saf_freight,2046,112.0,75.676
+Air cargo,AN-H2,hydrogen_freight,2046,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2046,16.0,10.811
+Air cargo,AN-H2,drop_in_saf_freight,2047,114.0,77.027
+Air cargo,AN-H2,hydrogen_freight,2047,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2047,14.0,9.459
+Air cargo,AN-H2,drop_in_saf_freight,2048,120.0,81.081
+Air cargo,AN-H2,hydrogen_freight,2048,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2048,8.0,5.405
+Air cargo,AN-H2,drop_in_saf_freight,2049,121.0,81.757
+Air cargo,AN-H2,hydrogen_freight,2049,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2049,7.0,4.73
+Air cargo,AN-H2,drop_in_saf_freight,2050,123.0,83.108
+Air cargo,AN-H2,hydrogen_freight,2050,20.0,13.514
+Air cargo,AN-H2,kerosene_freight,2050,5.0,3.378
+Air cargo,AN-LowDem,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-LowDem,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-LowDem,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-LowDem,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-LowDem,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-LowDem,drop_in_saf_freight,2028,54.0,48.649
+Air cargo,AN-LowDem,kerosene_freight,2028,57.0,51.351
+Air cargo,AN-LowDem,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-LowDem,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-LowDem,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-LowDem,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-LowDem,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-LowDem,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-LowDem,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-LowDem,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-LowDem,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-LowDem,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-LowDem,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-LowDem,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-LowDem,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-LowDem,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-LowDem,drop_in_saf_freight,2034,71.0,56.349
+Air cargo,AN-LowDem,hydrogen_freight,2034,7.0,5.556
+Air cargo,AN-LowDem,kerosene_freight,2034,48.0,38.095
+Air cargo,AN-LowDem,drop_in_saf_freight,2035,89.0,60.135
+Air cargo,AN-LowDem,hydrogen_freight,2035,19.0,12.838
+Air cargo,AN-LowDem,kerosene_freight,2035,40.0,27.027
+Air cargo,AN-LowDem,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,AN-LowDem,hydrogen_freight,2036,19.0,12.838
+Air cargo,AN-LowDem,kerosene_freight,2036,40.0,27.027
+Air cargo,AN-LowDem,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,AN-LowDem,hydrogen_freight,2037,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2037,39.0,26.351
+Air cargo,AN-LowDem,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,AN-LowDem,hydrogen_freight,2038,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2038,39.0,26.351
+Air cargo,AN-LowDem,drop_in_saf_freight,2039,90.0,60.811
+Air cargo,AN-LowDem,hydrogen_freight,2039,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2039,38.0,25.676
+Air cargo,AN-LowDem,drop_in_saf_freight,2040,90.0,60.811
+Air cargo,AN-LowDem,hydrogen_freight,2040,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2040,38.0,25.676
+Air cargo,AN-LowDem,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,AN-LowDem,hydrogen_freight,2041,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2041,37.0,25.0
+Air cargo,AN-LowDem,drop_in_saf_freight,2042,92.0,62.162
+Air cargo,AN-LowDem,hydrogen_freight,2042,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2042,36.0,24.324
+Air cargo,AN-LowDem,drop_in_saf_freight,2043,97.0,65.541
+Air cargo,AN-LowDem,hydrogen_freight,2043,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2043,31.0,20.946
+Air cargo,AN-LowDem,drop_in_saf_freight,2044,103.0,69.595
+Air cargo,AN-LowDem,hydrogen_freight,2044,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2044,25.0,16.892
+Air cargo,AN-LowDem,drop_in_saf_freight,2045,108.0,72.973
+Air cargo,AN-LowDem,hydrogen_freight,2045,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2045,20.0,13.514
+Air cargo,AN-LowDem,drop_in_saf_freight,2046,112.0,75.676
+Air cargo,AN-LowDem,hydrogen_freight,2046,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2046,16.0,10.811
+Air cargo,AN-LowDem,drop_in_saf_freight,2047,114.0,77.027
+Air cargo,AN-LowDem,hydrogen_freight,2047,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2047,14.0,9.459
+Air cargo,AN-LowDem,drop_in_saf_freight,2048,120.0,81.081
+Air cargo,AN-LowDem,hydrogen_freight,2048,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2048,8.0,5.405
+Air cargo,AN-LowDem,drop_in_saf_freight,2049,121.0,81.757
+Air cargo,AN-LowDem,hydrogen_freight,2049,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2049,7.0,4.73
+Air cargo,AN-LowDem,drop_in_saf_freight,2050,123.0,83.108
+Air cargo,AN-LowDem,hydrogen_freight,2050,20.0,13.514
+Air cargo,AN-LowDem,kerosene_freight,2050,5.0,3.378
+Air cargo,AN-HighDem,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-HighDem,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-HighDem,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-HighDem,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-HighDem,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-HighDem,drop_in_saf_freight,2028,50.0,45.045
+Air cargo,AN-HighDem,kerosene_freight,2028,61.0,54.955
+Air cargo,AN-HighDem,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-HighDem,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-HighDem,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-HighDem,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-HighDem,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-HighDem,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-HighDem,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-HighDem,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-HighDem,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-HighDem,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-HighDem,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-HighDem,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-HighDem,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-HighDem,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-HighDem,drop_in_saf_freight,2034,71.0,55.906
+Air cargo,AN-HighDem,hydrogen_freight,2034,9.0,7.087
+Air cargo,AN-HighDem,kerosene_freight,2034,47.0,37.008
+Air cargo,AN-HighDem,drop_in_saf_freight,2035,88.0,59.459
+Air cargo,AN-HighDem,hydrogen_freight,2035,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2035,40.0,27.027
+Air cargo,AN-HighDem,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,AN-HighDem,hydrogen_freight,2036,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2036,39.0,26.351
+Air cargo,AN-HighDem,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,AN-HighDem,hydrogen_freight,2037,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2037,39.0,26.351
+Air cargo,AN-HighDem,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,AN-HighDem,hydrogen_freight,2038,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2038,39.0,26.351
+Air cargo,AN-HighDem,drop_in_saf_freight,2039,89.0,60.135
+Air cargo,AN-HighDem,hydrogen_freight,2039,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2039,39.0,26.351
+Air cargo,AN-HighDem,drop_in_saf_freight,2040,90.0,60.811
+Air cargo,AN-HighDem,hydrogen_freight,2040,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2040,38.0,25.676
+Air cargo,AN-HighDem,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,AN-HighDem,hydrogen_freight,2041,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2041,37.0,25.0
+Air cargo,AN-HighDem,drop_in_saf_freight,2042,91.0,61.486
+Air cargo,AN-HighDem,hydrogen_freight,2042,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2042,37.0,25.0
+Air cargo,AN-HighDem,drop_in_saf_freight,2043,92.0,62.162
+Air cargo,AN-HighDem,hydrogen_freight,2043,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2043,36.0,24.324
+Air cargo,AN-HighDem,drop_in_saf_freight,2044,97.0,65.541
+Air cargo,AN-HighDem,hydrogen_freight,2044,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2044,31.0,20.946
+Air cargo,AN-HighDem,drop_in_saf_freight,2045,97.0,65.541
+Air cargo,AN-HighDem,hydrogen_freight,2045,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2045,31.0,20.946
+Air cargo,AN-HighDem,drop_in_saf_freight,2046,102.0,68.919
+Air cargo,AN-HighDem,hydrogen_freight,2046,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2046,26.0,17.568
+Air cargo,AN-HighDem,drop_in_saf_freight,2047,107.0,72.297
+Air cargo,AN-HighDem,hydrogen_freight,2047,20.0,13.514
+Air cargo,AN-HighDem,kerosene_freight,2047,21.0,14.189
+Air cargo,AN-HighDem,drop_in_saf_freight,2048,111.0,74.497
+Air cargo,AN-HighDem,hydrogen_freight,2048,23.0,15.436
+Air cargo,AN-HighDem,kerosene_freight,2048,15.0,10.067
+Air cargo,AN-HighDem,drop_in_saf_freight,2049,116.0,77.852
+Air cargo,AN-HighDem,hydrogen_freight,2049,23.0,15.436
+Air cargo,AN-HighDem,kerosene_freight,2049,10.0,6.711
+Air cargo,AN-HighDem,drop_in_saf_freight,2050,119.0,79.866
+Air cargo,AN-HighDem,hydrogen_freight,2050,23.0,15.436
+Air cargo,AN-HighDem,kerosene_freight,2050,7.0,4.698
+Air cargo,AN-ExPol,kerosene_freight,2025,74.0,100.0
+Air cargo,AN-ExPol,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,AN-ExPol,kerosene_freight,2026,69.0,62.162
+Air cargo,AN-ExPol,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,AN-ExPol,kerosene_freight,2027,67.0,60.36
+Air cargo,AN-ExPol,drop_in_saf_freight,2028,45.0,40.541
+Air cargo,AN-ExPol,kerosene_freight,2028,66.0,59.459
+Air cargo,AN-ExPol,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,AN-ExPol,kerosene_freight,2029,49.0,44.144
+Air cargo,AN-ExPol,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,AN-ExPol,hydrogen_freight,2030,7.0,5.556
+Air cargo,AN-ExPol,kerosene_freight,2030,49.0,38.889
+Air cargo,AN-ExPol,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,AN-ExPol,hydrogen_freight,2031,7.0,5.556
+Air cargo,AN-ExPol,kerosene_freight,2031,48.0,38.095
+Air cargo,AN-ExPol,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,AN-ExPol,hydrogen_freight,2032,7.0,5.556
+Air cargo,AN-ExPol,kerosene_freight,2032,48.0,38.095
+Air cargo,AN-ExPol,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,AN-ExPol,hydrogen_freight,2033,7.0,5.556
+Air cargo,AN-ExPol,kerosene_freight,2033,48.0,38.095
+Air cargo,AN-ExPol,drop_in_saf_freight,2034,71.0,56.349
+Air cargo,AN-ExPol,hydrogen_freight,2034,7.0,5.556
+Air cargo,AN-ExPol,kerosene_freight,2034,48.0,38.095
+Air cargo,AN-ExPol,drop_in_saf_freight,2035,83.0,56.463
+Air cargo,AN-ExPol,hydrogen_freight,2035,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2035,48.0,32.653
+Air cargo,AN-ExPol,drop_in_saf_freight,2036,83.0,56.463
+Air cargo,AN-ExPol,hydrogen_freight,2036,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2036,48.0,32.653
+Air cargo,AN-ExPol,drop_in_saf_freight,2037,83.0,56.463
+Air cargo,AN-ExPol,hydrogen_freight,2037,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2037,48.0,32.653
+Air cargo,AN-ExPol,drop_in_saf_freight,2038,83.0,56.463
+Air cargo,AN-ExPol,hydrogen_freight,2038,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2038,48.0,32.653
+Air cargo,AN-ExPol,drop_in_saf_freight,2039,86.0,58.503
+Air cargo,AN-ExPol,hydrogen_freight,2039,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2039,45.0,30.612
+Air cargo,AN-ExPol,drop_in_saf_freight,2040,89.0,60.544
+Air cargo,AN-ExPol,hydrogen_freight,2040,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2040,42.0,28.571
+Air cargo,AN-ExPol,drop_in_saf_freight,2041,89.0,60.544
+Air cargo,AN-ExPol,hydrogen_freight,2041,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2041,42.0,28.571
+Air cargo,AN-ExPol,drop_in_saf_freight,2042,89.0,60.544
+Air cargo,AN-ExPol,hydrogen_freight,2042,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2042,42.0,28.571
+Air cargo,AN-ExPol,drop_in_saf_freight,2043,91.0,61.905
+Air cargo,AN-ExPol,hydrogen_freight,2043,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2043,40.0,27.211
+Air cargo,AN-ExPol,drop_in_saf_freight,2044,91.0,61.905
+Air cargo,AN-ExPol,hydrogen_freight,2044,16.0,10.884
+Air cargo,AN-ExPol,kerosene_freight,2044,40.0,27.211
+Air cargo,AN-ExPol,drop_in_saf_freight,2045,93.0,63.265
+Air cargo,AN-ExPol,hydrogen_freight,2045,17.0,11.565
+Air cargo,AN-ExPol,kerosene_freight,2045,37.0,25.17
+Air cargo,AN-ExPol,drop_in_saf_freight,2046,96.0,64.865
+Air cargo,AN-ExPol,hydrogen_freight,2046,19.0,12.838
+Air cargo,AN-ExPol,kerosene_freight,2046,33.0,22.297
+Air cargo,AN-ExPol,drop_in_saf_freight,2047,96.0,64.865
+Air cargo,AN-ExPol,hydrogen_freight,2047,19.0,12.838
+Air cargo,AN-ExPol,kerosene_freight,2047,33.0,22.297
+Air cargo,AN-ExPol,drop_in_saf_freight,2048,97.0,65.541
+Air cargo,AN-ExPol,hydrogen_freight,2048,19.0,12.838
+Air cargo,AN-ExPol,kerosene_freight,2048,32.0,21.622
+Air cargo,AN-ExPol,drop_in_saf_freight,2049,100.0,67.568
+Air cargo,AN-ExPol,hydrogen_freight,2049,19.0,12.838
+Air cargo,AN-ExPol,kerosene_freight,2049,29.0,19.595
+Air cargo,AN-ExPol,drop_in_saf_freight,2050,101.0,68.243
+Air cargo,AN-ExPol,hydrogen_freight,2050,19.0,12.838
+Air cargo,AN-ExPol,kerosene_freight,2050,28.0,18.919
+Air cargo,Worst-case mean,kerosene_freight,2025,74.0,100.0
+Air cargo,Worst-case mean,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,Worst-case mean,kerosene_freight,2026,69.0,62.162
+Air cargo,Worst-case mean,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,Worst-case mean,kerosene_freight,2027,67.0,60.36
+Air cargo,Worst-case mean,drop_in_saf_freight,2028,50.0,45.045
+Air cargo,Worst-case mean,kerosene_freight,2028,61.0,54.955
+Air cargo,Worst-case mean,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,Worst-case mean,kerosene_freight,2029,49.0,44.144
+Air cargo,Worst-case mean,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,Worst-case mean,hydrogen_freight,2030,7.0,5.556
+Air cargo,Worst-case mean,kerosene_freight,2030,49.0,38.889
+Air cargo,Worst-case mean,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,Worst-case mean,hydrogen_freight,2031,7.0,5.556
+Air cargo,Worst-case mean,kerosene_freight,2031,48.0,38.095
+Air cargo,Worst-case mean,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,Worst-case mean,hydrogen_freight,2032,7.0,5.556
+Air cargo,Worst-case mean,kerosene_freight,2032,48.0,38.095
+Air cargo,Worst-case mean,drop_in_saf_freight,2033,71.0,56.349
+Air cargo,Worst-case mean,hydrogen_freight,2033,7.0,5.556
+Air cargo,Worst-case mean,kerosene_freight,2033,48.0,38.095
+Air cargo,Worst-case mean,drop_in_saf_freight,2034,71.0,55.906
+Air cargo,Worst-case mean,hydrogen_freight,2034,9.0,7.087
+Air cargo,Worst-case mean,kerosene_freight,2034,47.0,37.008
+Air cargo,Worst-case mean,drop_in_saf_freight,2035,88.0,59.459
+Air cargo,Worst-case mean,hydrogen_freight,2035,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2035,40.0,27.027
+Air cargo,Worst-case mean,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,Worst-case mean,hydrogen_freight,2036,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2036,39.0,26.351
+Air cargo,Worst-case mean,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,Worst-case mean,hydrogen_freight,2037,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2037,39.0,26.351
+Air cargo,Worst-case mean,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,Worst-case mean,hydrogen_freight,2038,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2038,39.0,26.351
+Air cargo,Worst-case mean,drop_in_saf_freight,2039,89.0,60.135
+Air cargo,Worst-case mean,hydrogen_freight,2039,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2039,39.0,26.351
+Air cargo,Worst-case mean,drop_in_saf_freight,2040,90.0,60.811
+Air cargo,Worst-case mean,hydrogen_freight,2040,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2040,38.0,25.676
+Air cargo,Worst-case mean,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,Worst-case mean,hydrogen_freight,2041,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2041,37.0,25.0
+Air cargo,Worst-case mean,drop_in_saf_freight,2042,91.0,61.486
+Air cargo,Worst-case mean,hydrogen_freight,2042,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2042,37.0,25.0
+Air cargo,Worst-case mean,drop_in_saf_freight,2043,92.0,62.162
+Air cargo,Worst-case mean,hydrogen_freight,2043,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2043,36.0,24.324
+Air cargo,Worst-case mean,drop_in_saf_freight,2044,97.0,65.541
+Air cargo,Worst-case mean,hydrogen_freight,2044,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2044,31.0,20.946
+Air cargo,Worst-case mean,drop_in_saf_freight,2045,97.0,65.541
+Air cargo,Worst-case mean,hydrogen_freight,2045,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2045,31.0,20.946
+Air cargo,Worst-case mean,drop_in_saf_freight,2046,103.0,69.595
+Air cargo,Worst-case mean,hydrogen_freight,2046,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2046,25.0,16.892
+Air cargo,Worst-case mean,drop_in_saf_freight,2047,108.0,72.973
+Air cargo,Worst-case mean,hydrogen_freight,2047,20.0,13.514
+Air cargo,Worst-case mean,kerosene_freight,2047,20.0,13.514
+Air cargo,Worst-case mean,drop_in_saf_freight,2048,113.0,75.839
+Air cargo,Worst-case mean,hydrogen_freight,2048,23.0,15.436
+Air cargo,Worst-case mean,kerosene_freight,2048,13.0,8.725
+Air cargo,Worst-case mean,drop_in_saf_freight,2049,116.0,77.852
+Air cargo,Worst-case mean,hydrogen_freight,2049,23.0,15.436
+Air cargo,Worst-case mean,kerosene_freight,2049,10.0,6.711
+Air cargo,Worst-case mean,drop_in_saf_freight,2050,119.0,79.866
+Air cargo,Worst-case mean,hydrogen_freight,2050,23.0,15.436
+Air cargo,Worst-case mean,kerosene_freight,2050,7.0,4.698
+Air cargo,Worst-case ES,kerosene_freight,2025,74.0,100.0
+Air cargo,Worst-case ES,drop_in_saf_freight,2026,42.0,37.838
+Air cargo,Worst-case ES,kerosene_freight,2026,69.0,62.162
+Air cargo,Worst-case ES,drop_in_saf_freight,2027,44.0,39.64
+Air cargo,Worst-case ES,kerosene_freight,2027,67.0,60.36
+Air cargo,Worst-case ES,drop_in_saf_freight,2028,52.0,46.847
+Air cargo,Worst-case ES,kerosene_freight,2028,59.0,53.153
+Air cargo,Worst-case ES,drop_in_saf_freight,2029,62.0,55.856
+Air cargo,Worst-case ES,kerosene_freight,2029,49.0,44.144
+Air cargo,Worst-case ES,drop_in_saf_freight,2030,70.0,55.556
+Air cargo,Worst-case ES,hydrogen_freight,2030,7.0,5.556
+Air cargo,Worst-case ES,kerosene_freight,2030,49.0,38.889
+Air cargo,Worst-case ES,drop_in_saf_freight,2031,71.0,56.349
+Air cargo,Worst-case ES,hydrogen_freight,2031,7.0,5.556
+Air cargo,Worst-case ES,kerosene_freight,2031,48.0,38.095
+Air cargo,Worst-case ES,drop_in_saf_freight,2032,71.0,56.349
+Air cargo,Worst-case ES,hydrogen_freight,2032,7.0,5.556
+Air cargo,Worst-case ES,kerosene_freight,2032,48.0,38.095
+Air cargo,Worst-case ES,drop_in_saf_freight,2033,71.0,55.906
+Air cargo,Worst-case ES,hydrogen_freight,2033,10.0,7.874
+Air cargo,Worst-case ES,kerosene_freight,2033,46.0,36.22
+Air cargo,Worst-case ES,drop_in_saf_freight,2034,71.0,55.469
+Air cargo,Worst-case ES,hydrogen_freight,2034,12.0,9.375
+Air cargo,Worst-case ES,kerosene_freight,2034,45.0,35.156
+Air cargo,Worst-case ES,drop_in_saf_freight,2035,89.0,60.135
+Air cargo,Worst-case ES,hydrogen_freight,2035,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2035,39.0,26.351
+Air cargo,Worst-case ES,drop_in_saf_freight,2036,89.0,60.135
+Air cargo,Worst-case ES,hydrogen_freight,2036,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2036,39.0,26.351
+Air cargo,Worst-case ES,drop_in_saf_freight,2037,89.0,60.135
+Air cargo,Worst-case ES,hydrogen_freight,2037,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2037,39.0,26.351
+Air cargo,Worst-case ES,drop_in_saf_freight,2038,89.0,60.135
+Air cargo,Worst-case ES,hydrogen_freight,2038,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2038,39.0,26.351
+Air cargo,Worst-case ES,drop_in_saf_freight,2039,90.0,60.811
+Air cargo,Worst-case ES,hydrogen_freight,2039,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2039,38.0,25.676
+Air cargo,Worst-case ES,drop_in_saf_freight,2040,90.0,60.811
+Air cargo,Worst-case ES,hydrogen_freight,2040,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2040,38.0,25.676
+Air cargo,Worst-case ES,drop_in_saf_freight,2041,91.0,61.486
+Air cargo,Worst-case ES,hydrogen_freight,2041,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2041,37.0,25.0
+Air cargo,Worst-case ES,drop_in_saf_freight,2042,91.0,61.486
+Air cargo,Worst-case ES,hydrogen_freight,2042,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2042,37.0,25.0
+Air cargo,Worst-case ES,drop_in_saf_freight,2043,92.0,62.162
+Air cargo,Worst-case ES,hydrogen_freight,2043,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2043,36.0,24.324
+Air cargo,Worst-case ES,drop_in_saf_freight,2044,97.0,65.541
+Air cargo,Worst-case ES,hydrogen_freight,2044,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2044,31.0,20.946
+Air cargo,Worst-case ES,drop_in_saf_freight,2045,97.0,65.541
+Air cargo,Worst-case ES,hydrogen_freight,2045,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2045,31.0,20.946
+Air cargo,Worst-case ES,drop_in_saf_freight,2046,98.0,66.216
+Air cargo,Worst-case ES,hydrogen_freight,2046,20.0,13.514
+Air cargo,Worst-case ES,kerosene_freight,2046,30.0,20.27
+Air cargo,Worst-case ES,drop_in_saf_freight,2047,107.0,72.297
+Air cargo,Worst-case ES,hydrogen_freight,2047,21.0,14.189
+Air cargo,Worst-case ES,kerosene_freight,2047,20.0,13.514
+Air cargo,Worst-case ES,drop_in_saf_freight,2048,111.0,74.497
+Air cargo,Worst-case ES,hydrogen_freight,2048,23.0,15.436
+Air cargo,Worst-case ES,kerosene_freight,2048,15.0,10.067
+Air cargo,Worst-case ES,drop_in_saf_freight,2049,115.0,77.181
+Air cargo,Worst-case ES,hydrogen_freight,2049,23.0,15.436
+Air cargo,Worst-case ES,kerosene_freight,2049,11.0,7.383
+Air cargo,Worst-case ES,drop_in_saf_freight,2050,118.0,79.195
+Air cargo,Worst-case ES,hydrogen_freight,2050,23.0,15.436
+Air cargo,Worst-case ES,kerosene_freight,2050,8.0,5.369
+Maritime cargo,AN-Mix,biofuel,2025,7.0,5.344
+Maritime cargo,AN-Mix,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-Mix,hybrid,2026,59.0,25.322
+Maritime cargo,AN-Mix,lng,2026,54.0,23.176
+Maritime cargo,AN-Mix,marine_diesel,2026,120.0,51.502
+Maritime cargo,AN-Mix,hybrid,2027,59.0,24.895
+Maritime cargo,AN-Mix,lng,2027,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2027,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2028,59.0,24.895
+Maritime cargo,AN-Mix,lng,2028,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2028,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2029,59.0,24.895
+Maritime cargo,AN-Mix,lng,2029,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2029,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2030,59.0,24.895
+Maritime cargo,AN-Mix,lng,2030,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2030,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2031,59.0,24.895
+Maritime cargo,AN-Mix,lng,2031,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2031,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2032,59.0,24.895
+Maritime cargo,AN-Mix,lng,2032,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2032,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2033,59.0,24.895
+Maritime cargo,AN-Mix,lng,2033,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2033,124.0,52.321
+Maritime cargo,AN-Mix,hybrid,2034,59.0,24.895
+Maritime cargo,AN-Mix,lng,2034,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2034,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2035,59.0,24.895
+Maritime cargo,AN-Mix,lng,2035,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2035,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2036,59.0,24.895
+Maritime cargo,AN-Mix,lng,2036,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2036,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2036,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2037,59.0,24.895
+Maritime cargo,AN-Mix,lng,2037,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2037,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2037,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2038,59.0,24.895
+Maritime cargo,AN-Mix,lng,2038,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2038,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2038,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2039,59.0,24.895
+Maritime cargo,AN-Mix,lng,2039,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2039,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2039,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2040,59.0,24.895
+Maritime cargo,AN-Mix,lng,2040,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2040,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2040,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2041,59.0,24.895
+Maritime cargo,AN-Mix,lng,2041,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2041,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2041,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2042,59.0,24.895
+Maritime cargo,AN-Mix,lng,2042,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2042,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2042,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2043,59.0,24.895
+Maritime cargo,AN-Mix,lng,2043,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2043,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2043,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2044,59.0,24.895
+Maritime cargo,AN-Mix,lng,2044,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2044,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2044,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2045,59.0,24.895
+Maritime cargo,AN-Mix,lng,2045,54.0,22.785
+Maritime cargo,AN-Mix,marine_diesel,2045,123.0,51.899
+Maritime cargo,AN-Mix,methanol,2045,1.0,0.422
+Maritime cargo,AN-Mix,hybrid,2046,59.0,24.895
+Maritime cargo,AN-Mix,lng,2046,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2046,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2047,59.0,24.895
+Maritime cargo,AN-Mix,lng,2047,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2047,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2048,59.0,24.895
+Maritime cargo,AN-Mix,lng,2048,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2048,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2049,59.0,24.895
+Maritime cargo,AN-Mix,lng,2049,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2049,123.0,51.899
+Maritime cargo,AN-Mix,hybrid,2050,59.0,24.895
+Maritime cargo,AN-Mix,lng,2050,55.0,23.207
+Maritime cargo,AN-Mix,marine_diesel,2050,123.0,51.899
+Maritime cargo,AN-Elec,biofuel,2025,7.0,5.344
+Maritime cargo,AN-Elec,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-Elec,hybrid,2026,59.0,25.322
+Maritime cargo,AN-Elec,lng,2026,54.0,23.176
+Maritime cargo,AN-Elec,marine_diesel,2026,120.0,51.502
+Maritime cargo,AN-Elec,hybrid,2027,59.0,24.895
+Maritime cargo,AN-Elec,lng,2027,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2027,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2028,59.0,24.895
+Maritime cargo,AN-Elec,lng,2028,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2028,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2029,59.0,24.895
+Maritime cargo,AN-Elec,lng,2029,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2029,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2030,59.0,24.895
+Maritime cargo,AN-Elec,lng,2030,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2030,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2031,59.0,24.895
+Maritime cargo,AN-Elec,lng,2031,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2031,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2032,59.0,24.895
+Maritime cargo,AN-Elec,lng,2032,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2032,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2033,59.0,24.895
+Maritime cargo,AN-Elec,lng,2033,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2033,124.0,52.321
+Maritime cargo,AN-Elec,hybrid,2034,59.0,24.895
+Maritime cargo,AN-Elec,lng,2034,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2034,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2035,59.0,24.895
+Maritime cargo,AN-Elec,lng,2035,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2035,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2036,59.0,24.895
+Maritime cargo,AN-Elec,lng,2036,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2036,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2036,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2037,59.0,24.895
+Maritime cargo,AN-Elec,lng,2037,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2037,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2037,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2038,59.0,24.895
+Maritime cargo,AN-Elec,lng,2038,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2038,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2038,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2039,59.0,24.895
+Maritime cargo,AN-Elec,lng,2039,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2039,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2039,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2040,59.0,24.895
+Maritime cargo,AN-Elec,lng,2040,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2040,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2040,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2041,59.0,24.895
+Maritime cargo,AN-Elec,lng,2041,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2041,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2041,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2042,59.0,24.895
+Maritime cargo,AN-Elec,lng,2042,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2042,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2042,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2043,59.0,24.895
+Maritime cargo,AN-Elec,lng,2043,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2043,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2043,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2044,59.0,24.895
+Maritime cargo,AN-Elec,lng,2044,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2044,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2044,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2045,59.0,24.895
+Maritime cargo,AN-Elec,lng,2045,54.0,22.785
+Maritime cargo,AN-Elec,marine_diesel,2045,123.0,51.899
+Maritime cargo,AN-Elec,methanol,2045,1.0,0.422
+Maritime cargo,AN-Elec,hybrid,2046,59.0,24.895
+Maritime cargo,AN-Elec,lng,2046,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2046,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2047,59.0,24.895
+Maritime cargo,AN-Elec,lng,2047,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2047,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2048,59.0,24.895
+Maritime cargo,AN-Elec,lng,2048,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2048,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2049,59.0,24.895
+Maritime cargo,AN-Elec,lng,2049,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2049,123.0,51.899
+Maritime cargo,AN-Elec,hybrid,2050,59.0,24.895
+Maritime cargo,AN-Elec,lng,2050,55.0,23.207
+Maritime cargo,AN-Elec,marine_diesel,2050,123.0,51.899
+Maritime cargo,AN-H2,biofuel,2025,7.0,5.344
+Maritime cargo,AN-H2,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-H2,hybrid,2026,59.0,25.322
+Maritime cargo,AN-H2,lng,2026,54.0,23.176
+Maritime cargo,AN-H2,marine_diesel,2026,120.0,51.502
+Maritime cargo,AN-H2,hybrid,2027,59.0,24.895
+Maritime cargo,AN-H2,lng,2027,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2027,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2028,59.0,24.895
+Maritime cargo,AN-H2,lng,2028,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2028,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2029,59.0,24.895
+Maritime cargo,AN-H2,lng,2029,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2029,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2030,59.0,24.895
+Maritime cargo,AN-H2,lng,2030,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2030,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2031,59.0,24.895
+Maritime cargo,AN-H2,lng,2031,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2031,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2032,59.0,24.895
+Maritime cargo,AN-H2,lng,2032,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2032,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2033,59.0,24.895
+Maritime cargo,AN-H2,lng,2033,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2033,124.0,52.321
+Maritime cargo,AN-H2,hybrid,2034,59.0,24.895
+Maritime cargo,AN-H2,lng,2034,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2034,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2035,59.0,24.895
+Maritime cargo,AN-H2,lng,2035,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2035,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2036,59.0,24.895
+Maritime cargo,AN-H2,lng,2036,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2036,123.0,51.899
+Maritime cargo,AN-H2,methanol,2036,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2037,59.0,24.895
+Maritime cargo,AN-H2,lng,2037,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2037,123.0,51.899
+Maritime cargo,AN-H2,methanol,2037,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2038,59.0,24.895
+Maritime cargo,AN-H2,lng,2038,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2038,123.0,51.899
+Maritime cargo,AN-H2,methanol,2038,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2039,59.0,24.895
+Maritime cargo,AN-H2,lng,2039,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2039,123.0,51.899
+Maritime cargo,AN-H2,methanol,2039,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2040,59.0,24.895
+Maritime cargo,AN-H2,lng,2040,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2040,123.0,51.899
+Maritime cargo,AN-H2,methanol,2040,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2041,59.0,24.895
+Maritime cargo,AN-H2,lng,2041,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2041,123.0,51.899
+Maritime cargo,AN-H2,methanol,2041,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2042,59.0,24.895
+Maritime cargo,AN-H2,lng,2042,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2042,123.0,51.899
+Maritime cargo,AN-H2,methanol,2042,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2043,59.0,24.895
+Maritime cargo,AN-H2,lng,2043,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2043,123.0,51.899
+Maritime cargo,AN-H2,methanol,2043,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2044,59.0,24.895
+Maritime cargo,AN-H2,lng,2044,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2044,123.0,51.899
+Maritime cargo,AN-H2,methanol,2044,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2045,59.0,24.895
+Maritime cargo,AN-H2,lng,2045,54.0,22.785
+Maritime cargo,AN-H2,marine_diesel,2045,123.0,51.899
+Maritime cargo,AN-H2,methanol,2045,1.0,0.422
+Maritime cargo,AN-H2,hybrid,2046,59.0,24.895
+Maritime cargo,AN-H2,lng,2046,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2046,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2047,59.0,24.895
+Maritime cargo,AN-H2,lng,2047,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2047,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2048,59.0,24.895
+Maritime cargo,AN-H2,lng,2048,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2048,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2049,59.0,24.895
+Maritime cargo,AN-H2,lng,2049,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2049,123.0,51.899
+Maritime cargo,AN-H2,hybrid,2050,59.0,24.895
+Maritime cargo,AN-H2,lng,2050,55.0,23.207
+Maritime cargo,AN-H2,marine_diesel,2050,123.0,51.899
+Maritime cargo,AN-LowDem,biofuel,2025,7.0,5.344
+Maritime cargo,AN-LowDem,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-LowDem,hybrid,2026,59.0,25.214
+Maritime cargo,AN-LowDem,lng,2026,54.0,23.077
+Maritime cargo,AN-LowDem,marine_diesel,2026,121.0,51.709
+Maritime cargo,AN-LowDem,hybrid,2027,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2027,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2027,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2028,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2028,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2028,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2029,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2029,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2029,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2030,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2030,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2030,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2031,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2031,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2031,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2032,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2032,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2032,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2033,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2033,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2033,126.0,52.72
+Maritime cargo,AN-LowDem,hybrid,2034,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2034,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2034,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2035,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2035,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2035,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2036,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2036,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2036,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2036,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2037,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2037,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2037,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2037,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2038,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2038,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2038,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2038,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2039,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2039,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2039,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2039,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2040,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2040,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2040,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2040,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2041,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2041,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2041,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2041,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2042,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2042,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2042,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2042,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2043,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2043,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2043,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2043,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2044,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2044,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2044,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2044,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2045,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2045,54.0,22.594
+Maritime cargo,AN-LowDem,marine_diesel,2045,125.0,52.301
+Maritime cargo,AN-LowDem,methanol,2045,1.0,0.418
+Maritime cargo,AN-LowDem,hybrid,2046,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2046,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2046,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2047,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2047,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2047,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2048,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2048,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2048,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2049,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2049,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2049,125.0,52.301
+Maritime cargo,AN-LowDem,hybrid,2050,59.0,24.686
+Maritime cargo,AN-LowDem,lng,2050,55.0,23.013
+Maritime cargo,AN-LowDem,marine_diesel,2050,125.0,52.301
+Maritime cargo,AN-HighDem,biofuel,2025,7.0,5.344
+Maritime cargo,AN-HighDem,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-HighDem,hybrid,2026,59.0,25.322
+Maritime cargo,AN-HighDem,lng,2026,54.0,23.176
+Maritime cargo,AN-HighDem,marine_diesel,2026,120.0,51.502
+Maritime cargo,AN-HighDem,hybrid,2027,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2027,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2027,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2028,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2028,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2028,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2029,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2029,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2029,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2030,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2030,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2030,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2031,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2031,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2031,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2032,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2032,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2032,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2033,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2033,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2033,124.0,52.321
+Maritime cargo,AN-HighDem,hybrid,2034,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2034,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2034,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2035,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2035,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2035,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2036,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2036,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2036,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2036,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2037,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2037,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2037,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2037,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2038,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2038,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2038,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2038,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2039,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2039,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2039,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2039,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2040,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2040,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2040,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2040,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2041,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2041,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2041,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2041,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2042,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2042,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2042,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2042,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2043,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2043,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2043,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2043,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2044,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2044,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2044,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2044,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2045,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2045,54.0,22.785
+Maritime cargo,AN-HighDem,marine_diesel,2045,123.0,51.899
+Maritime cargo,AN-HighDem,methanol,2045,1.0,0.422
+Maritime cargo,AN-HighDem,hybrid,2046,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2046,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2046,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2047,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2047,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2047,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2048,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2048,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2048,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2049,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2049,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2049,123.0,51.899
+Maritime cargo,AN-HighDem,hybrid,2050,59.0,24.895
+Maritime cargo,AN-HighDem,lng,2050,55.0,23.207
+Maritime cargo,AN-HighDem,marine_diesel,2050,123.0,51.899
+Maritime cargo,AN-ExPol,biofuel,2025,7.0,5.344
+Maritime cargo,AN-ExPol,marine_diesel,2025,124.0,94.656
+Maritime cargo,AN-ExPol,hybrid,2026,59.0,25.214
+Maritime cargo,AN-ExPol,lng,2026,53.0,22.65
+Maritime cargo,AN-ExPol,marine_diesel,2026,122.0,52.137
+Maritime cargo,AN-ExPol,hybrid,2027,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2027,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2027,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2028,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2028,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2028,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2029,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2029,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2029,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2030,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2030,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2030,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2031,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2031,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2031,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2032,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2032,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2032,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2033,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2033,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2033,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2034,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2034,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2034,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2035,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2035,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2035,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2036,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2036,53.0,22.176
+Maritime cargo,AN-ExPol,marine_diesel,2036,127.0,53.138
+Maritime cargo,AN-ExPol,hybrid,2037,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2037,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2037,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2038,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2038,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2038,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2039,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2039,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2039,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2040,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2040,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2040,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2041,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2041,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2041,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2042,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2042,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2042,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2043,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2043,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2043,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2044,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2044,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2044,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2045,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2045,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2045,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2046,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2046,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2046,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2047,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2047,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2047,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2048,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2048,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2048,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2049,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2049,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2049,126.0,52.72
+Maritime cargo,AN-ExPol,hybrid,2050,59.0,24.686
+Maritime cargo,AN-ExPol,lng,2050,54.0,22.594
+Maritime cargo,AN-ExPol,marine_diesel,2050,126.0,52.72
+Maritime cargo,Worst-case mean,biofuel,2025,7.0,5.344
+Maritime cargo,Worst-case mean,marine_diesel,2025,124.0,94.656
+Maritime cargo,Worst-case mean,hybrid,2026,59.0,25.214
+Maritime cargo,Worst-case mean,lng,2026,54.0,23.077
+Maritime cargo,Worst-case mean,marine_diesel,2026,121.0,51.709
+Maritime cargo,Worst-case mean,hybrid,2027,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2027,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2027,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2028,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2028,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2028,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2029,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2029,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2029,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2030,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2030,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2030,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2031,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2031,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2031,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2032,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2032,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2032,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2033,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2033,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2033,126.0,52.72
+Maritime cargo,Worst-case mean,hybrid,2034,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2034,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2034,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2035,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2035,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2035,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2036,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2036,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2036,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2036,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2037,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2037,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2037,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2037,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2038,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2038,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2038,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2038,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2039,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2039,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2039,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2039,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2040,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2040,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2040,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2040,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2041,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2041,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2041,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2041,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2042,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2042,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2042,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2042,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2043,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2043,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2043,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2043,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2044,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2044,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2044,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2044,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2045,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2045,54.0,22.594
+Maritime cargo,Worst-case mean,marine_diesel,2045,125.0,52.301
+Maritime cargo,Worst-case mean,methanol,2045,1.0,0.418
+Maritime cargo,Worst-case mean,hybrid,2046,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2046,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2046,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2047,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2047,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2047,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2048,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2048,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2048,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2049,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2049,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2049,125.0,52.301
+Maritime cargo,Worst-case mean,hybrid,2050,59.0,24.686
+Maritime cargo,Worst-case mean,lng,2050,55.0,23.013
+Maritime cargo,Worst-case mean,marine_diesel,2050,125.0,52.301
+Maritime cargo,Worst-case ES,biofuel,2025,7.0,5.344
+Maritime cargo,Worst-case ES,marine_diesel,2025,124.0,94.656
+Maritime cargo,Worst-case ES,hybrid,2026,59.0,25.214
+Maritime cargo,Worst-case ES,lng,2026,54.0,23.077
+Maritime cargo,Worst-case ES,marine_diesel,2026,121.0,51.709
+Maritime cargo,Worst-case ES,hybrid,2027,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2027,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2027,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2028,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2028,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2028,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2029,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2029,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2029,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2030,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2030,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2030,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2031,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2031,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2031,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2032,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2032,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2032,126.0,52.72
+Maritime cargo,Worst-case ES,hybrid,2033,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2033,55.0,23.013
+Maritime cargo,Worst-case ES,marine_diesel,2033,125.0,52.301
+Maritime cargo,Worst-case ES,hybrid,2034,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2034,55.0,23.013
+Maritime cargo,Worst-case ES,marine_diesel,2034,125.0,52.301
+Maritime cargo,Worst-case ES,hybrid,2035,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2035,55.0,23.013
+Maritime cargo,Worst-case ES,marine_diesel,2035,125.0,52.301
+Maritime cargo,Worst-case ES,hybrid,2036,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2036,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2036,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2036,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2037,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2037,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2037,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2037,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2038,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2038,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2038,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2038,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2039,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2039,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2039,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2039,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2040,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2040,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2040,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2040,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2041,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2041,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2041,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2041,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2042,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2042,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2042,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2042,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2043,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2043,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2043,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2043,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2044,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2044,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2044,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2044,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2045,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2045,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2045,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2045,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2046,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2046,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2046,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2046,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2047,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2047,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2047,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2047,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2048,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2048,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2048,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2048,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2049,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2049,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2049,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2049,1.0,0.418
+Maritime cargo,Worst-case ES,hybrid,2050,59.0,24.686
+Maritime cargo,Worst-case ES,lng,2050,54.0,22.594
+Maritime cargo,Worst-case ES,marine_diesel,2050,125.0,52.301
+Maritime cargo,Worst-case ES,methanol,2050,1.0,0.418

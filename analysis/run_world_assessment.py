@@ -59,7 +59,13 @@ def electricity_split(sub: pd.DataFrame) -> tuple[float, float, float]:
     direct = ((p.where(pc == "electricity", 0) / 0.95)
               + (s.where(sc == "electricity", 0) / 0.95)).sum() / 1e9
     hydrogen = (p.where(pc == "hydrogen", 0) / 0.68).sum() / 1e9
-    ptl = (s.where(sc == "e_kerosene", 0) / 0.48).sum() / 1e9
+    # ReFuelEU e-SAF: e-kerosene is recorded in its own column (not the secondary
+    # slot, which stays bio-SAF/HEFA). PtL electricity = e-kerosene energy / 0.48.
+    if "esaf_energy_consumption" in sub.columns:
+        ptl = (pd.to_numeric(sub["esaf_energy_consumption"], errors="coerce").fillna(0.0)
+               / 0.48).sum() / 1e9
+    else:
+        ptl = 0.0
     return direct, hydrogen, ptl
 
 
@@ -116,7 +122,10 @@ def main() -> None:
                         "year": int(year), "fleet": int(n),
                         "alt_share": round((n - foss) / n, 4) if n else None,
                         "fuel_energy_twh": round((sub.primary_energy_consumption.sum()
-                                                  + sub.secondary_energy_consumption.sum()) / 1e9, 4),
+                                                  + sub.secondary_energy_consumption.sum()
+                                                  + (sub["esaf_energy_consumption"].sum()
+                                                     if "esaf_energy_consumption" in sub.columns
+                                                     else 0.0)) / 1e9, 4),
                         "elec_direct_twh": round(direct, 4),
                         "elec_hydrogen_twh": round(hydrogen, 4),
                         "elec_synthetic_kerosene_twh": round(ptl, 4),

@@ -100,6 +100,9 @@ class CandidateEvaluation:
     effective_conventional_cost: float
     effective_alternative_cost: float
     net_present_value: float
+    # ReFuelEU e-SAF (e-kerosene) blend energy carried from the first-year
+    # operation metrics, so investing / continuing aircraft record it too.
+    esaf_energy_quantity: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -110,6 +113,9 @@ class OperationMetrics:
     secondary_energy_quantity: float
     chargeable_emission: float
     remaining_ets_allowance: float
+    # ReFuelEU Art. 5 e-SAF (RFNBO) sub-mandate: e-kerosene energy blended into
+    # jet fuel, carved from the fossil-kerosene portion. 0.0 for non-aviation.
+    esaf_energy_quantity: float = 0.0
 
 
 class AviationPassengerDecisionLogic(Protocol):

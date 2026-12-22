@@ -22,6 +22,10 @@ class AviationTechnologyExporter:
         aviation_frame = aircraft_frame.loc[aircraft_frame["sector_name"] == "aviation"].copy()
         if aviation_frame.empty:
             return pd.DataFrame()
+        # ReFuelEU e-SAF (e-kerosene) blend energy: present once the fleet has
+        # operated; guard the column so a pre-operation frame still aggregates.
+        if "esaf_energy_consumption" not in aviation_frame.columns:
+            aviation_frame["esaf_energy_consumption"] = 0.0
 
         grouped = aviation_frame.groupby(
             [
@@ -41,6 +45,7 @@ class AviationTechnologyExporter:
             aircraft_count=("aircraft_id", "count"),
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
+            esaf_energy_consumption=("esaf_energy_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
         )
@@ -72,6 +77,7 @@ class AviationEnergyEmissionsExporter:
         ).agg(
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
+            esaf_energy_consumption=("esaf_energy_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
             aircraft_count=("aircraft_count", "sum"),

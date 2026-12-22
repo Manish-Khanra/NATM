@@ -1,0 +1,2705 @@
+case,sector,year,carrier,final_energy_twh
+AN–ExPol,passenger aviation,2025,kerosene,44.0654
+AN–ExPol,passenger aviation,2025,HEFA SAF,0.0
+AN–ExPol,passenger aviation,2025,e-kerosene,1.0605
+AN–ExPol,passenger aviation,2025,hydrogen,0.0
+AN–ExPol,passenger aviation,2026,kerosene,50.408
+AN–ExPol,passenger aviation,2026,HEFA SAF,0.9722
+AN–ExPol,passenger aviation,2026,e-kerosene,1.2365
+AN–ExPol,passenger aviation,2026,hydrogen,0.0
+AN–ExPol,passenger aviation,2027,kerosene,49.4742
+AN–ExPol,passenger aviation,2027,HEFA SAF,1.5244
+AN–ExPol,passenger aviation,2027,e-kerosene,1.2273
+AN–ExPol,passenger aviation,2027,hydrogen,0.0
+AN–ExPol,passenger aviation,2028,kerosene,48.9515
+AN–ExPol,passenger aviation,2028,HEFA SAF,2.0471
+AN–ExPol,passenger aviation,2028,e-kerosene,1.2273
+AN–ExPol,passenger aviation,2028,hydrogen,0.0
+AN–ExPol,passenger aviation,2029,kerosene,48.4635
+AN–ExPol,passenger aviation,2029,HEFA SAF,2.5351
+AN–ExPol,passenger aviation,2029,e-kerosene,1.2273
+AN–ExPol,passenger aviation,2029,hydrogen,0.0
+AN–ExPol,passenger aviation,2030,kerosene,46.9547
+AN–ExPol,passenger aviation,2030,HEFA SAF,2.965
+AN–ExPol,passenger aviation,2030,e-kerosene,1.2013
+AN–ExPol,passenger aviation,2030,hydrogen,0.0
+AN–ExPol,passenger aviation,2031,kerosene,46.2157
+AN–ExPol,passenger aviation,2031,HEFA SAF,3.704
+AN–ExPol,passenger aviation,2031,e-kerosene,1.2013
+AN–ExPol,passenger aviation,2031,hydrogen,0.0
+AN–ExPol,passenger aviation,2032,kerosene,45.5047
+AN–ExPol,passenger aviation,2032,HEFA SAF,4.415
+AN–ExPol,passenger aviation,2032,e-kerosene,1.2013
+AN–ExPol,passenger aviation,2032,hydrogen,0.0
+AN–ExPol,passenger aviation,2033,kerosene,44.4699
+AN–ExPol,passenger aviation,2033,HEFA SAF,5.4498
+AN–ExPol,passenger aviation,2033,e-kerosene,1.2013
+AN–ExPol,passenger aviation,2033,hydrogen,0.0
+AN–ExPol,passenger aviation,2034,kerosene,42.8517
+AN–ExPol,passenger aviation,2034,HEFA SAF,7.068
+AN–ExPol,passenger aviation,2034,e-kerosene,1.2013
+AN–ExPol,passenger aviation,2034,hydrogen,0.0
+AN–ExPol,passenger aviation,2035,kerosene,39.5113
+AN–ExPol,passenger aviation,2035,HEFA SAF,8.8419
+AN–ExPol,passenger aviation,2035,e-kerosene,2.5449
+AN–ExPol,passenger aviation,2035,hydrogen,0.0
+AN–ExPol,passenger aviation,2036,kerosene,38.9727
+AN–ExPol,passenger aviation,2036,HEFA SAF,9.3805
+AN–ExPol,passenger aviation,2036,e-kerosene,2.5449
+AN–ExPol,passenger aviation,2036,hydrogen,0.0
+AN–ExPol,passenger aviation,2037,kerosene,38.0804
+AN–ExPol,passenger aviation,2037,HEFA SAF,10.2728
+AN–ExPol,passenger aviation,2037,e-kerosene,2.5449
+AN–ExPol,passenger aviation,2037,hydrogen,0.0
+AN–ExPol,passenger aviation,2038,kerosene,37.3702
+AN–ExPol,passenger aviation,2038,HEFA SAF,10.9831
+AN–ExPol,passenger aviation,2038,e-kerosene,2.5449
+AN–ExPol,passenger aviation,2038,hydrogen,0.0
+AN–ExPol,passenger aviation,2039,kerosene,36.8279
+AN–ExPol,passenger aviation,2039,HEFA SAF,11.5243
+AN–ExPol,passenger aviation,2039,e-kerosene,2.5449
+AN–ExPol,passenger aviation,2039,hydrogen,0.0
+AN–ExPol,passenger aviation,2040,kerosene,33.9992
+AN–ExPol,passenger aviation,2040,HEFA SAF,11.8059
+AN–ExPol,passenger aviation,2040,e-kerosene,5.0895
+AN–ExPol,passenger aviation,2040,hydrogen,0.0
+AN–ExPol,passenger aviation,2041,kerosene,33.9297
+AN–ExPol,passenger aviation,2041,HEFA SAF,11.8754
+AN–ExPol,passenger aviation,2041,e-kerosene,5.0895
+AN–ExPol,passenger aviation,2041,hydrogen,0.0
+AN–ExPol,passenger aviation,2042,kerosene,32.9357
+AN–ExPol,passenger aviation,2042,HEFA SAF,12.8694
+AN–ExPol,passenger aviation,2042,e-kerosene,5.0895
+AN–ExPol,passenger aviation,2042,hydrogen,0.0
+AN–ExPol,passenger aviation,2043,kerosene,32.5642
+AN–ExPol,passenger aviation,2043,HEFA SAF,13.2409
+AN–ExPol,passenger aviation,2043,e-kerosene,5.0895
+AN–ExPol,passenger aviation,2043,hydrogen,0.0
+AN–ExPol,passenger aviation,2044,kerosene,32.1813
+AN–ExPol,passenger aviation,2044,HEFA SAF,13.6239
+AN–ExPol,passenger aviation,2044,e-kerosene,5.0895
+AN–ExPol,passenger aviation,2044,hydrogen,0.0
+AN–ExPol,passenger aviation,2045,kerosene,29.5057
+AN–ExPol,passenger aviation,2045,HEFA SAF,13.7547
+AN–ExPol,passenger aviation,2045,e-kerosene,7.6342
+AN–ExPol,passenger aviation,2045,hydrogen,0.0
+AN–ExPol,passenger aviation,2046,kerosene,29.229
+AN–ExPol,passenger aviation,2046,HEFA SAF,14.0314
+AN–ExPol,passenger aviation,2046,e-kerosene,7.6342
+AN–ExPol,passenger aviation,2046,hydrogen,0.0
+AN–ExPol,passenger aviation,2047,kerosene,29.1195
+AN–ExPol,passenger aviation,2047,HEFA SAF,14.1409
+AN–ExPol,passenger aviation,2047,e-kerosene,7.6342
+AN–ExPol,passenger aviation,2047,hydrogen,0.0
+AN–ExPol,passenger aviation,2048,kerosene,29.0372
+AN–ExPol,passenger aviation,2048,HEFA SAF,14.2232
+AN–ExPol,passenger aviation,2048,e-kerosene,7.6342
+AN–ExPol,passenger aviation,2048,hydrogen,0.0
+AN–ExPol,passenger aviation,2049,kerosene,29.0111
+AN–ExPol,passenger aviation,2049,HEFA SAF,14.2493
+AN–ExPol,passenger aviation,2049,e-kerosene,7.6342
+AN–ExPol,passenger aviation,2049,hydrogen,0.0
+AN–ExPol,passenger aviation,2050,kerosene,18.8312
+AN–ExPol,passenger aviation,2050,HEFA SAF,14.2503
+AN–ExPol,passenger aviation,2050,e-kerosene,17.8131
+AN–ExPol,passenger aviation,2050,hydrogen,0.0
+AN–ExPol,air cargo,2025,kerosene,12.2367
+AN–ExPol,air cargo,2025,HEFA SAF,0.0
+AN–ExPol,air cargo,2025,e-kerosene,0.2945
+AN–ExPol,air cargo,2025,hydrogen,0.0
+AN–ExPol,air cargo,2026,kerosene,17.5809
+AN–ExPol,air cargo,2026,HEFA SAF,0.3268
+AN–ExPol,air cargo,2026,e-kerosene,0.431
+AN–ExPol,air cargo,2026,hydrogen,0.0
+AN–ExPol,air cargo,2027,kerosene,17.2652
+AN–ExPol,air cargo,2027,HEFA SAF,0.4789
+AN–ExPol,air cargo,2027,e-kerosene,0.427
+AN–ExPol,air cargo,2027,hydrogen,0.0
+AN–ExPol,air cargo,2028,kerosene,17.0482
+AN–ExPol,air cargo,2028,HEFA SAF,0.6303
+AN–ExPol,air cargo,2028,e-kerosene,0.4254
+AN–ExPol,air cargo,2028,hydrogen,0.0
+AN–ExPol,air cargo,2029,kerosene,16.7884
+AN–ExPol,air cargo,2029,HEFA SAF,0.8495
+AN–ExPol,air cargo,2029,e-kerosene,0.4245
+AN–ExPol,air cargo,2029,hydrogen,0.0
+AN–ExPol,air cargo,2030,kerosene,18.7702
+AN–ExPol,air cargo,2030,HEFA SAF,1.3785
+AN–ExPol,air cargo,2030,e-kerosene,0.4849
+AN–ExPol,air cargo,2030,hydrogen,0.1409
+AN–ExPol,air cargo,2031,kerosene,18.4346
+AN–ExPol,air cargo,2031,HEFA SAF,1.6018
+AN–ExPol,air cargo,2031,e-kerosene,0.4822
+AN–ExPol,air cargo,2031,hydrogen,0.1401
+AN–ExPol,air cargo,2032,kerosene,18.1658
+AN–ExPol,air cargo,2032,HEFA SAF,1.8191
+AN–ExPol,air cargo,2032,e-kerosene,0.4809
+AN–ExPol,air cargo,2032,hydrogen,0.1401
+AN–ExPol,air cargo,2033,kerosene,17.9439
+AN–ExPol,air cargo,2033,HEFA SAF,2.0409
+AN–ExPol,air cargo,2033,e-kerosene,0.4809
+AN–ExPol,air cargo,2033,hydrogen,0.1401
+AN–ExPol,air cargo,2034,kerosene,17.7221
+AN–ExPol,air cargo,2034,HEFA SAF,2.2627
+AN–ExPol,air cargo,2034,e-kerosene,0.4809
+AN–ExPol,air cargo,2034,hydrogen,0.1401
+AN–ExPol,air cargo,2035,kerosene,19.0416
+AN–ExPol,air cargo,2035,HEFA SAF,3.306
+AN–ExPol,air cargo,2035,e-kerosene,1.1762
+AN–ExPol,air cargo,2035,hydrogen,0.3221
+AN–ExPol,air cargo,2036,kerosene,18.7858
+AN–ExPol,air cargo,2036,HEFA SAF,3.2609
+AN–ExPol,air cargo,2036,e-kerosene,1.1604
+AN–ExPol,air cargo,2036,hydrogen,0.3183
+AN–ExPol,air cargo,2037,kerosene,18.7858
+AN–ExPol,air cargo,2037,HEFA SAF,3.2609
+AN–ExPol,air cargo,2037,e-kerosene,1.1604
+AN–ExPol,air cargo,2037,hydrogen,0.3183
+AN–ExPol,air cargo,2038,kerosene,18.7858
+AN–ExPol,air cargo,2038,HEFA SAF,3.2609
+AN–ExPol,air cargo,2038,e-kerosene,1.1604
+AN–ExPol,air cargo,2038,hydrogen,0.3183
+AN–ExPol,air cargo,2039,kerosene,18.5294
+AN–ExPol,air cargo,2039,HEFA SAF,3.5174
+AN–ExPol,air cargo,2039,e-kerosene,1.1604
+AN–ExPol,air cargo,2039,hydrogen,0.3183
+AN–ExPol,air cargo,2040,kerosene,17.1042
+AN–ExPol,air cargo,2040,HEFA SAF,3.7822
+AN–ExPol,air cargo,2040,e-kerosene,2.3207
+AN–ExPol,air cargo,2040,hydrogen,0.3183
+AN–ExPol,air cargo,2041,kerosene,17.1042
+AN–ExPol,air cargo,2041,HEFA SAF,3.7822
+AN–ExPol,air cargo,2041,e-kerosene,2.3207
+AN–ExPol,air cargo,2041,hydrogen,0.3183
+AN–ExPol,air cargo,2042,kerosene,17.1042
+AN–ExPol,air cargo,2042,HEFA SAF,3.7822
+AN–ExPol,air cargo,2042,e-kerosene,2.3207
+AN–ExPol,air cargo,2042,hydrogen,0.3183
+AN–ExPol,air cargo,2043,kerosene,17.0745
+AN–ExPol,air cargo,2043,HEFA SAF,3.8995
+AN–ExPol,air cargo,2043,e-kerosene,2.3304
+AN–ExPol,air cargo,2043,hydrogen,0.3183
+AN–ExPol,air cargo,2044,kerosene,16.9806
+AN–ExPol,air cargo,2044,HEFA SAF,3.8674
+AN–ExPol,air cargo,2044,e-kerosene,2.3164
+AN–ExPol,air cargo,2044,hydrogen,0.3183
+AN–ExPol,air cargo,2045,kerosene,15.6548
+AN–ExPol,air cargo,2045,HEFA SAF,3.9722
+AN–ExPol,air cargo,2045,e-kerosene,3.4636
+AN–ExPol,air cargo,2045,hydrogen,0.3647
+AN–ExPol,air cargo,2046,kerosene,15.4671
+AN–ExPol,air cargo,2046,HEFA SAF,4.0779
+AN–ExPol,air cargo,2046,e-kerosene,3.4491
+AN–ExPol,air cargo,2046,hydrogen,0.4544
+AN–ExPol,air cargo,2047,kerosene,15.4647
+AN–ExPol,air cargo,2047,HEFA SAF,4.0768
+AN–ExPol,air cargo,2047,e-kerosene,3.4485
+AN–ExPol,air cargo,2047,hydrogen,0.4528
+AN–ExPol,air cargo,2048,kerosene,15.3796
+AN–ExPol,air cargo,2048,HEFA SAF,4.1619
+AN–ExPol,air cargo,2048,e-kerosene,3.4485
+AN–ExPol,air cargo,2048,hydrogen,0.4528
+AN–ExPol,air cargo,2049,kerosene,15.2711
+AN–ExPol,air cargo,2049,HEFA SAF,4.2703
+AN–ExPol,air cargo,2049,e-kerosene,3.4485
+AN–ExPol,air cargo,2049,hydrogen,0.4528
+AN–ExPol,air cargo,2050,kerosene,10.6265
+AN–ExPol,air cargo,2050,HEFA SAF,4.317
+AN–ExPol,air cargo,2050,e-kerosene,8.0465
+AN–ExPol,air cargo,2050,hydrogen,0.4528
+AN–ExPol,maritime cargo,2025,marine diesel,15.5803
+AN–ExPol,maritime cargo,2025,LNG,0.0
+AN–ExPol,maritime cargo,2025,methanol,0.0
+AN–ExPol,maritime cargo,2025,biofuel,0.113
+AN–ExPol,maritime cargo,2025,electricity,0.0
+AN–ExPol,maritime cargo,2026,marine diesel,9.453
+AN–ExPol,maritime cargo,2026,LNG,6.3878
+AN–ExPol,maritime cargo,2026,methanol,0.0
+AN–ExPol,maritime cargo,2026,biofuel,0.0
+AN–ExPol,maritime cargo,2026,electricity,2.1326
+AN–ExPol,maritime cargo,2027,marine diesel,8.3352
+AN–ExPol,maritime cargo,2027,LNG,5.0982
+AN–ExPol,maritime cargo,2027,methanol,0.0
+AN–ExPol,maritime cargo,2027,biofuel,0.0
+AN–ExPol,maritime cargo,2027,electricity,1.8957
+AN–ExPol,maritime cargo,2028,marine diesel,8.2643
+AN–ExPol,maritime cargo,2028,LNG,5.0554
+AN–ExPol,maritime cargo,2028,methanol,0.0
+AN–ExPol,maritime cargo,2028,biofuel,0.0
+AN–ExPol,maritime cargo,2028,electricity,1.8798
+AN–ExPol,maritime cargo,2029,marine diesel,8.1943
+AN–ExPol,maritime cargo,2029,LNG,5.0126
+AN–ExPol,maritime cargo,2029,methanol,0.0
+AN–ExPol,maritime cargo,2029,biofuel,0.0
+AN–ExPol,maritime cargo,2029,electricity,1.8639
+AN–ExPol,maritime cargo,2030,marine diesel,8.1244
+AN–ExPol,maritime cargo,2030,LNG,4.9698
+AN–ExPol,maritime cargo,2030,methanol,0.0
+AN–ExPol,maritime cargo,2030,biofuel,0.0
+AN–ExPol,maritime cargo,2030,electricity,1.8479
+AN–ExPol,maritime cargo,2031,marine diesel,8.1211
+AN–ExPol,maritime cargo,2031,LNG,4.9678
+AN–ExPol,maritime cargo,2031,methanol,0.0
+AN–ExPol,maritime cargo,2031,biofuel,0.0
+AN–ExPol,maritime cargo,2031,electricity,1.8472
+AN–ExPol,maritime cargo,2032,marine diesel,8.1178
+AN–ExPol,maritime cargo,2032,LNG,4.9658
+AN–ExPol,maritime cargo,2032,methanol,0.0
+AN–ExPol,maritime cargo,2032,biofuel,0.0
+AN–ExPol,maritime cargo,2032,electricity,1.8465
+AN–ExPol,maritime cargo,2033,marine diesel,8.1146
+AN–ExPol,maritime cargo,2033,LNG,4.9638
+AN–ExPol,maritime cargo,2033,methanol,0.0
+AN–ExPol,maritime cargo,2033,biofuel,0.0
+AN–ExPol,maritime cargo,2033,electricity,1.8457
+AN–ExPol,maritime cargo,2034,marine diesel,8.1113
+AN–ExPol,maritime cargo,2034,LNG,4.9618
+AN–ExPol,maritime cargo,2034,methanol,0.0
+AN–ExPol,maritime cargo,2034,biofuel,0.0
+AN–ExPol,maritime cargo,2034,electricity,1.845
+AN–ExPol,maritime cargo,2035,marine diesel,8.1081
+AN–ExPol,maritime cargo,2035,LNG,4.9598
+AN–ExPol,maritime cargo,2035,methanol,0.0
+AN–ExPol,maritime cargo,2035,biofuel,0.0
+AN–ExPol,maritime cargo,2035,electricity,1.8442
+AN–ExPol,maritime cargo,2036,marine diesel,8.0916
+AN–ExPol,maritime cargo,2036,LNG,4.9497
+AN–ExPol,maritime cargo,2036,methanol,0.0
+AN–ExPol,maritime cargo,2036,biofuel,0.0
+AN–ExPol,maritime cargo,2036,electricity,1.8405
+AN–ExPol,maritime cargo,2037,marine diesel,8.0631
+AN–ExPol,maritime cargo,2037,LNG,4.9552
+AN–ExPol,maritime cargo,2037,methanol,0.0
+AN–ExPol,maritime cargo,2037,biofuel,0.0
+AN–ExPol,maritime cargo,2037,electricity,1.8367
+AN–ExPol,maritime cargo,2038,marine diesel,8.0466
+AN–ExPol,maritime cargo,2038,LNG,4.9451
+AN–ExPol,maritime cargo,2038,methanol,0.0
+AN–ExPol,maritime cargo,2038,biofuel,0.0
+AN–ExPol,maritime cargo,2038,electricity,1.833
+AN–ExPol,maritime cargo,2039,marine diesel,8.0301
+AN–ExPol,maritime cargo,2039,LNG,4.935
+AN–ExPol,maritime cargo,2039,methanol,0.0
+AN–ExPol,maritime cargo,2039,biofuel,0.0
+AN–ExPol,maritime cargo,2039,electricity,1.8292
+AN–ExPol,maritime cargo,2040,marine diesel,8.0136
+AN–ExPol,maritime cargo,2040,LNG,4.9248
+AN–ExPol,maritime cargo,2040,methanol,0.0
+AN–ExPol,maritime cargo,2040,biofuel,0.0
+AN–ExPol,maritime cargo,2040,electricity,1.8255
+AN–ExPol,maritime cargo,2041,marine diesel,8.0367
+AN–ExPol,maritime cargo,2041,LNG,4.9391
+AN–ExPol,maritime cargo,2041,methanol,0.0
+AN–ExPol,maritime cargo,2041,biofuel,0.0
+AN–ExPol,maritime cargo,2041,electricity,1.8307
+AN–ExPol,maritime cargo,2042,marine diesel,8.0599
+AN–ExPol,maritime cargo,2042,LNG,4.9533
+AN–ExPol,maritime cargo,2042,methanol,0.0
+AN–ExPol,maritime cargo,2042,biofuel,0.0
+AN–ExPol,maritime cargo,2042,electricity,1.836
+AN–ExPol,maritime cargo,2043,marine diesel,8.083
+AN–ExPol,maritime cargo,2043,LNG,4.9675
+AN–ExPol,maritime cargo,2043,methanol,0.0
+AN–ExPol,maritime cargo,2043,biofuel,0.0
+AN–ExPol,maritime cargo,2043,electricity,1.8413
+AN–ExPol,maritime cargo,2044,marine diesel,8.1061
+AN–ExPol,maritime cargo,2044,LNG,4.9817
+AN–ExPol,maritime cargo,2044,methanol,0.0
+AN–ExPol,maritime cargo,2044,biofuel,0.0
+AN–ExPol,maritime cargo,2044,electricity,1.8465
+AN–ExPol,maritime cargo,2045,marine diesel,8.1293
+AN–ExPol,maritime cargo,2045,LNG,4.9959
+AN–ExPol,maritime cargo,2045,methanol,0.0
+AN–ExPol,maritime cargo,2045,biofuel,0.0
+AN–ExPol,maritime cargo,2045,electricity,1.8518
+AN–ExPol,maritime cargo,2046,marine diesel,8.1378
+AN–ExPol,maritime cargo,2046,LNG,5.0011
+AN–ExPol,maritime cargo,2046,methanol,0.0
+AN–ExPol,maritime cargo,2046,biofuel,0.0
+AN–ExPol,maritime cargo,2046,electricity,1.8537
+AN–ExPol,maritime cargo,2047,marine diesel,8.1463
+AN–ExPol,maritime cargo,2047,LNG,5.0064
+AN–ExPol,maritime cargo,2047,methanol,0.0
+AN–ExPol,maritime cargo,2047,biofuel,0.0
+AN–ExPol,maritime cargo,2047,electricity,1.8557
+AN–ExPol,maritime cargo,2048,marine diesel,8.1548
+AN–ExPol,maritime cargo,2048,LNG,5.0116
+AN–ExPol,maritime cargo,2048,methanol,0.0
+AN–ExPol,maritime cargo,2048,biofuel,0.0
+AN–ExPol,maritime cargo,2048,electricity,1.8576
+AN–ExPol,maritime cargo,2049,marine diesel,8.1633
+AN–ExPol,maritime cargo,2049,LNG,5.0169
+AN–ExPol,maritime cargo,2049,methanol,0.0
+AN–ExPol,maritime cargo,2049,biofuel,0.0
+AN–ExPol,maritime cargo,2049,electricity,1.8596
+AN–ExPol,maritime cargo,2050,marine diesel,8.1719
+AN–ExPol,maritime cargo,2050,LNG,5.0221
+AN–ExPol,maritime cargo,2050,methanol,0.0
+AN–ExPol,maritime cargo,2050,biofuel,0.0
+AN–ExPol,maritime cargo,2050,electricity,1.8615
+AN–Elec,passenger aviation,2025,kerosene,44.6197
+AN–Elec,passenger aviation,2025,HEFA SAF,0.0
+AN–Elec,passenger aviation,2025,e-kerosene,0.5061
+AN–Elec,passenger aviation,2025,hydrogen,0.0
+AN–Elec,passenger aviation,2026,kerosene,51.0104
+AN–Elec,passenger aviation,2026,HEFA SAF,1.016
+AN–Elec,passenger aviation,2026,e-kerosene,0.5902
+AN–Elec,passenger aviation,2026,hydrogen,0.0
+AN–Elec,passenger aviation,2027,kerosene,50.0805
+AN–Elec,passenger aviation,2027,HEFA SAF,1.5597
+AN–Elec,passenger aviation,2027,e-kerosene,0.5858
+AN–Elec,passenger aviation,2027,hydrogen,0.0
+AN–Elec,passenger aviation,2028,kerosene,49.5931
+AN–Elec,passenger aviation,2028,HEFA SAF,2.0471
+AN–Elec,passenger aviation,2028,e-kerosene,0.5858
+AN–Elec,passenger aviation,2028,hydrogen,0.0
+AN–Elec,passenger aviation,2029,kerosene,48.9404
+AN–Elec,passenger aviation,2029,HEFA SAF,2.6997
+AN–Elec,passenger aviation,2029,e-kerosene,0.5858
+AN–Elec,passenger aviation,2029,hydrogen,0.0
+AN–Elec,passenger aviation,2030,kerosene,45.2395
+AN–Elec,passenger aviation,2030,HEFA SAF,3.3184
+AN–Elec,passenger aviation,2030,e-kerosene,0.5898
+AN–Elec,passenger aviation,2030,hydrogen,0.0
+AN–Elec,passenger aviation,2031,kerosene,43.7305
+AN–Elec,passenger aviation,2031,HEFA SAF,4.8274
+AN–Elec,passenger aviation,2031,e-kerosene,0.5898
+AN–Elec,passenger aviation,2031,hydrogen,0.0
+AN–Elec,passenger aviation,2032,kerosene,41.4531
+AN–Elec,passenger aviation,2032,HEFA SAF,6.7116
+AN–Elec,passenger aviation,2032,e-kerosene,0.983
+AN–Elec,passenger aviation,2032,hydrogen,0.0
+AN–Elec,passenger aviation,2033,kerosene,39.834
+AN–Elec,passenger aviation,2033,HEFA SAF,8.3307
+AN–Elec,passenger aviation,2033,e-kerosene,0.983
+AN–Elec,passenger aviation,2033,hydrogen,0.0
+AN–Elec,passenger aviation,2034,kerosene,37.5491
+AN–Elec,passenger aviation,2034,HEFA SAF,10.4046
+AN–Elec,passenger aviation,2034,e-kerosene,0.9786
+AN–Elec,passenger aviation,2034,hydrogen,0.0
+AN–Elec,passenger aviation,2035,kerosene,30.5531
+AN–Elec,passenger aviation,2035,HEFA SAF,11.3349
+AN–Elec,passenger aviation,2035,e-kerosene,2.2046
+AN–Elec,passenger aviation,2035,hydrogen,0.1192
+AN–Elec,passenger aviation,2036,kerosene,30.4099
+AN–Elec,passenger aviation,2036,HEFA SAF,11.5398
+AN–Elec,passenger aviation,2036,e-kerosene,2.2079
+AN–Elec,passenger aviation,2036,hydrogen,0.1198
+AN–Elec,passenger aviation,2037,kerosene,30.1532
+AN–Elec,passenger aviation,2037,HEFA SAF,11.7491
+AN–Elec,passenger aviation,2037,e-kerosene,2.2054
+AN–Elec,passenger aviation,2037,hydrogen,0.1198
+AN–Elec,passenger aviation,2038,kerosene,30.0459
+AN–Elec,passenger aviation,2038,HEFA SAF,11.8542
+AN–Elec,passenger aviation,2038,e-kerosene,2.2053
+AN–Elec,passenger aviation,2038,hydrogen,0.1198
+AN–Elec,passenger aviation,2039,kerosene,29.9601
+AN–Elec,passenger aviation,2039,HEFA SAF,11.9412
+AN–Elec,passenger aviation,2039,e-kerosene,2.2053
+AN–Elec,passenger aviation,2039,hydrogen,0.1198
+AN–Elec,passenger aviation,2040,kerosene,27.6602
+AN–Elec,passenger aviation,2040,HEFA SAF,12.0357
+AN–Elec,passenger aviation,2040,e-kerosene,4.4107
+AN–Elec,passenger aviation,2040,hydrogen,0.1198
+AN–Elec,passenger aviation,2041,kerosene,27.6041
+AN–Elec,passenger aviation,2041,HEFA SAF,12.0716
+AN–Elec,passenger aviation,2041,e-kerosene,4.4084
+AN–Elec,passenger aviation,2041,hydrogen,0.1198
+AN–Elec,passenger aviation,2042,kerosene,27.5214
+AN–Elec,passenger aviation,2042,HEFA SAF,12.1542
+AN–Elec,passenger aviation,2042,e-kerosene,4.4084
+AN–Elec,passenger aviation,2042,hydrogen,0.1198
+AN–Elec,passenger aviation,2043,kerosene,27.4535
+AN–Elec,passenger aviation,2043,HEFA SAF,12.2222
+AN–Elec,passenger aviation,2043,e-kerosene,4.4084
+AN–Elec,passenger aviation,2043,hydrogen,0.1198
+AN–Elec,passenger aviation,2044,kerosene,27.3811
+AN–Elec,passenger aviation,2044,HEFA SAF,12.2946
+AN–Elec,passenger aviation,2044,e-kerosene,4.4084
+AN–Elec,passenger aviation,2044,hydrogen,0.1198
+AN–Elec,passenger aviation,2045,kerosene,22.2077
+AN–Elec,passenger aviation,2045,HEFA SAF,13.1381
+AN–Elec,passenger aviation,2045,e-kerosene,9.2255
+AN–Elec,passenger aviation,2045,hydrogen,0.1198
+AN–Elec,passenger aviation,2046,kerosene,22.4219
+AN–Elec,passenger aviation,2046,HEFA SAF,13.071
+AN–Elec,passenger aviation,2046,e-kerosene,9.2639
+AN–Elec,passenger aviation,2046,hydrogen,0.1198
+AN–Elec,passenger aviation,2047,kerosene,22.5522
+AN–Elec,passenger aviation,2047,HEFA SAF,12.9409
+AN–Elec,passenger aviation,2047,e-kerosene,9.2639
+AN–Elec,passenger aviation,2047,hydrogen,0.1198
+AN–Elec,passenger aviation,2048,kerosene,22.7238
+AN–Elec,passenger aviation,2048,HEFA SAF,12.9295
+AN–Elec,passenger aviation,2048,e-kerosene,9.3058
+AN–Elec,passenger aviation,2048,hydrogen,0.1198
+AN–Elec,passenger aviation,2049,kerosene,23.1685
+AN–Elec,passenger aviation,2049,HEFA SAF,13.0776
+AN–Elec,passenger aviation,2049,e-kerosene,9.4605
+AN–Elec,passenger aviation,2049,hydrogen,0.1198
+AN–Elec,passenger aviation,2050,kerosene,16.7062
+AN–Elec,passenger aviation,2050,HEFA SAF,13.0206
+AN–Elec,passenger aviation,2050,e-kerosene,16.0067
+AN–Elec,passenger aviation,2050,hydrogen,0.1198
+AN–Elec,air cargo,2025,kerosene,12.3906
+AN–Elec,air cargo,2025,HEFA SAF,0.0
+AN–Elec,air cargo,2025,e-kerosene,0.1406
+AN–Elec,air cargo,2025,hydrogen,0.0
+AN–Elec,air cargo,2026,kerosene,17.8062
+AN–Elec,air cargo,2026,HEFA SAF,0.3268
+AN–Elec,air cargo,2026,e-kerosene,0.2057
+AN–Elec,air cargo,2026,hydrogen,0.0
+AN–Elec,air cargo,2027,kerosene,17.4884
+AN–Elec,air cargo,2027,HEFA SAF,0.4789
+AN–Elec,air cargo,2027,e-kerosene,0.2038
+AN–Elec,air cargo,2027,hydrogen,0.0
+AN–Elec,air cargo,2028,kerosene,17.2268
+AN–Elec,air cargo,2028,HEFA SAF,0.6741
+AN–Elec,air cargo,2028,e-kerosene,0.2031
+AN–Elec,air cargo,2028,hydrogen,0.0
+AN–Elec,air cargo,2029,kerosene,17.0102
+AN–Elec,air cargo,2029,HEFA SAF,0.8495
+AN–Elec,air cargo,2029,e-kerosene,0.2026
+AN–Elec,air cargo,2029,hydrogen,0.0
+AN–Elec,air cargo,2030,kerosene,19.0075
+AN–Elec,air cargo,2030,HEFA SAF,1.3785
+AN–Elec,air cargo,2030,e-kerosene,0.2476
+AN–Elec,air cargo,2030,hydrogen,0.1409
+AN–Elec,air cargo,2031,kerosene,18.6706
+AN–Elec,air cargo,2031,HEFA SAF,1.6018
+AN–Elec,air cargo,2031,e-kerosene,0.2462
+AN–Elec,air cargo,2031,hydrogen,0.1401
+AN–Elec,air cargo,2032,kerosene,18.2374
+AN–Elec,air cargo,2032,HEFA SAF,1.8191
+AN–Elec,air cargo,2032,e-kerosene,0.4093
+AN–Elec,air cargo,2032,hydrogen,0.1401
+AN–Elec,air cargo,2033,kerosene,18.0156
+AN–Elec,air cargo,2033,HEFA SAF,2.0409
+AN–Elec,air cargo,2033,e-kerosene,0.4093
+AN–Elec,air cargo,2033,hydrogen,0.1401
+AN–Elec,air cargo,2034,kerosene,17.556
+AN–Elec,air cargo,2034,HEFA SAF,2.4276
+AN–Elec,air cargo,2034,e-kerosene,0.4078
+AN–Elec,air cargo,2034,hydrogen,0.2069
+AN–Elec,air cargo,2035,kerosene,18.3751
+AN–Elec,air cargo,2035,HEFA SAF,3.8336
+AN–Elec,air cargo,2035,e-kerosene,1.1689
+AN–Elec,air cargo,2035,hydrogen,0.4339
+AN–Elec,air cargo,2036,kerosene,18.0644
+AN–Elec,air cargo,2036,HEFA SAF,3.7823
+AN–Elec,air cargo,2036,e-kerosene,1.1498
+AN–Elec,air cargo,2036,hydrogen,0.471
+AN–Elec,air cargo,2037,kerosene,18.0699
+AN–Elec,air cargo,2037,HEFA SAF,3.7845
+AN–Elec,air cargo,2037,e-kerosene,1.1502
+AN–Elec,air cargo,2037,hydrogen,0.4743
+AN–Elec,air cargo,2038,kerosene,18.0699
+AN–Elec,air cargo,2038,HEFA SAF,3.7845
+AN–Elec,air cargo,2038,e-kerosene,1.1502
+AN–Elec,air cargo,2038,hydrogen,0.4743
+AN–Elec,air cargo,2039,kerosene,18.0059
+AN–Elec,air cargo,2039,HEFA SAF,3.8485
+AN–Elec,air cargo,2039,e-kerosene,1.1502
+AN–Elec,air cargo,2039,hydrogen,0.4743
+AN–Elec,air cargo,2040,kerosene,16.7887
+AN–Elec,air cargo,2040,HEFA SAF,3.9155
+AN–Elec,air cargo,2040,e-kerosene,2.3005
+AN–Elec,air cargo,2040,hydrogen,0.4743
+AN–Elec,air cargo,2041,kerosene,16.7887
+AN–Elec,air cargo,2041,HEFA SAF,3.9155
+AN–Elec,air cargo,2041,e-kerosene,2.3005
+AN–Elec,air cargo,2041,hydrogen,0.4743
+AN–Elec,air cargo,2042,kerosene,16.6107
+AN–Elec,air cargo,2042,HEFA SAF,4.0935
+AN–Elec,air cargo,2042,e-kerosene,2.3005
+AN–Elec,air cargo,2042,hydrogen,0.4743
+AN–Elec,air cargo,2043,kerosene,15.9525
+AN–Elec,air cargo,2043,HEFA SAF,4.8393
+AN–Elec,air cargo,2043,e-kerosene,2.3102
+AN–Elec,air cargo,2043,hydrogen,0.4743
+AN–Elec,air cargo,2044,kerosene,15.4263
+AN–Elec,air cargo,2044,HEFA SAF,5.2395
+AN–Elec,air cargo,2044,e-kerosene,2.2962
+AN–Elec,air cargo,2044,hydrogen,0.4743
+AN–Elec,air cargo,2045,kerosene,11.2796
+AN–Elec,air cargo,2045,HEFA SAF,6.9297
+AN–Elec,air cargo,2045,e-kerosene,4.7527
+AN–Elec,air cargo,2045,hydrogen,0.4743
+AN–Elec,air cargo,2046,kerosene,10.773
+AN–Elec,air cargo,2046,HEFA SAF,7.4363
+AN–Elec,air cargo,2046,e-kerosene,4.7527
+AN–Elec,air cargo,2046,hydrogen,0.4743
+AN–Elec,air cargo,2047,kerosene,10.4834
+AN–Elec,air cargo,2047,HEFA SAF,7.7259
+AN–Elec,air cargo,2047,e-kerosene,4.7527
+AN–Elec,air cargo,2047,hydrogen,0.4743
+AN–Elec,air cargo,2048,kerosene,10.2559
+AN–Elec,air cargo,2048,HEFA SAF,7.9534
+AN–Elec,air cargo,2048,e-kerosene,4.7527
+AN–Elec,air cargo,2048,hydrogen,0.4743
+AN–Elec,air cargo,2049,kerosene,10.2577
+AN–Elec,air cargo,2049,HEFA SAF,7.9516
+AN–Elec,air cargo,2049,e-kerosene,4.7527
+AN–Elec,air cargo,2049,hydrogen,0.4743
+AN–Elec,air cargo,2050,kerosene,6.8901
+AN–Elec,air cargo,2050,HEFA SAF,8.0352
+AN–Elec,air cargo,2050,e-kerosene,8.0367
+AN–Elec,air cargo,2050,hydrogen,0.4743
+AN–Elec,maritime cargo,2025,marine diesel,15.5803
+AN–Elec,maritime cargo,2025,LNG,0.0
+AN–Elec,maritime cargo,2025,methanol,0.0
+AN–Elec,maritime cargo,2025,biofuel,0.113
+AN–Elec,maritime cargo,2025,electricity,0.0
+AN–Elec,maritime cargo,2026,marine diesel,9.4241
+AN–Elec,maritime cargo,2026,LNG,6.4203
+AN–Elec,maritime cargo,2026,methanol,0.0
+AN–Elec,maritime cargo,2026,biofuel,0.0
+AN–Elec,maritime cargo,2026,electricity,2.1326
+AN–Elec,maritime cargo,2027,marine diesel,8.1519
+AN–Elec,maritime cargo,2027,LNG,5.032
+AN–Elec,maritime cargo,2027,methanol,0.0
+AN–Elec,maritime cargo,2027,biofuel,0.0
+AN–Elec,maritime cargo,2027,electricity,1.8593
+AN–Elec,maritime cargo,2028,marine diesel,8.0024
+AN–Elec,maritime cargo,2028,LNG,4.9398
+AN–Elec,maritime cargo,2028,methanol,0.0
+AN–Elec,maritime cargo,2028,biofuel,0.0
+AN–Elec,maritime cargo,2028,electricity,1.8253
+AN–Elec,maritime cargo,2029,marine diesel,7.8531
+AN–Elec,maritime cargo,2029,LNG,4.8476
+AN–Elec,maritime cargo,2029,methanol,0.0
+AN–Elec,maritime cargo,2029,biofuel,0.0
+AN–Elec,maritime cargo,2029,electricity,1.7912
+AN–Elec,maritime cargo,2030,marine diesel,7.7038
+AN–Elec,maritime cargo,2030,LNG,4.7553
+AN–Elec,maritime cargo,2030,methanol,0.0
+AN–Elec,maritime cargo,2030,biofuel,0.0
+AN–Elec,maritime cargo,2030,electricity,1.7571
+AN–Elec,maritime cargo,2031,marine diesel,7.5437
+AN–Elec,maritime cargo,2031,LNG,4.6563
+AN–Elec,maritime cargo,2031,methanol,0.0
+AN–Elec,maritime cargo,2031,biofuel,0.0
+AN–Elec,maritime cargo,2031,electricity,1.7205
+AN–Elec,maritime cargo,2032,marine diesel,7.3836
+AN–Elec,maritime cargo,2032,LNG,4.5573
+AN–Elec,maritime cargo,2032,methanol,0.0
+AN–Elec,maritime cargo,2032,biofuel,0.0
+AN–Elec,maritime cargo,2032,electricity,1.6839
+AN–Elec,maritime cargo,2033,marine diesel,7.2235
+AN–Elec,maritime cargo,2033,LNG,4.4583
+AN–Elec,maritime cargo,2033,methanol,0.0
+AN–Elec,maritime cargo,2033,biofuel,0.0
+AN–Elec,maritime cargo,2033,electricity,1.6474
+AN–Elec,maritime cargo,2034,marine diesel,7.0529
+AN–Elec,maritime cargo,2034,LNG,4.373
+AN–Elec,maritime cargo,2034,methanol,0.0
+AN–Elec,maritime cargo,2034,biofuel,0.0
+AN–Elec,maritime cargo,2034,electricity,1.6108
+AN–Elec,maritime cargo,2035,marine diesel,6.8931
+AN–Elec,maritime cargo,2035,LNG,4.2737
+AN–Elec,maritime cargo,2035,methanol,0.0
+AN–Elec,maritime cargo,2035,biofuel,0.0
+AN–Elec,maritime cargo,2035,electricity,1.5742
+AN–Elec,maritime cargo,2036,marine diesel,8.047
+AN–Elec,maritime cargo,2036,LNG,1.0866
+AN–Elec,maritime cargo,2036,methanol,3.905
+AN–Elec,maritime cargo,2036,biofuel,0.0
+AN–Elec,maritime cargo,2036,electricity,1.8405
+AN–Elec,maritime cargo,2037,marine diesel,7.0329
+AN–Elec,maritime cargo,2037,LNG,1.0838
+AN–Elec,maritime cargo,2037,methanol,3.19
+AN–Elec,maritime cargo,2037,biofuel,0.0
+AN–Elec,maritime cargo,2037,electricity,1.5962
+AN–Elec,maritime cargo,2038,marine diesel,6.9147
+AN–Elec,maritime cargo,2038,LNG,1.081
+AN–Elec,maritime cargo,2038,methanol,3.1149
+AN–Elec,maritime cargo,2038,biofuel,0.0
+AN–Elec,maritime cargo,2038,electricity,1.5696
+AN–Elec,maritime cargo,2039,marine diesel,6.8021
+AN–Elec,maritime cargo,2039,LNG,1.0783
+AN–Elec,maritime cargo,2039,methanol,3.0399
+AN–Elec,maritime cargo,2039,biofuel,0.0
+AN–Elec,maritime cargo,2039,electricity,1.5431
+AN–Elec,maritime cargo,2040,marine diesel,6.6896
+AN–Elec,maritime cargo,2040,LNG,1.0755
+AN–Elec,maritime cargo,2040,methanol,2.9649
+AN–Elec,maritime cargo,2040,biofuel,0.0
+AN–Elec,maritime cargo,2040,electricity,1.5165
+AN–Elec,maritime cargo,2041,marine diesel,6.6633
+AN–Elec,maritime cargo,2041,LNG,1.0783
+AN–Elec,maritime cargo,2041,methanol,2.9416
+AN–Elec,maritime cargo,2041,biofuel,0.0
+AN–Elec,maritime cargo,2041,electricity,1.51
+AN–Elec,maritime cargo,2042,marine diesel,6.6404
+AN–Elec,maritime cargo,2042,LNG,1.0812
+AN–Elec,maritime cargo,2042,methanol,2.9183
+AN–Elec,maritime cargo,2042,biofuel,0.0
+AN–Elec,maritime cargo,2042,electricity,1.5036
+AN–Elec,maritime cargo,2043,marine diesel,6.6142
+AN–Elec,maritime cargo,2043,LNG,1.084
+AN–Elec,maritime cargo,2043,methanol,2.895
+AN–Elec,maritime cargo,2043,biofuel,0.0
+AN–Elec,maritime cargo,2043,electricity,1.4971
+AN–Elec,maritime cargo,2044,marine diesel,6.5884
+AN–Elec,maritime cargo,2044,LNG,1.0953
+AN–Elec,maritime cargo,2044,methanol,2.8717
+AN–Elec,maritime cargo,2044,biofuel,0.0
+AN–Elec,maritime cargo,2044,electricity,1.4907
+AN–Elec,maritime cargo,2045,marine diesel,6.5622
+AN–Elec,maritime cargo,2045,LNG,1.0984
+AN–Elec,maritime cargo,2045,methanol,2.8484
+AN–Elec,maritime cargo,2045,biofuel,0.0
+AN–Elec,maritime cargo,2045,electricity,1.4842
+AN–Elec,maritime cargo,2046,marine diesel,8.0949
+AN–Elec,maritime cargo,2046,LNG,5.0326
+AN–Elec,maritime cargo,2046,methanol,0.0
+AN–Elec,maritime cargo,2046,biofuel,0.0
+AN–Elec,maritime cargo,2046,electricity,1.8537
+AN–Elec,maritime cargo,2047,marine diesel,6.6684
+AN–Elec,maritime cargo,2047,LNG,4.011
+AN–Elec,maritime cargo,2047,methanol,0.0
+AN–Elec,maritime cargo,2047,biofuel,0.0
+AN–Elec,maritime cargo,2047,electricity,1.5064
+AN–Elec,maritime cargo,2048,marine diesel,6.7149
+AN–Elec,maritime cargo,2048,LNG,4.0432
+AN–Elec,maritime cargo,2048,methanol,0.0
+AN–Elec,maritime cargo,2048,biofuel,0.0
+AN–Elec,maritime cargo,2048,electricity,1.5174
+AN–Elec,maritime cargo,2049,marine diesel,6.7615
+AN–Elec,maritime cargo,2049,LNG,4.0753
+AN–Elec,maritime cargo,2049,methanol,0.0
+AN–Elec,maritime cargo,2049,biofuel,0.0
+AN–Elec,maritime cargo,2049,electricity,1.5285
+AN–Elec,maritime cargo,2050,marine diesel,6.8081
+AN–Elec,maritime cargo,2050,LNG,4.1074
+AN–Elec,maritime cargo,2050,methanol,0.0
+AN–Elec,maritime cargo,2050,biofuel,0.0
+AN–Elec,maritime cargo,2050,electricity,1.5396
+AN–H₂,passenger aviation,2025,kerosene,44.6071
+AN–H₂,passenger aviation,2025,HEFA SAF,0.0
+AN–H₂,passenger aviation,2025,e-kerosene,0.5187
+AN–H₂,passenger aviation,2025,hydrogen,0.0
+AN–H₂,passenger aviation,2026,kerosene,50.9958
+AN–H₂,passenger aviation,2026,HEFA SAF,1.016
+AN–H₂,passenger aviation,2026,e-kerosene,0.6048
+AN–H₂,passenger aviation,2026,hydrogen,0.0
+AN–H₂,passenger aviation,2027,kerosene,50.0659
+AN–H₂,passenger aviation,2027,HEFA SAF,1.5597
+AN–H₂,passenger aviation,2027,e-kerosene,0.6003
+AN–H₂,passenger aviation,2027,hydrogen,0.0
+AN–H₂,passenger aviation,2028,kerosene,49.5785
+AN–H₂,passenger aviation,2028,HEFA SAF,2.0471
+AN–H₂,passenger aviation,2028,e-kerosene,0.6003
+AN–H₂,passenger aviation,2028,hydrogen,0.0
+AN–H₂,passenger aviation,2029,kerosene,48.9259
+AN–H₂,passenger aviation,2029,HEFA SAF,2.6997
+AN–H₂,passenger aviation,2029,e-kerosene,0.6003
+AN–H₂,passenger aviation,2029,hydrogen,0.0
+AN–H₂,passenger aviation,2030,kerosene,45.8928
+AN–H₂,passenger aviation,2030,HEFA SAF,3.3734
+AN–H₂,passenger aviation,2030,e-kerosene,0.5984
+AN–H₂,passenger aviation,2030,hydrogen,0.0
+AN–H₂,passenger aviation,2031,kerosene,44.4326
+AN–H₂,passenger aviation,2031,HEFA SAF,4.8336
+AN–H₂,passenger aviation,2031,e-kerosene,0.5984
+AN–H₂,passenger aviation,2031,hydrogen,0.0
+AN–H₂,passenger aviation,2032,kerosene,42.1077
+AN–H₂,passenger aviation,2032,HEFA SAF,6.7596
+AN–H₂,passenger aviation,2032,e-kerosene,0.9973
+AN–H₂,passenger aviation,2032,hydrogen,0.0
+AN–H₂,passenger aviation,2033,kerosene,40.5568
+AN–H₂,passenger aviation,2033,HEFA SAF,8.3105
+AN–H₂,passenger aviation,2033,e-kerosene,0.9973
+AN–H₂,passenger aviation,2033,hydrogen,0.0
+AN–H₂,passenger aviation,2034,kerosene,38.3356
+AN–H₂,passenger aviation,2034,HEFA SAF,10.4061
+AN–H₂,passenger aviation,2034,e-kerosene,0.9947
+AN–H₂,passenger aviation,2034,hydrogen,0.0
+AN–H₂,passenger aviation,2035,kerosene,30.1023
+AN–H₂,passenger aviation,2035,HEFA SAF,11.1344
+AN–H₂,passenger aviation,2035,e-kerosene,2.1703
+AN–H₂,passenger aviation,2035,hydrogen,0.1778
+AN–H₂,passenger aviation,2036,kerosene,29.958
+AN–H₂,passenger aviation,2036,HEFA SAF,11.3039
+AN–H₂,passenger aviation,2036,e-kerosene,2.1717
+AN–H₂,passenger aviation,2036,hydrogen,0.2298
+AN–H₂,passenger aviation,2037,kerosene,29.728
+AN–H₂,passenger aviation,2037,HEFA SAF,11.4891
+AN–H₂,passenger aviation,2037,e-kerosene,2.1693
+AN–H₂,passenger aviation,2037,hydrogen,0.2303
+AN–H₂,passenger aviation,2038,kerosene,29.6077
+AN–H₂,passenger aviation,2038,HEFA SAF,11.6084
+AN–H₂,passenger aviation,2038,e-kerosene,2.1693
+AN–H₂,passenger aviation,2038,hydrogen,0.2303
+AN–H₂,passenger aviation,2039,kerosene,29.4828
+AN–H₂,passenger aviation,2039,HEFA SAF,11.7326
+AN–H₂,passenger aviation,2039,e-kerosene,2.1692
+AN–H₂,passenger aviation,2039,hydrogen,0.2303
+AN–H₂,passenger aviation,2040,kerosene,27.2547
+AN–H₂,passenger aviation,2040,HEFA SAF,11.7915
+AN–H₂,passenger aviation,2040,e-kerosene,4.3385
+AN–H₂,passenger aviation,2040,hydrogen,0.2303
+AN–H₂,passenger aviation,2041,kerosene,27.211
+AN–H₂,passenger aviation,2041,HEFA SAF,11.8394
+AN–H₂,passenger aviation,2041,e-kerosene,4.3389
+AN–H₂,passenger aviation,2041,hydrogen,0.2303
+AN–H₂,passenger aviation,2042,kerosene,27.0943
+AN–H₂,passenger aviation,2042,HEFA SAF,11.9296
+AN–H₂,passenger aviation,2042,e-kerosene,4.336
+AN–H₂,passenger aviation,2042,hydrogen,0.2303
+AN–H₂,passenger aviation,2043,kerosene,27.0335
+AN–H₂,passenger aviation,2043,HEFA SAF,11.9905
+AN–H₂,passenger aviation,2043,e-kerosene,4.336
+AN–H₂,passenger aviation,2043,hydrogen,0.2303
+AN–H₂,passenger aviation,2044,kerosene,26.9766
+AN–H₂,passenger aviation,2044,HEFA SAF,12.0473
+AN–H₂,passenger aviation,2044,e-kerosene,4.336
+AN–H₂,passenger aviation,2044,hydrogen,0.2303
+AN–H₂,passenger aviation,2045,kerosene,14.0897
+AN–H₂,passenger aviation,2045,HEFA SAF,12.8273
+AN–H₂,passenger aviation,2045,e-kerosene,16.9771
+AN–H₂,passenger aviation,2045,hydrogen,0.2303
+AN–H₂,passenger aviation,2046,kerosene,14.2023
+AN–H₂,passenger aviation,2046,HEFA SAF,12.8394
+AN–H₂,passenger aviation,2046,e-kerosene,17.0558
+AN–H₂,passenger aviation,2046,hydrogen,0.2303
+AN–H₂,passenger aviation,2047,kerosene,14.3043
+AN–H₂,passenger aviation,2047,HEFA SAF,12.7375
+AN–H₂,passenger aviation,2047,e-kerosene,17.0559
+AN–H₂,passenger aviation,2047,hydrogen,0.2303
+AN–H₂,passenger aviation,2048,kerosene,14.394
+AN–H₂,passenger aviation,2048,HEFA SAF,12.7027
+AN–H₂,passenger aviation,2048,e-kerosene,17.0905
+AN–H₂,passenger aviation,2048,hydrogen,0.2303
+AN–H₂,passenger aviation,2049,kerosene,14.5123
+AN–H₂,passenger aviation,2049,HEFA SAF,12.665
+AN–H₂,passenger aviation,2049,e-kerosene,17.1414
+AN–H₂,passenger aviation,2049,hydrogen,0.2303
+AN–H₂,passenger aviation,2050,kerosene,14.8209
+AN–H₂,passenger aviation,2050,HEFA SAF,12.8585
+AN–H₂,passenger aviation,2050,e-kerosene,17.458
+AN–H₂,passenger aviation,2050,hydrogen,0.2303
+AN–H₂,air cargo,2025,kerosene,12.3871
+AN–H₂,air cargo,2025,HEFA SAF,0.0
+AN–H₂,air cargo,2025,e-kerosene,0.144
+AN–H₂,air cargo,2025,hydrogen,0.0
+AN–H₂,air cargo,2026,kerosene,17.8011
+AN–H₂,air cargo,2026,HEFA SAF,0.3268
+AN–H₂,air cargo,2026,e-kerosene,0.2108
+AN–H₂,air cargo,2026,hydrogen,0.0
+AN–H₂,air cargo,2027,kerosene,17.4833
+AN–H₂,air cargo,2027,HEFA SAF,0.4789
+AN–H₂,air cargo,2027,e-kerosene,0.2089
+AN–H₂,air cargo,2027,hydrogen,0.0
+AN–H₂,air cargo,2028,kerosene,17.2249
+AN–H₂,air cargo,2028,HEFA SAF,0.6709
+AN–H₂,air cargo,2028,e-kerosene,0.2081
+AN–H₂,air cargo,2028,hydrogen,0.0
+AN–H₂,air cargo,2029,kerosene,17.0052
+AN–H₂,air cargo,2029,HEFA SAF,0.8495
+AN–H₂,air cargo,2029,e-kerosene,0.2076
+AN–H₂,air cargo,2029,hydrogen,0.0
+AN–H₂,air cargo,2030,kerosene,19.0075
+AN–H₂,air cargo,2030,HEFA SAF,1.3785
+AN–H₂,air cargo,2030,e-kerosene,0.2476
+AN–H₂,air cargo,2030,hydrogen,0.1409
+AN–H₂,air cargo,2031,kerosene,18.6706
+AN–H₂,air cargo,2031,HEFA SAF,1.6018
+AN–H₂,air cargo,2031,e-kerosene,0.2462
+AN–H₂,air cargo,2031,hydrogen,0.1401
+AN–H₂,air cargo,2032,kerosene,18.2374
+AN–H₂,air cargo,2032,HEFA SAF,1.8191
+AN–H₂,air cargo,2032,e-kerosene,0.4093
+AN–H₂,air cargo,2032,hydrogen,0.1401
+AN–H₂,air cargo,2033,kerosene,18.0156
+AN–H₂,air cargo,2033,HEFA SAF,2.0409
+AN–H₂,air cargo,2033,e-kerosene,0.4093
+AN–H₂,air cargo,2033,hydrogen,0.1401
+AN–H₂,air cargo,2034,kerosene,17.6344
+AN–H₂,air cargo,2034,HEFA SAF,2.3491
+AN–H₂,air cargo,2034,e-kerosene,0.4078
+AN–H₂,air cargo,2034,hydrogen,0.2069
+AN–H₂,air cargo,2035,kerosene,18.3751
+AN–H₂,air cargo,2035,HEFA SAF,3.8336
+AN–H₂,air cargo,2035,e-kerosene,1.1689
+AN–H₂,air cargo,2035,hydrogen,0.4339
+AN–H₂,air cargo,2036,kerosene,18.0644
+AN–H₂,air cargo,2036,HEFA SAF,3.7823
+AN–H₂,air cargo,2036,e-kerosene,1.1498
+AN–H₂,air cargo,2036,hydrogen,0.471
+AN–H₂,air cargo,2037,kerosene,18.0699
+AN–H₂,air cargo,2037,HEFA SAF,3.7845
+AN–H₂,air cargo,2037,e-kerosene,1.1502
+AN–H₂,air cargo,2037,hydrogen,0.4743
+AN–H₂,air cargo,2038,kerosene,18.0699
+AN–H₂,air cargo,2038,HEFA SAF,3.7845
+AN–H₂,air cargo,2038,e-kerosene,1.1502
+AN–H₂,air cargo,2038,hydrogen,0.4743
+AN–H₂,air cargo,2039,kerosene,18.0059
+AN–H₂,air cargo,2039,HEFA SAF,3.8485
+AN–H₂,air cargo,2039,e-kerosene,1.1502
+AN–H₂,air cargo,2039,hydrogen,0.4743
+AN–H₂,air cargo,2040,kerosene,16.8557
+AN–H₂,air cargo,2040,HEFA SAF,3.8485
+AN–H₂,air cargo,2040,e-kerosene,2.3005
+AN–H₂,air cargo,2040,hydrogen,0.4743
+AN–H₂,air cargo,2041,kerosene,16.7887
+AN–H₂,air cargo,2041,HEFA SAF,3.9155
+AN–H₂,air cargo,2041,e-kerosene,2.3005
+AN–H₂,air cargo,2041,hydrogen,0.4743
+AN–H₂,air cargo,2042,kerosene,16.6957
+AN–H₂,air cargo,2042,HEFA SAF,4.0085
+AN–H₂,air cargo,2042,e-kerosene,2.3005
+AN–H₂,air cargo,2042,hydrogen,0.4743
+AN–H₂,air cargo,2043,kerosene,16.5057
+AN–H₂,air cargo,2043,HEFA SAF,4.2861
+AN–H₂,air cargo,2043,e-kerosene,2.3102
+AN–H₂,air cargo,2043,hydrogen,0.4743
+AN–H₂,air cargo,2044,kerosene,15.9563
+AN–H₂,air cargo,2044,HEFA SAF,4.7096
+AN–H₂,air cargo,2044,e-kerosene,2.2962
+AN–H₂,air cargo,2044,hydrogen,0.4743
+AN–H₂,air cargo,2045,kerosene,8.3228
+AN–H₂,air cargo,2045,HEFA SAF,5.7581
+AN–H₂,air cargo,2045,e-kerosene,8.8811
+AN–H₂,air cargo,2045,hydrogen,0.4743
+AN–H₂,air cargo,2046,kerosene,7.6061
+AN–H₂,air cargo,2046,HEFA SAF,6.4748
+AN–H₂,air cargo,2046,e-kerosene,8.8811
+AN–H₂,air cargo,2046,hydrogen,0.4743
+AN–H₂,air cargo,2047,kerosene,7.1394
+AN–H₂,air cargo,2047,HEFA SAF,6.9415
+AN–H₂,air cargo,2047,e-kerosene,8.8811
+AN–H₂,air cargo,2047,hydrogen,0.4743
+AN–H₂,air cargo,2048,kerosene,6.6943
+AN–H₂,air cargo,2048,HEFA SAF,7.3866
+AN–H₂,air cargo,2048,e-kerosene,8.8811
+AN–H₂,air cargo,2048,hydrogen,0.4743
+AN–H₂,air cargo,2049,kerosene,6.4831
+AN–H₂,air cargo,2049,HEFA SAF,7.5978
+AN–H₂,air cargo,2049,e-kerosene,8.8811
+AN–H₂,air cargo,2049,hydrogen,0.4743
+AN–H₂,air cargo,2050,kerosene,6.374
+AN–H₂,air cargo,2050,HEFA SAF,7.7069
+AN–H₂,air cargo,2050,e-kerosene,8.8811
+AN–H₂,air cargo,2050,hydrogen,0.4743
+AN–H₂,maritime cargo,2025,marine diesel,15.5803
+AN–H₂,maritime cargo,2025,LNG,0.0
+AN–H₂,maritime cargo,2025,methanol,0.0
+AN–H₂,maritime cargo,2025,biofuel,0.113
+AN–H₂,maritime cargo,2025,electricity,0.0
+AN–H₂,maritime cargo,2026,marine diesel,9.4241
+AN–H₂,maritime cargo,2026,LNG,6.4203
+AN–H₂,maritime cargo,2026,methanol,0.0
+AN–H₂,maritime cargo,2026,biofuel,0.0
+AN–H₂,maritime cargo,2026,electricity,2.1326
+AN–H₂,maritime cargo,2027,marine diesel,8.2212
+AN–H₂,maritime cargo,2027,LNG,5.0749
+AN–H₂,maritime cargo,2027,methanol,0.0
+AN–H₂,maritime cargo,2027,biofuel,0.0
+AN–H₂,maritime cargo,2027,electricity,1.8752
+AN–H₂,maritime cargo,2028,marine diesel,8.1065
+AN–H₂,maritime cargo,2028,LNG,5.0042
+AN–H₂,maritime cargo,2028,methanol,0.0
+AN–H₂,maritime cargo,2028,biofuel,0.0
+AN–H₂,maritime cargo,2028,electricity,1.849
+AN–H₂,maritime cargo,2029,marine diesel,7.9919
+AN–H₂,maritime cargo,2029,LNG,4.9334
+AN–H₂,maritime cargo,2029,methanol,0.0
+AN–H₂,maritime cargo,2029,biofuel,0.0
+AN–H₂,maritime cargo,2029,electricity,1.8229
+AN–H₂,maritime cargo,2030,marine diesel,7.8773
+AN–H₂,maritime cargo,2030,LNG,4.8626
+AN–H₂,maritime cargo,2030,methanol,0.0
+AN–H₂,maritime cargo,2030,biofuel,0.0
+AN–H₂,maritime cargo,2030,electricity,1.7967
+AN–H₂,maritime cargo,2031,marine diesel,7.6647
+AN–H₂,maritime cargo,2031,LNG,4.7312
+AN–H₂,maritime cargo,2031,methanol,0.0
+AN–H₂,maritime cargo,2031,biofuel,0.0
+AN–H₂,maritime cargo,2031,electricity,1.7482
+AN–H₂,maritime cargo,2032,marine diesel,7.4522
+AN–H₂,maritime cargo,2032,LNG,4.5998
+AN–H₂,maritime cargo,2032,methanol,0.0
+AN–H₂,maritime cargo,2032,biofuel,0.0
+AN–H₂,maritime cargo,2032,electricity,1.6996
+AN–H₂,maritime cargo,2033,marine diesel,7.2397
+AN–H₂,maritime cargo,2033,LNG,4.4683
+AN–H₂,maritime cargo,2033,methanol,0.0
+AN–H₂,maritime cargo,2033,biofuel,0.0
+AN–H₂,maritime cargo,2033,electricity,1.6511
+AN–H₂,maritime cargo,2034,marine diesel,7.0167
+AN–H₂,maritime cargo,2034,LNG,4.3505
+AN–H₂,maritime cargo,2034,methanol,0.0
+AN–H₂,maritime cargo,2034,biofuel,0.0
+AN–H₂,maritime cargo,2034,electricity,1.6025
+AN–H₂,maritime cargo,2035,marine diesel,6.8044
+AN–H₂,maritime cargo,2035,LNG,4.2187
+AN–H₂,maritime cargo,2035,methanol,0.0
+AN–H₂,maritime cargo,2035,biofuel,0.0
+AN–H₂,maritime cargo,2035,electricity,1.5539
+AN–H₂,maritime cargo,2036,marine diesel,8.0461
+AN–H₂,maritime cargo,2036,LNG,1.0861
+AN–H₂,maritime cargo,2036,methanol,3.905
+AN–H₂,maritime cargo,2036,biofuel,0.0
+AN–H₂,maritime cargo,2036,electricity,1.8405
+AN–H₂,maritime cargo,2037,marine diesel,6.932
+AN–H₂,maritime cargo,2037,LNG,1.0832
+AN–H₂,maritime cargo,2037,methanol,3.1191
+AN–H₂,maritime cargo,2037,biofuel,0.0
+AN–H₂,maritime cargo,2037,electricity,1.5721
+AN–H₂,maritime cargo,2038,marine diesel,6.7932
+AN–H₂,maritime cargo,2038,LNG,1.0803
+AN–H₂,maritime cargo,2038,methanol,3.0302
+AN–H₂,maritime cargo,2038,biofuel,0.0
+AN–H₂,maritime cargo,2038,electricity,1.5408
+AN–H₂,maritime cargo,2039,marine diesel,6.6607
+AN–H₂,maritime cargo,2039,LNG,1.0775
+AN–H₂,maritime cargo,2039,methanol,2.9412
+AN–H₂,maritime cargo,2039,biofuel,0.0
+AN–H₂,maritime cargo,2039,electricity,1.5095
+AN–H₂,maritime cargo,2040,marine diesel,6.5282
+AN–H₂,maritime cargo,2040,LNG,1.0746
+AN–H₂,maritime cargo,2040,methanol,2.8523
+AN–H₂,maritime cargo,2040,biofuel,0.0
+AN–H₂,maritime cargo,2040,electricity,1.4782
+AN–H₂,maritime cargo,2041,marine diesel,6.4878
+AN–H₂,maritime cargo,2041,LNG,1.0774
+AN–H₂,maritime cargo,2041,methanol,2.8191
+AN–H₂,maritime cargo,2041,biofuel,0.0
+AN–H₂,maritime cargo,2041,electricity,1.4684
+AN–H₂,maritime cargo,2042,marine diesel,6.4514
+AN–H₂,maritime cargo,2042,LNG,1.0801
+AN–H₂,maritime cargo,2042,methanol,2.786
+AN–H₂,maritime cargo,2042,biofuel,0.0
+AN–H₂,maritime cargo,2042,electricity,1.4586
+AN–H₂,maritime cargo,2043,marine diesel,6.4111
+AN–H₂,maritime cargo,2043,LNG,1.0829
+AN–H₂,maritime cargo,2043,methanol,2.7529
+AN–H₂,maritime cargo,2043,biofuel,0.0
+AN–H₂,maritime cargo,2043,electricity,1.4488
+AN–H₂,maritime cargo,2044,marine diesel,6.3714
+AN–H₂,maritime cargo,2044,LNG,1.0953
+AN–H₂,maritime cargo,2044,methanol,2.7198
+AN–H₂,maritime cargo,2044,biofuel,0.0
+AN–H₂,maritime cargo,2044,electricity,1.439
+AN–H₂,maritime cargo,2045,marine diesel,6.3312
+AN–H₂,maritime cargo,2045,LNG,1.0984
+AN–H₂,maritime cargo,2045,methanol,2.6867
+AN–H₂,maritime cargo,2045,biofuel,0.0
+AN–H₂,maritime cargo,2045,electricity,1.4292
+AN–H₂,maritime cargo,2046,marine diesel,8.0915
+AN–H₂,maritime cargo,2046,LNG,5.0326
+AN–H₂,maritime cargo,2046,methanol,0.0
+AN–H₂,maritime cargo,2046,biofuel,0.0
+AN–H₂,maritime cargo,2046,electricity,1.8537
+AN–H₂,maritime cargo,2047,marine diesel,6.3895
+AN–H₂,maritime cargo,2047,LNG,3.8142
+AN–H₂,maritime cargo,2047,methanol,0.0
+AN–H₂,maritime cargo,2047,biofuel,0.0
+AN–H₂,maritime cargo,2047,electricity,1.4394
+AN–H₂,maritime cargo,2048,marine diesel,6.4112
+AN–H₂,maritime cargo,2048,LNG,3.8288
+AN–H₂,maritime cargo,2048,methanol,0.0
+AN–H₂,maritime cargo,2048,biofuel,0.0
+AN–H₂,maritime cargo,2048,electricity,1.4445
+AN–H₂,maritime cargo,2049,marine diesel,6.4329
+AN–H₂,maritime cargo,2049,LNG,3.8434
+AN–H₂,maritime cargo,2049,methanol,0.0
+AN–H₂,maritime cargo,2049,biofuel,0.0
+AN–H₂,maritime cargo,2049,electricity,1.4496
+AN–H₂,maritime cargo,2050,marine diesel,6.4546
+AN–H₂,maritime cargo,2050,LNG,3.8579
+AN–H₂,maritime cargo,2050,methanol,0.0
+AN–H₂,maritime cargo,2050,biofuel,0.0
+AN–H₂,maritime cargo,2050,electricity,1.4547
+AN–Mix,passenger aviation,2025,kerosene,44.6442
+AN–Mix,passenger aviation,2025,HEFA SAF,0.0
+AN–Mix,passenger aviation,2025,e-kerosene,0.4816
+AN–Mix,passenger aviation,2025,hydrogen,0.0
+AN–Mix,passenger aviation,2026,kerosene,51.0276
+AN–Mix,passenger aviation,2026,HEFA SAF,1.0275
+AN–Mix,passenger aviation,2026,e-kerosene,0.5616
+AN–Mix,passenger aviation,2026,hydrogen,0.0
+AN–Mix,passenger aviation,2027,kerosene,50.1089
+AN–Mix,passenger aviation,2027,HEFA SAF,1.5597
+AN–Mix,passenger aviation,2027,e-kerosene,0.5574
+AN–Mix,passenger aviation,2027,hydrogen,0.0
+AN–Mix,passenger aviation,2028,kerosene,49.6215
+AN–Mix,passenger aviation,2028,HEFA SAF,2.0471
+AN–Mix,passenger aviation,2028,e-kerosene,0.5574
+AN–Mix,passenger aviation,2028,hydrogen,0.0
+AN–Mix,passenger aviation,2029,kerosene,48.9688
+AN–Mix,passenger aviation,2029,HEFA SAF,2.6997
+AN–Mix,passenger aviation,2029,e-kerosene,0.5574
+AN–Mix,passenger aviation,2029,hydrogen,0.0
+AN–Mix,passenger aviation,2030,kerosene,45.7393
+AN–Mix,passenger aviation,2030,HEFA SAF,3.36
+AN–Mix,passenger aviation,2030,e-kerosene,0.5963
+AN–Mix,passenger aviation,2030,hydrogen,0.0
+AN–Mix,passenger aviation,2031,kerosene,44.212
+AN–Mix,passenger aviation,2031,HEFA SAF,4.8873
+AN–Mix,passenger aviation,2031,e-kerosene,0.5963
+AN–Mix,passenger aviation,2031,hydrogen,0.0
+AN–Mix,passenger aviation,2032,kerosene,41.8104
+AN–Mix,passenger aviation,2032,HEFA SAF,6.8913
+AN–Mix,passenger aviation,2032,e-kerosene,0.9939
+AN–Mix,passenger aviation,2032,hydrogen,0.0
+AN–Mix,passenger aviation,2033,kerosene,40.2176
+AN–Mix,passenger aviation,2033,HEFA SAF,8.4842
+AN–Mix,passenger aviation,2033,e-kerosene,0.9939
+AN–Mix,passenger aviation,2033,hydrogen,0.0
+AN–Mix,passenger aviation,2034,kerosene,37.8051
+AN–Mix,passenger aviation,2034,HEFA SAF,10.7463
+AN–Mix,passenger aviation,2034,e-kerosene,0.9908
+AN–Mix,passenger aviation,2034,hydrogen,0.0
+AN–Mix,passenger aviation,2035,kerosene,31.3414
+AN–Mix,passenger aviation,2035,HEFA SAF,11.6519
+AN–Mix,passenger aviation,2035,e-kerosene,2.2628
+AN–Mix,passenger aviation,2035,hydrogen,0.1229
+AN–Mix,passenger aviation,2036,kerosene,31.1405
+AN–Mix,passenger aviation,2036,HEFA SAF,11.9068
+AN–Mix,passenger aviation,2036,e-kerosene,2.2656
+AN–Mix,passenger aviation,2036,hydrogen,0.1235
+AN–Mix,passenger aviation,2037,kerosene,30.9492
+AN–Mix,passenger aviation,2037,HEFA SAF,12.0588
+AN–Mix,passenger aviation,2037,e-kerosene,2.2636
+AN–Mix,passenger aviation,2037,hydrogen,0.1235
+AN–Mix,passenger aviation,2038,kerosene,30.8267
+AN–Mix,passenger aviation,2038,HEFA SAF,12.1792
+AN–Mix,passenger aviation,2038,e-kerosene,2.2635
+AN–Mix,passenger aviation,2038,hydrogen,0.1235
+AN–Mix,passenger aviation,2039,kerosene,30.7504
+AN–Mix,passenger aviation,2039,HEFA SAF,12.2565
+AN–Mix,passenger aviation,2039,e-kerosene,2.2635
+AN–Mix,passenger aviation,2039,hydrogen,0.1235
+AN–Mix,passenger aviation,2040,kerosene,28.3905
+AN–Mix,passenger aviation,2040,HEFA SAF,12.3529
+AN–Mix,passenger aviation,2040,e-kerosene,4.527
+AN–Mix,passenger aviation,2040,hydrogen,0.1235
+AN–Mix,passenger aviation,2041,kerosene,28.3357
+AN–Mix,passenger aviation,2041,HEFA SAF,12.391
+AN–Mix,passenger aviation,2041,e-kerosene,4.5252
+AN–Mix,passenger aviation,2041,hydrogen,0.1235
+AN–Mix,passenger aviation,2042,kerosene,28.2442
+AN–Mix,passenger aviation,2042,HEFA SAF,12.4825
+AN–Mix,passenger aviation,2042,e-kerosene,4.5252
+AN–Mix,passenger aviation,2042,hydrogen,0.1235
+AN–Mix,passenger aviation,2043,kerosene,28.1809
+AN–Mix,passenger aviation,2043,HEFA SAF,12.5458
+AN–Mix,passenger aviation,2043,e-kerosene,4.5252
+AN–Mix,passenger aviation,2043,hydrogen,0.1235
+AN–Mix,passenger aviation,2044,kerosene,28.1064
+AN–Mix,passenger aviation,2044,HEFA SAF,12.6202
+AN–Mix,passenger aviation,2044,e-kerosene,4.5252
+AN–Mix,passenger aviation,2044,hydrogen,0.1235
+AN–Mix,passenger aviation,2045,kerosene,19.374
+AN–Mix,passenger aviation,2045,HEFA SAF,13.4461
+AN–Mix,passenger aviation,2045,e-kerosene,12.8317
+AN–Mix,passenger aviation,2045,hydrogen,0.1235
+AN–Mix,passenger aviation,2046,kerosene,19.5935
+AN–Mix,passenger aviation,2046,HEFA SAF,13.3359
+AN–Mix,passenger aviation,2046,e-kerosene,12.8745
+AN–Mix,passenger aviation,2046,hydrogen,0.1235
+AN–Mix,passenger aviation,2047,kerosene,19.6839
+AN–Mix,passenger aviation,2047,HEFA SAF,13.2457
+AN–Mix,passenger aviation,2047,e-kerosene,12.8745
+AN–Mix,passenger aviation,2047,hydrogen,0.1235
+AN–Mix,passenger aviation,2048,kerosene,19.8366
+AN–Mix,passenger aviation,2048,HEFA SAF,13.2129
+AN–Mix,passenger aviation,2048,e-kerosene,12.9214
+AN–Mix,passenger aviation,2048,hydrogen,0.1235
+AN–Mix,passenger aviation,2049,kerosene,20.1601
+AN–Mix,passenger aviation,2049,HEFA SAF,13.3316
+AN–Mix,passenger aviation,2049,e-kerosene,13.0943
+AN–Mix,passenger aviation,2049,hydrogen,0.1235
+AN–Mix,passenger aviation,2050,kerosene,17.0238
+AN–Mix,passenger aviation,2050,HEFA SAF,13.2715
+AN–Mix,passenger aviation,2050,e-kerosene,16.3128
+AN–Mix,passenger aviation,2050,hydrogen,0.1235
+AN–Mix,air cargo,2025,kerosene,12.3974
+AN–Mix,air cargo,2025,HEFA SAF,0.0
+AN–Mix,air cargo,2025,e-kerosene,0.1337
+AN–Mix,air cargo,2025,hydrogen,0.0
+AN–Mix,air cargo,2026,kerosene,17.8162
+AN–Mix,air cargo,2026,HEFA SAF,0.3268
+AN–Mix,air cargo,2026,e-kerosene,0.1957
+AN–Mix,air cargo,2026,hydrogen,0.0
+AN–Mix,air cargo,2027,kerosene,17.4982
+AN–Mix,air cargo,2027,HEFA SAF,0.4789
+AN–Mix,air cargo,2027,e-kerosene,0.1939
+AN–Mix,air cargo,2027,hydrogen,0.0
+AN–Mix,air cargo,2028,kerosene,17.2366
+AN–Mix,air cargo,2028,HEFA SAF,0.6741
+AN–Mix,air cargo,2028,e-kerosene,0.1932
+AN–Mix,air cargo,2028,hydrogen,0.0
+AN–Mix,air cargo,2029,kerosene,17.0201
+AN–Mix,air cargo,2029,HEFA SAF,0.8495
+AN–Mix,air cargo,2029,e-kerosene,0.1928
+AN–Mix,air cargo,2029,hydrogen,0.0
+AN–Mix,air cargo,2030,kerosene,19.0075
+AN–Mix,air cargo,2030,HEFA SAF,1.3785
+AN–Mix,air cargo,2030,e-kerosene,0.2476
+AN–Mix,air cargo,2030,hydrogen,0.1409
+AN–Mix,air cargo,2031,kerosene,18.6706
+AN–Mix,air cargo,2031,HEFA SAF,1.6018
+AN–Mix,air cargo,2031,e-kerosene,0.2462
+AN–Mix,air cargo,2031,hydrogen,0.1401
+AN–Mix,air cargo,2032,kerosene,18.2374
+AN–Mix,air cargo,2032,HEFA SAF,1.8191
+AN–Mix,air cargo,2032,e-kerosene,0.4093
+AN–Mix,air cargo,2032,hydrogen,0.1401
+AN–Mix,air cargo,2033,kerosene,18.0156
+AN–Mix,air cargo,2033,HEFA SAF,2.0409
+AN–Mix,air cargo,2033,e-kerosene,0.4093
+AN–Mix,air cargo,2033,hydrogen,0.1401
+AN–Mix,air cargo,2034,kerosene,17.556
+AN–Mix,air cargo,2034,HEFA SAF,2.4276
+AN–Mix,air cargo,2034,e-kerosene,0.4078
+AN–Mix,air cargo,2034,hydrogen,0.2069
+AN–Mix,air cargo,2035,kerosene,18.3751
+AN–Mix,air cargo,2035,HEFA SAF,3.8336
+AN–Mix,air cargo,2035,e-kerosene,1.1689
+AN–Mix,air cargo,2035,hydrogen,0.4339
+AN–Mix,air cargo,2036,kerosene,18.0644
+AN–Mix,air cargo,2036,HEFA SAF,3.7823
+AN–Mix,air cargo,2036,e-kerosene,1.1498
+AN–Mix,air cargo,2036,hydrogen,0.471
+AN–Mix,air cargo,2037,kerosene,18.0699
+AN–Mix,air cargo,2037,HEFA SAF,3.7845
+AN–Mix,air cargo,2037,e-kerosene,1.1502
+AN–Mix,air cargo,2037,hydrogen,0.4743
+AN–Mix,air cargo,2038,kerosene,18.0699
+AN–Mix,air cargo,2038,HEFA SAF,3.7845
+AN–Mix,air cargo,2038,e-kerosene,1.1502
+AN–Mix,air cargo,2038,hydrogen,0.4743
+AN–Mix,air cargo,2039,kerosene,18.0059
+AN–Mix,air cargo,2039,HEFA SAF,3.8485
+AN–Mix,air cargo,2039,e-kerosene,1.1502
+AN–Mix,air cargo,2039,hydrogen,0.4743
+AN–Mix,air cargo,2040,kerosene,16.7887
+AN–Mix,air cargo,2040,HEFA SAF,3.9155
+AN–Mix,air cargo,2040,e-kerosene,2.3005
+AN–Mix,air cargo,2040,hydrogen,0.4743
+AN–Mix,air cargo,2041,kerosene,16.6957
+AN–Mix,air cargo,2041,HEFA SAF,4.0085
+AN–Mix,air cargo,2041,e-kerosene,2.3005
+AN–Mix,air cargo,2041,hydrogen,0.4743
+AN–Mix,air cargo,2042,kerosene,16.6107
+AN–Mix,air cargo,2042,HEFA SAF,4.0935
+AN–Mix,air cargo,2042,e-kerosene,2.3005
+AN–Mix,air cargo,2042,hydrogen,0.4743
+AN–Mix,air cargo,2043,kerosene,15.9525
+AN–Mix,air cargo,2043,HEFA SAF,4.8393
+AN–Mix,air cargo,2043,e-kerosene,2.3102
+AN–Mix,air cargo,2043,hydrogen,0.4743
+AN–Mix,air cargo,2044,kerosene,15.3284
+AN–Mix,air cargo,2044,HEFA SAF,5.3375
+AN–Mix,air cargo,2044,e-kerosene,2.2962
+AN–Mix,air cargo,2044,hydrogen,0.4743
+AN–Mix,air cargo,2045,kerosene,9.5012
+AN–Mix,air cargo,2045,HEFA SAF,7.0067
+AN–Mix,air cargo,2045,e-kerosene,6.4541
+AN–Mix,air cargo,2045,hydrogen,0.4743
+AN–Mix,air cargo,2046,kerosene,8.9842
+AN–Mix,air cargo,2046,HEFA SAF,7.5238
+AN–Mix,air cargo,2046,e-kerosene,6.4541
+AN–Mix,air cargo,2046,hydrogen,0.4743
+AN–Mix,air cargo,2047,kerosene,8.7133
+AN–Mix,air cargo,2047,HEFA SAF,7.7946
+AN–Mix,air cargo,2047,e-kerosene,6.4541
+AN–Mix,air cargo,2047,hydrogen,0.4743
+AN–Mix,air cargo,2048,kerosene,8.5545
+AN–Mix,air cargo,2048,HEFA SAF,7.9534
+AN–Mix,air cargo,2048,e-kerosene,6.4541
+AN–Mix,air cargo,2048,hydrogen,0.4743
+AN–Mix,air cargo,2049,kerosene,8.5563
+AN–Mix,air cargo,2049,HEFA SAF,7.9516
+AN–Mix,air cargo,2049,e-kerosene,6.4541
+AN–Mix,air cargo,2049,hydrogen,0.4743
+AN–Mix,air cargo,2050,kerosene,6.8901
+AN–Mix,air cargo,2050,HEFA SAF,8.0352
+AN–Mix,air cargo,2050,e-kerosene,8.0367
+AN–Mix,air cargo,2050,hydrogen,0.4743
+AN–Mix,maritime cargo,2025,marine diesel,15.5803
+AN–Mix,maritime cargo,2025,LNG,0.0
+AN–Mix,maritime cargo,2025,methanol,0.0
+AN–Mix,maritime cargo,2025,biofuel,0.113
+AN–Mix,maritime cargo,2025,electricity,0.0
+AN–Mix,maritime cargo,2026,marine diesel,9.4241
+AN–Mix,maritime cargo,2026,LNG,6.4203
+AN–Mix,maritime cargo,2026,methanol,0.0
+AN–Mix,maritime cargo,2026,biofuel,0.0
+AN–Mix,maritime cargo,2026,electricity,2.1326
+AN–Mix,maritime cargo,2027,marine diesel,8.2031
+AN–Mix,maritime cargo,2027,LNG,5.0638
+AN–Mix,maritime cargo,2027,methanol,0.0
+AN–Mix,maritime cargo,2027,biofuel,0.0
+AN–Mix,maritime cargo,2027,electricity,1.8711
+AN–Mix,maritime cargo,2028,marine diesel,8.0793
+AN–Mix,maritime cargo,2028,LNG,4.9874
+AN–Mix,maritime cargo,2028,methanol,0.0
+AN–Mix,maritime cargo,2028,biofuel,0.0
+AN–Mix,maritime cargo,2028,electricity,1.8428
+AN–Mix,maritime cargo,2029,marine diesel,7.9557
+AN–Mix,maritime cargo,2029,LNG,4.911
+AN–Mix,maritime cargo,2029,methanol,0.0
+AN–Mix,maritime cargo,2029,biofuel,0.0
+AN–Mix,maritime cargo,2029,electricity,1.8146
+AN–Mix,maritime cargo,2030,marine diesel,7.8321
+AN–Mix,maritime cargo,2030,LNG,4.8346
+AN–Mix,maritime cargo,2030,methanol,0.0
+AN–Mix,maritime cargo,2030,biofuel,0.0
+AN–Mix,maritime cargo,2030,electricity,1.7864
+AN–Mix,maritime cargo,2031,marine diesel,7.6918
+AN–Mix,maritime cargo,2031,LNG,4.7479
+AN–Mix,maritime cargo,2031,methanol,0.0
+AN–Mix,maritime cargo,2031,biofuel,0.0
+AN–Mix,maritime cargo,2031,electricity,1.7543
+AN–Mix,maritime cargo,2032,marine diesel,7.5515
+AN–Mix,maritime cargo,2032,LNG,4.6611
+AN–Mix,maritime cargo,2032,methanol,0.0
+AN–Mix,maritime cargo,2032,biofuel,0.0
+AN–Mix,maritime cargo,2032,electricity,1.7223
+AN–Mix,maritime cargo,2033,marine diesel,7.4112
+AN–Mix,maritime cargo,2033,LNG,4.5744
+AN–Mix,maritime cargo,2033,methanol,0.0
+AN–Mix,maritime cargo,2033,biofuel,0.0
+AN–Mix,maritime cargo,2033,electricity,1.6902
+AN–Mix,maritime cargo,2034,marine diesel,7.2601
+AN–Mix,maritime cargo,2034,LNG,4.5017
+AN–Mix,maritime cargo,2034,methanol,0.0
+AN–Mix,maritime cargo,2034,biofuel,0.0
+AN–Mix,maritime cargo,2034,electricity,1.6582
+AN–Mix,maritime cargo,2035,marine diesel,7.12
+AN–Mix,maritime cargo,2035,LNG,4.4147
+AN–Mix,maritime cargo,2035,methanol,0.0
+AN–Mix,maritime cargo,2035,biofuel,0.0
+AN–Mix,maritime cargo,2035,electricity,1.6261
+AN–Mix,maritime cargo,2036,marine diesel,8.0487
+AN–Mix,maritime cargo,2036,LNG,1.0874
+AN–Mix,maritime cargo,2036,methanol,3.905
+AN–Mix,maritime cargo,2036,biofuel,0.0
+AN–Mix,maritime cargo,2036,electricity,1.8405
+AN–Mix,maritime cargo,2037,marine diesel,7.1913
+AN–Mix,maritime cargo,2037,LNG,1.0847
+AN–Mix,maritime cargo,2037,methanol,3.3011
+AN–Mix,maritime cargo,2037,biofuel,0.0
+AN–Mix,maritime cargo,2037,electricity,1.634
+AN–Mix,maritime cargo,2038,marine diesel,7.0747
+AN–Mix,maritime cargo,2038,LNG,1.0819
+AN–Mix,maritime cargo,2038,methanol,3.2266
+AN–Mix,maritime cargo,2038,biofuel,0.0
+AN–Mix,maritime cargo,2038,electricity,1.6076
+AN–Mix,maritime cargo,2039,marine diesel,6.9629
+AN–Mix,maritime cargo,2039,LNG,1.0792
+AN–Mix,maritime cargo,2039,methanol,3.1521
+AN–Mix,maritime cargo,2039,biofuel,0.0
+AN–Mix,maritime cargo,2039,electricity,1.5812
+AN–Mix,maritime cargo,2040,marine diesel,6.8511
+AN–Mix,maritime cargo,2040,LNG,1.0764
+AN–Mix,maritime cargo,2040,methanol,3.0776
+AN–Mix,maritime cargo,2040,biofuel,0.0
+AN–Mix,maritime cargo,2040,electricity,1.5548
+AN–Mix,maritime cargo,2041,marine diesel,6.8172
+AN–Mix,maritime cargo,2041,LNG,1.0792
+AN–Mix,maritime cargo,2041,methanol,3.049
+AN–Mix,maritime cargo,2041,biofuel,0.0
+AN–Mix,maritime cargo,2041,electricity,1.5466
+AN–Mix,maritime cargo,2042,marine diesel,6.7864
+AN–Mix,maritime cargo,2042,LNG,1.082
+AN–Mix,maritime cargo,2042,methanol,3.0204
+AN–Mix,maritime cargo,2042,biofuel,0.0
+AN–Mix,maritime cargo,2042,electricity,1.5383
+AN–Mix,maritime cargo,2043,marine diesel,6.7526
+AN–Mix,maritime cargo,2043,LNG,1.0848
+AN–Mix,maritime cargo,2043,methanol,2.9919
+AN–Mix,maritime cargo,2043,biofuel,0.0
+AN–Mix,maritime cargo,2043,electricity,1.5301
+AN–Mix,maritime cargo,2044,marine diesel,6.7193
+AN–Mix,maritime cargo,2044,LNG,1.0953
+AN–Mix,maritime cargo,2044,methanol,2.9633
+AN–Mix,maritime cargo,2044,biofuel,0.0
+AN–Mix,maritime cargo,2044,electricity,1.5218
+AN–Mix,maritime cargo,2045,marine diesel,6.6856
+AN–Mix,maritime cargo,2045,LNG,1.0984
+AN–Mix,maritime cargo,2045,methanol,2.9347
+AN–Mix,maritime cargo,2045,biofuel,0.0
+AN–Mix,maritime cargo,2045,electricity,1.5136
+AN–Mix,maritime cargo,2046,marine diesel,8.0965
+AN–Mix,maritime cargo,2046,LNG,5.0326
+AN–Mix,maritime cargo,2046,methanol,0.0
+AN–Mix,maritime cargo,2046,biofuel,0.0
+AN–Mix,maritime cargo,2046,electricity,1.8537
+AN–Mix,maritime cargo,2047,marine diesel,6.7952
+AN–Mix,maritime cargo,2047,LNG,4.1006
+AN–Mix,maritime cargo,2047,methanol,0.0
+AN–Mix,maritime cargo,2047,biofuel,0.0
+AN–Mix,maritime cargo,2047,electricity,1.5368
+AN–Mix,maritime cargo,2048,marine diesel,6.844
+AN–Mix,maritime cargo,2048,LNG,4.1343
+AN–Mix,maritime cargo,2048,methanol,0.0
+AN–Mix,maritime cargo,2048,biofuel,0.0
+AN–Mix,maritime cargo,2048,electricity,1.5484
+AN–Mix,maritime cargo,2049,marine diesel,6.8929
+AN–Mix,maritime cargo,2049,LNG,4.168
+AN–Mix,maritime cargo,2049,methanol,0.0
+AN–Mix,maritime cargo,2049,biofuel,0.0
+AN–Mix,maritime cargo,2049,electricity,1.5601
+AN–Mix,maritime cargo,2050,marine diesel,6.9417
+AN–Mix,maritime cargo,2050,LNG,4.2018
+AN–Mix,maritime cargo,2050,methanol,0.0
+AN–Mix,maritime cargo,2050,biofuel,0.0
+AN–Mix,maritime cargo,2050,electricity,1.5717
+AN–HighDem,passenger aviation,2025,kerosene,44.6174
+AN–HighDem,passenger aviation,2025,HEFA SAF,0.0
+AN–HighDem,passenger aviation,2025,e-kerosene,0.5084
+AN–HighDem,passenger aviation,2025,hydrogen,0.0
+AN–HighDem,passenger aviation,2026,kerosene,51.0321
+AN–HighDem,passenger aviation,2026,HEFA SAF,0.9917
+AN–HighDem,passenger aviation,2026,e-kerosene,0.5928
+AN–HighDem,passenger aviation,2026,hydrogen,0.0
+AN–HighDem,passenger aviation,2027,kerosene,50.0778
+AN–HighDem,passenger aviation,2027,HEFA SAF,1.5597
+AN–HighDem,passenger aviation,2027,e-kerosene,0.5884
+AN–HighDem,passenger aviation,2027,hydrogen,0.0
+AN–HighDem,passenger aviation,2028,kerosene,49.5904
+AN–HighDem,passenger aviation,2028,HEFA SAF,2.0471
+AN–HighDem,passenger aviation,2028,e-kerosene,0.5884
+AN–HighDem,passenger aviation,2028,hydrogen,0.0
+AN–HighDem,passenger aviation,2029,kerosene,48.9947
+AN–HighDem,passenger aviation,2029,HEFA SAF,2.6427
+AN–HighDem,passenger aviation,2029,e-kerosene,0.5884
+AN–HighDem,passenger aviation,2029,hydrogen,0.0
+AN–HighDem,passenger aviation,2030,kerosene,45.4708
+AN–HighDem,passenger aviation,2030,HEFA SAF,3.2955
+AN–HighDem,passenger aviation,2030,e-kerosene,0.5923
+AN–HighDem,passenger aviation,2030,hydrogen,0.0
+AN–HighDem,passenger aviation,2031,kerosene,44.3876
+AN–HighDem,passenger aviation,2031,HEFA SAF,4.3787
+AN–HighDem,passenger aviation,2031,e-kerosene,0.5923
+AN–HighDem,passenger aviation,2031,hydrogen,0.0
+AN–HighDem,passenger aviation,2032,kerosene,41.9463
+AN–HighDem,passenger aviation,2032,HEFA SAF,6.4251
+AN–HighDem,passenger aviation,2032,e-kerosene,0.9872
+AN–HighDem,passenger aviation,2032,hydrogen,0.0
+AN–HighDem,passenger aviation,2033,kerosene,40.3476
+AN–HighDem,passenger aviation,2033,HEFA SAF,8.0238
+AN–HighDem,passenger aviation,2033,e-kerosene,0.9872
+AN–HighDem,passenger aviation,2033,hydrogen,0.0
+AN–HighDem,passenger aviation,2034,kerosene,38.1883
+AN–HighDem,passenger aviation,2034,HEFA SAF,10.1272
+AN–HighDem,passenger aviation,2034,e-kerosene,0.986
+AN–HighDem,passenger aviation,2034,hydrogen,0.0
+AN–HighDem,passenger aviation,2035,kerosene,30.2922
+AN–HighDem,passenger aviation,2035,HEFA SAF,10.9973
+AN–HighDem,passenger aviation,2035,e-kerosene,2.1731
+AN–HighDem,passenger aviation,2035,hydrogen,0.3999
+AN–HighDem,passenger aviation,2036,kerosene,30.3322
+AN–HighDem,passenger aviation,2036,HEFA SAF,11.2428
+AN–HighDem,passenger aviation,2036,e-kerosene,2.1882
+AN–HighDem,passenger aviation,2036,hydrogen,0.4071
+AN–HighDem,passenger aviation,2037,kerosene,29.9302
+AN–HighDem,passenger aviation,2037,HEFA SAF,11.3598
+AN–HighDem,passenger aviation,2037,e-kerosene,2.1732
+AN–HighDem,passenger aviation,2037,hydrogen,0.4561
+AN–HighDem,passenger aviation,2038,kerosene,29.7562
+AN–HighDem,passenger aviation,2038,HEFA SAF,11.5384
+AN–HighDem,passenger aviation,2038,e-kerosene,2.1734
+AN–HighDem,passenger aviation,2038,hydrogen,0.4571
+AN–HighDem,passenger aviation,2039,kerosene,29.666
+AN–HighDem,passenger aviation,2039,HEFA SAF,11.6279
+AN–HighDem,passenger aviation,2039,e-kerosene,2.1734
+AN–HighDem,passenger aviation,2039,hydrogen,0.4571
+AN–HighDem,passenger aviation,2040,kerosene,27.3804
+AN–HighDem,passenger aviation,2040,HEFA SAF,11.7401
+AN–HighDem,passenger aviation,2040,e-kerosene,4.3467
+AN–HighDem,passenger aviation,2040,hydrogen,0.4571
+AN–HighDem,passenger aviation,2041,kerosene,27.3094
+AN–HighDem,passenger aviation,2041,HEFA SAF,11.8152
+AN–HighDem,passenger aviation,2041,e-kerosene,4.3472
+AN–HighDem,passenger aviation,2041,hydrogen,0.4571
+AN–HighDem,passenger aviation,2042,kerosene,27.2642
+AN–HighDem,passenger aviation,2042,HEFA SAF,11.8604
+AN–HighDem,passenger aviation,2042,e-kerosene,4.3472
+AN–HighDem,passenger aviation,2042,hydrogen,0.4571
+AN–HighDem,passenger aviation,2043,kerosene,27.1413
+AN–HighDem,passenger aviation,2043,HEFA SAF,11.9579
+AN–HighDem,passenger aviation,2043,e-kerosene,4.3444
+AN–HighDem,passenger aviation,2043,hydrogen,0.4571
+AN–HighDem,passenger aviation,2044,kerosene,27.0713
+AN–HighDem,passenger aviation,2044,HEFA SAF,12.0279
+AN–HighDem,passenger aviation,2044,e-kerosene,4.3444
+AN–HighDem,passenger aviation,2044,hydrogen,0.4571
+AN–HighDem,passenger aviation,2045,kerosene,7.3034
+AN–HighDem,passenger aviation,2045,HEFA SAF,12.2042
+AN–HighDem,passenger aviation,2045,e-kerosene,23.9558
+AN–HighDem,passenger aviation,2045,hydrogen,0.4571
+AN–HighDem,passenger aviation,2046,kerosene,7.3992
+AN–HighDem,passenger aviation,2046,HEFA SAF,12.4165
+AN–HighDem,passenger aviation,2046,e-kerosene,24.3342
+AN–HighDem,passenger aviation,2046,hydrogen,0.4571
+AN–HighDem,passenger aviation,2047,kerosene,7.4038
+AN–HighDem,passenger aviation,2047,HEFA SAF,12.412
+AN–HighDem,passenger aviation,2047,e-kerosene,24.3343
+AN–HighDem,passenger aviation,2047,hydrogen,0.4571
+AN–HighDem,passenger aviation,2048,kerosene,7.4114
+AN–HighDem,passenger aviation,2048,HEFA SAF,12.4431
+AN–HighDem,passenger aviation,2048,e-kerosene,24.382
+AN–HighDem,passenger aviation,2048,hydrogen,0.4571
+AN–HighDem,passenger aviation,2049,kerosene,7.4178
+AN–HighDem,passenger aviation,2049,HEFA SAF,12.4368
+AN–HighDem,passenger aviation,2049,e-kerosene,24.382
+AN–HighDem,passenger aviation,2049,hydrogen,0.4571
+AN–HighDem,passenger aviation,2050,kerosene,7.449
+AN–HighDem,passenger aviation,2050,HEFA SAF,12.4622
+AN–HighDem,passenger aviation,2050,e-kerosene,24.4515
+AN–HighDem,passenger aviation,2050,hydrogen,0.4571
+AN–HighDem,air cargo,2025,kerosene,12.3899
+AN–HighDem,air cargo,2025,HEFA SAF,0.0
+AN–HighDem,air cargo,2025,e-kerosene,0.1412
+AN–HighDem,air cargo,2025,hydrogen,0.0
+AN–HighDem,air cargo,2026,kerosene,17.8053
+AN–HighDem,air cargo,2026,HEFA SAF,0.3268
+AN–HighDem,air cargo,2026,e-kerosene,0.2066
+AN–HighDem,air cargo,2026,hydrogen,0.0
+AN–HighDem,air cargo,2027,kerosene,17.4874
+AN–HighDem,air cargo,2027,HEFA SAF,0.4789
+AN–HighDem,air cargo,2027,e-kerosene,0.2047
+AN–HighDem,air cargo,2027,hydrogen,0.0
+AN–HighDem,air cargo,2028,kerosene,17.2491
+AN–HighDem,air cargo,2028,HEFA SAF,0.6508
+AN–HighDem,air cargo,2028,e-kerosene,0.204
+AN–HighDem,air cargo,2028,hydrogen,0.0
+AN–HighDem,air cargo,2029,kerosene,17.0093
+AN–HighDem,air cargo,2029,HEFA SAF,0.8495
+AN–HighDem,air cargo,2029,e-kerosene,0.2035
+AN–HighDem,air cargo,2029,hydrogen,0.0
+AN–HighDem,air cargo,2030,kerosene,19.0075
+AN–HighDem,air cargo,2030,HEFA SAF,1.3785
+AN–HighDem,air cargo,2030,e-kerosene,0.2476
+AN–HighDem,air cargo,2030,hydrogen,0.1409
+AN–HighDem,air cargo,2031,kerosene,18.6706
+AN–HighDem,air cargo,2031,HEFA SAF,1.6018
+AN–HighDem,air cargo,2031,e-kerosene,0.2462
+AN–HighDem,air cargo,2031,hydrogen,0.1401
+AN–HighDem,air cargo,2032,kerosene,18.2374
+AN–HighDem,air cargo,2032,HEFA SAF,1.8191
+AN–HighDem,air cargo,2032,e-kerosene,0.4093
+AN–HighDem,air cargo,2032,hydrogen,0.1401
+AN–HighDem,air cargo,2033,kerosene,18.0156
+AN–HighDem,air cargo,2033,HEFA SAF,2.0409
+AN–HighDem,air cargo,2033,e-kerosene,0.4093
+AN–HighDem,air cargo,2033,hydrogen,0.1401
+AN–HighDem,air cargo,2034,kerosene,17.7208
+AN–HighDem,air cargo,2034,HEFA SAF,2.2627
+AN–HighDem,air cargo,2034,e-kerosene,0.4078
+AN–HighDem,air cargo,2034,hydrogen,0.2069
+AN–HighDem,air cargo,2035,kerosene,18.3993
+AN–HighDem,air cargo,2035,HEFA SAF,3.7453
+AN–HighDem,air cargo,2035,e-kerosene,1.1655
+AN–HighDem,air cargo,2035,hydrogen,0.4763
+AN–HighDem,air cargo,2036,kerosene,18.0699
+AN–HighDem,air cargo,2036,HEFA SAF,3.7845
+AN–HighDem,air cargo,2036,e-kerosene,1.1502
+AN–HighDem,air cargo,2036,hydrogen,0.4743
+AN–HighDem,air cargo,2037,kerosene,18.0699
+AN–HighDem,air cargo,2037,HEFA SAF,3.7845
+AN–HighDem,air cargo,2037,e-kerosene,1.1502
+AN–HighDem,air cargo,2037,hydrogen,0.4743
+AN–HighDem,air cargo,2038,kerosene,18.0699
+AN–HighDem,air cargo,2038,HEFA SAF,3.7845
+AN–HighDem,air cargo,2038,e-kerosene,1.1502
+AN–HighDem,air cargo,2038,hydrogen,0.4743
+AN–HighDem,air cargo,2039,kerosene,18.0699
+AN–HighDem,air cargo,2039,HEFA SAF,3.7845
+AN–HighDem,air cargo,2039,e-kerosene,1.1502
+AN–HighDem,air cargo,2039,hydrogen,0.4743
+AN–HighDem,air cargo,2040,kerosene,16.8557
+AN–HighDem,air cargo,2040,HEFA SAF,3.8485
+AN–HighDem,air cargo,2040,e-kerosene,2.3005
+AN–HighDem,air cargo,2040,hydrogen,0.4743
+AN–HighDem,air cargo,2041,kerosene,16.7887
+AN–HighDem,air cargo,2041,HEFA SAF,3.9155
+AN–HighDem,air cargo,2041,e-kerosene,2.3005
+AN–HighDem,air cargo,2041,hydrogen,0.4743
+AN–HighDem,air cargo,2042,kerosene,16.7887
+AN–HighDem,air cargo,2042,HEFA SAF,3.9155
+AN–HighDem,air cargo,2042,e-kerosene,2.3005
+AN–HighDem,air cargo,2042,hydrogen,0.4743
+AN–HighDem,air cargo,2043,kerosene,16.823
+AN–HighDem,air cargo,2043,HEFA SAF,3.9688
+AN–HighDem,air cargo,2043,e-kerosene,2.3102
+AN–HighDem,air cargo,2043,hydrogen,0.4743
+AN–HighDem,air cargo,2044,kerosene,16.4189
+AN–HighDem,air cargo,2044,HEFA SAF,4.2469
+AN–HighDem,air cargo,2044,e-kerosene,2.2962
+AN–HighDem,air cargo,2044,hydrogen,0.4743
+AN–HighDem,air cargo,2045,kerosene,6.0045
+AN–HighDem,air cargo,2045,HEFA SAF,4.3015
+AN–HighDem,air cargo,2045,e-kerosene,12.656
+AN–HighDem,air cargo,2045,hydrogen,0.4743
+AN–HighDem,air cargo,2046,kerosene,5.5503
+AN–HighDem,air cargo,2046,HEFA SAF,4.7557
+AN–HighDem,air cargo,2046,e-kerosene,12.656
+AN–HighDem,air cargo,2046,hydrogen,0.4743
+AN–HighDem,air cargo,2047,kerosene,5.0653
+AN–HighDem,air cargo,2047,HEFA SAF,5.2407
+AN–HighDem,air cargo,2047,e-kerosene,12.656
+AN–HighDem,air cargo,2047,hydrogen,0.4743
+AN–HighDem,air cargo,2048,kerosene,4.663
+AN–HighDem,air cargo,2048,HEFA SAF,5.618
+AN–HighDem,air cargo,2048,e-kerosene,12.6254
+AN–HighDem,air cargo,2048,hydrogen,0.5292
+AN–HighDem,air cargo,2049,kerosene,4.2575
+AN–HighDem,air cargo,2049,HEFA SAF,6.0192
+AN–HighDem,air cargo,2049,e-kerosene,12.62
+AN–HighDem,air cargo,2049,hydrogen,0.5247
+AN–HighDem,air cargo,2050,kerosene,3.9654
+AN–HighDem,air cargo,2050,HEFA SAF,6.3113
+AN–HighDem,air cargo,2050,e-kerosene,12.62
+AN–HighDem,air cargo,2050,hydrogen,0.5247
+AN–HighDem,maritime cargo,2025,marine diesel,15.5803
+AN–HighDem,maritime cargo,2025,LNG,0.0
+AN–HighDem,maritime cargo,2025,methanol,0.0
+AN–HighDem,maritime cargo,2025,biofuel,0.113
+AN–HighDem,maritime cargo,2025,electricity,0.0
+AN–HighDem,maritime cargo,2026,marine diesel,9.4241
+AN–HighDem,maritime cargo,2026,LNG,6.4203
+AN–HighDem,maritime cargo,2026,methanol,0.0
+AN–HighDem,maritime cargo,2026,biofuel,0.0
+AN–HighDem,maritime cargo,2026,electricity,2.1326
+AN–HighDem,maritime cargo,2027,marine diesel,8.1688
+AN–HighDem,maritime cargo,2027,LNG,5.0425
+AN–HighDem,maritime cargo,2027,methanol,0.0
+AN–HighDem,maritime cargo,2027,biofuel,0.0
+AN–HighDem,maritime cargo,2027,electricity,1.8632
+AN–HighDem,maritime cargo,2028,marine diesel,8.0278
+AN–HighDem,maritime cargo,2028,LNG,4.9555
+AN–HighDem,maritime cargo,2028,methanol,0.0
+AN–HighDem,maritime cargo,2028,biofuel,0.0
+AN–HighDem,maritime cargo,2028,electricity,1.8311
+AN–HighDem,maritime cargo,2029,marine diesel,7.887
+AN–HighDem,maritime cargo,2029,LNG,4.8685
+AN–HighDem,maritime cargo,2029,methanol,0.0
+AN–HighDem,maritime cargo,2029,biofuel,0.0
+AN–HighDem,maritime cargo,2029,electricity,1.7989
+AN–HighDem,maritime cargo,2030,marine diesel,7.7462
+AN–HighDem,maritime cargo,2030,LNG,4.7815
+AN–HighDem,maritime cargo,2030,methanol,0.0
+AN–HighDem,maritime cargo,2030,biofuel,0.0
+AN–HighDem,maritime cargo,2030,electricity,1.7668
+AN–HighDem,maritime cargo,2031,marine diesel,7.5441
+AN–HighDem,maritime cargo,2031,LNG,4.6566
+AN–HighDem,maritime cargo,2031,methanol,0.0
+AN–HighDem,maritime cargo,2031,biofuel,0.0
+AN–HighDem,maritime cargo,2031,electricity,1.7206
+AN–HighDem,maritime cargo,2032,marine diesel,7.342
+AN–HighDem,maritime cargo,2032,LNG,4.5316
+AN–HighDem,maritime cargo,2032,methanol,0.0
+AN–HighDem,maritime cargo,2032,biofuel,0.0
+AN–HighDem,maritime cargo,2032,electricity,1.6744
+AN–HighDem,maritime cargo,2033,marine diesel,7.14
+AN–HighDem,maritime cargo,2033,LNG,4.4067
+AN–HighDem,maritime cargo,2033,methanol,0.0
+AN–HighDem,maritime cargo,2033,biofuel,0.0
+AN–HighDem,maritime cargo,2033,electricity,1.6283
+AN–HighDem,maritime cargo,2034,marine diesel,6.9276
+AN–HighDem,maritime cargo,2034,LNG,4.2952
+AN–HighDem,maritime cargo,2034,methanol,0.0
+AN–HighDem,maritime cargo,2034,biofuel,0.0
+AN–HighDem,maritime cargo,2034,electricity,1.5821
+AN–HighDem,maritime cargo,2035,marine diesel,6.7258
+AN–HighDem,maritime cargo,2035,LNG,4.1698
+AN–HighDem,maritime cargo,2035,methanol,0.0
+AN–HighDem,maritime cargo,2035,biofuel,0.0
+AN–HighDem,maritime cargo,2035,electricity,1.5359
+AN–HighDem,maritime cargo,2036,marine diesel,8.0457
+AN–HighDem,maritime cargo,2036,LNG,1.0859
+AN–HighDem,maritime cargo,2036,methanol,3.905
+AN–HighDem,maritime cargo,2036,biofuel,0.0
+AN–HighDem,maritime cargo,2036,electricity,1.8405
+AN–HighDem,maritime cargo,2037,marine diesel,6.9086
+AN–HighDem,maritime cargo,2037,LNG,1.0831
+AN–HighDem,maritime cargo,2037,methanol,3.1027
+AN–HighDem,maritime cargo,2037,biofuel,0.0
+AN–HighDem,maritime cargo,2037,electricity,1.5665
+AN–HighDem,maritime cargo,2038,marine diesel,6.7852
+AN–HighDem,maritime cargo,2038,LNG,1.0803
+AN–HighDem,maritime cargo,2038,methanol,3.0246
+AN–HighDem,maritime cargo,2038,biofuel,0.0
+AN–HighDem,maritime cargo,2038,electricity,1.5389
+AN–HighDem,maritime cargo,2039,marine diesel,6.6683
+AN–HighDem,maritime cargo,2039,LNG,1.0775
+AN–HighDem,maritime cargo,2039,methanol,2.9465
+AN–HighDem,maritime cargo,2039,biofuel,0.0
+AN–HighDem,maritime cargo,2039,electricity,1.5113
+AN–HighDem,maritime cargo,2040,marine diesel,6.5515
+AN–HighDem,maritime cargo,2040,LNG,1.0747
+AN–HighDem,maritime cargo,2040,methanol,2.8685
+AN–HighDem,maritime cargo,2040,biofuel,0.0
+AN–HighDem,maritime cargo,2040,electricity,1.4837
+AN–HighDem,maritime cargo,2041,marine diesel,6.5149
+AN–HighDem,maritime cargo,2041,LNG,1.0775
+AN–HighDem,maritime cargo,2041,methanol,2.8381
+AN–HighDem,maritime cargo,2041,biofuel,0.0
+AN–HighDem,maritime cargo,2041,electricity,1.4748
+AN–HighDem,maritime cargo,2042,marine diesel,6.4823
+AN–HighDem,maritime cargo,2042,LNG,1.0803
+AN–HighDem,maritime cargo,2042,methanol,2.8077
+AN–HighDem,maritime cargo,2042,biofuel,0.0
+AN–HighDem,maritime cargo,2042,electricity,1.4659
+AN–HighDem,maritime cargo,2043,marine diesel,6.4459
+AN–HighDem,maritime cargo,2043,LNG,1.0831
+AN–HighDem,maritime cargo,2043,methanol,2.7773
+AN–HighDem,maritime cargo,2043,biofuel,0.0
+AN–HighDem,maritime cargo,2043,electricity,1.4571
+AN–HighDem,maritime cargo,2044,marine diesel,6.4101
+AN–HighDem,maritime cargo,2044,LNG,1.0953
+AN–HighDem,maritime cargo,2044,methanol,2.7469
+AN–HighDem,maritime cargo,2044,biofuel,0.0
+AN–HighDem,maritime cargo,2044,electricity,1.4482
+AN–HighDem,maritime cargo,2045,marine diesel,6.3737
+AN–HighDem,maritime cargo,2045,LNG,1.0984
+AN–HighDem,maritime cargo,2045,methanol,2.7165
+AN–HighDem,maritime cargo,2045,biofuel,0.0
+AN–HighDem,maritime cargo,2045,electricity,1.4393
+AN–HighDem,maritime cargo,2046,marine diesel,8.092
+AN–HighDem,maritime cargo,2046,LNG,5.0326
+AN–HighDem,maritime cargo,2046,methanol,0.0
+AN–HighDem,maritime cargo,2046,biofuel,0.0
+AN–HighDem,maritime cargo,2046,electricity,1.8537
+AN–HighDem,maritime cargo,2047,marine diesel,6.4222
+AN–HighDem,maritime cargo,2047,LNG,3.8373
+AN–HighDem,maritime cargo,2047,methanol,0.0
+AN–HighDem,maritime cargo,2047,biofuel,0.0
+AN–HighDem,maritime cargo,2047,electricity,1.4472
+AN–HighDem,maritime cargo,2048,marine diesel,6.4392
+AN–HighDem,maritime cargo,2048,LNG,3.8485
+AN–HighDem,maritime cargo,2048,methanol,0.0
+AN–HighDem,maritime cargo,2048,biofuel,0.0
+AN–HighDem,maritime cargo,2048,electricity,1.4512
+AN–HighDem,maritime cargo,2049,marine diesel,6.4561
+AN–HighDem,maritime cargo,2049,LNG,3.8597
+AN–HighDem,maritime cargo,2049,methanol,0.0
+AN–HighDem,maritime cargo,2049,biofuel,0.0
+AN–HighDem,maritime cargo,2049,electricity,1.4552
+AN–HighDem,maritime cargo,2050,marine diesel,6.473
+AN–HighDem,maritime cargo,2050,LNG,3.871
+AN–HighDem,maritime cargo,2050,methanol,0.0
+AN–HighDem,maritime cargo,2050,biofuel,0.0
+AN–HighDem,maritime cargo,2050,electricity,1.4591
+AN–LowDem,passenger aviation,2025,kerosene,44.5972
+AN–LowDem,passenger aviation,2025,HEFA SAF,0.0
+AN–LowDem,passenger aviation,2025,e-kerosene,0.5286
+AN–LowDem,passenger aviation,2025,hydrogen,0.0
+AN–LowDem,passenger aviation,2026,kerosene,50.9962
+AN–LowDem,passenger aviation,2026,HEFA SAF,1.004
+AN–LowDem,passenger aviation,2026,e-kerosene,0.6164
+AN–LowDem,passenger aviation,2026,hydrogen,0.0
+AN–LowDem,passenger aviation,2027,kerosene,50.0545
+AN–LowDem,passenger aviation,2027,HEFA SAF,1.5597
+AN–LowDem,passenger aviation,2027,e-kerosene,0.6118
+AN–LowDem,passenger aviation,2027,hydrogen,0.0
+AN–LowDem,passenger aviation,2028,kerosene,49.5671
+AN–LowDem,passenger aviation,2028,HEFA SAF,2.0471
+AN–LowDem,passenger aviation,2028,e-kerosene,0.6118
+AN–LowDem,passenger aviation,2028,hydrogen,0.0
+AN–LowDem,passenger aviation,2029,kerosene,48.9714
+AN–LowDem,passenger aviation,2029,HEFA SAF,2.6427
+AN–LowDem,passenger aviation,2029,e-kerosene,0.6118
+AN–LowDem,passenger aviation,2029,hydrogen,0.0
+AN–LowDem,passenger aviation,2030,kerosene,45.5416
+AN–LowDem,passenger aviation,2030,HEFA SAF,3.2997
+AN–LowDem,passenger aviation,2030,e-kerosene,0.5932
+AN–LowDem,passenger aviation,2030,hydrogen,0.0
+AN–LowDem,passenger aviation,2031,kerosene,44.3045
+AN–LowDem,passenger aviation,2031,HEFA SAF,4.5368
+AN–LowDem,passenger aviation,2031,e-kerosene,0.5932
+AN–LowDem,passenger aviation,2031,hydrogen,0.0
+AN–LowDem,passenger aviation,2032,kerosene,41.8869
+AN–LowDem,passenger aviation,2032,HEFA SAF,6.559
+AN–LowDem,passenger aviation,2032,e-kerosene,0.9887
+AN–LowDem,passenger aviation,2032,hydrogen,0.0
+AN–LowDem,passenger aviation,2033,kerosene,40.3054
+AN–LowDem,passenger aviation,2033,HEFA SAF,8.1404
+AN–LowDem,passenger aviation,2033,e-kerosene,0.9887
+AN–LowDem,passenger aviation,2033,hydrogen,0.0
+AN–LowDem,passenger aviation,2034,kerosene,38.0598
+AN–LowDem,passenger aviation,2034,HEFA SAF,10.197
+AN–LowDem,passenger aviation,2034,e-kerosene,0.9848
+AN–LowDem,passenger aviation,2034,hydrogen,0.0
+AN–LowDem,passenger aviation,2035,kerosene,29.2104
+AN–LowDem,passenger aviation,2035,HEFA SAF,10.6819
+AN–LowDem,passenger aviation,2035,e-kerosene,2.0996
+AN–LowDem,passenger aviation,2035,hydrogen,0.2427
+AN–LowDem,passenger aviation,2036,kerosene,29.0911
+AN–LowDem,passenger aviation,2036,HEFA SAF,10.892
+AN–LowDem,passenger aviation,2036,e-kerosene,2.1044
+AN–LowDem,passenger aviation,2036,hydrogen,0.2453
+AN–LowDem,passenger aviation,2037,kerosene,28.8682
+AN–LowDem,passenger aviation,2037,HEFA SAF,11.0532
+AN–LowDem,passenger aviation,2037,e-kerosene,2.1011
+AN–LowDem,passenger aviation,2037,hydrogen,0.2453
+AN–LowDem,passenger aviation,2038,kerosene,28.6934
+AN–LowDem,passenger aviation,2038,HEFA SAF,11.2269
+AN–LowDem,passenger aviation,2038,e-kerosene,2.1011
+AN–LowDem,passenger aviation,2038,hydrogen,0.2453
+AN–LowDem,passenger aviation,2039,kerosene,28.5953
+AN–LowDem,passenger aviation,2039,HEFA SAF,11.3247
+AN–LowDem,passenger aviation,2039,e-kerosene,2.1011
+AN–LowDem,passenger aviation,2039,hydrogen,0.2453
+AN–LowDem,passenger aviation,2040,kerosene,26.4349
+AN–LowDem,passenger aviation,2040,HEFA SAF,11.384
+AN–LowDem,passenger aviation,2040,e-kerosene,4.2021
+AN–LowDem,passenger aviation,2040,hydrogen,0.2453
+AN–LowDem,passenger aviation,2041,kerosene,26.3583
+AN–LowDem,passenger aviation,2041,HEFA SAF,11.4659
+AN–LowDem,passenger aviation,2041,e-kerosene,4.2027
+AN–LowDem,passenger aviation,2041,hydrogen,0.2453
+AN–LowDem,passenger aviation,2042,kerosene,26.2411
+AN–LowDem,passenger aviation,2042,HEFA SAF,11.551
+AN–LowDem,passenger aviation,2042,e-kerosene,4.1991
+AN–LowDem,passenger aviation,2042,hydrogen,0.2453
+AN–LowDem,passenger aviation,2043,kerosene,26.1817
+AN–LowDem,passenger aviation,2043,HEFA SAF,11.6104
+AN–LowDem,passenger aviation,2043,e-kerosene,4.1991
+AN–LowDem,passenger aviation,2043,hydrogen,0.2453
+AN–LowDem,passenger aviation,2044,kerosene,26.1202
+AN–LowDem,passenger aviation,2044,HEFA SAF,11.6719
+AN–LowDem,passenger aviation,2044,e-kerosene,4.1991
+AN–LowDem,passenger aviation,2044,hydrogen,0.2453
+AN–LowDem,passenger aviation,2045,kerosene,16.2955
+AN–LowDem,passenger aviation,2045,HEFA SAF,12.5996
+AN–LowDem,passenger aviation,2045,e-kerosene,13.7517
+AN–LowDem,passenger aviation,2045,hydrogen,0.2453
+AN–LowDem,passenger aviation,2046,kerosene,16.4739
+AN–LowDem,passenger aviation,2046,HEFA SAF,12.5915
+AN–LowDem,passenger aviation,2046,e-kerosene,13.8327
+AN–LowDem,passenger aviation,2046,hydrogen,0.2453
+AN–LowDem,passenger aviation,2047,kerosene,16.5692
+AN–LowDem,passenger aviation,2047,HEFA SAF,12.4963
+AN–LowDem,passenger aviation,2047,e-kerosene,13.8328
+AN–LowDem,passenger aviation,2047,hydrogen,0.2453
+AN–LowDem,passenger aviation,2048,kerosene,16.7216
+AN–LowDem,passenger aviation,2048,HEFA SAF,12.4129
+AN–LowDem,passenger aviation,2048,e-kerosene,13.8656
+AN–LowDem,passenger aviation,2048,hydrogen,0.2453
+AN–LowDem,passenger aviation,2049,kerosene,16.8577
+AN–LowDem,passenger aviation,2049,HEFA SAF,12.3845
+AN–LowDem,passenger aviation,2049,e-kerosene,13.9169
+AN–LowDem,passenger aviation,2049,hydrogen,0.2453
+AN–LowDem,passenger aviation,2050,kerosene,16.0748
+AN–LowDem,passenger aviation,2050,HEFA SAF,12.6227
+AN–LowDem,passenger aviation,2050,e-kerosene,15.4525
+AN–LowDem,passenger aviation,2050,hydrogen,0.2453
+AN–LowDem,air cargo,2025,kerosene,12.3843
+AN–LowDem,air cargo,2025,HEFA SAF,0.0
+AN–LowDem,air cargo,2025,e-kerosene,0.1468
+AN–LowDem,air cargo,2025,hydrogen,0.0
+AN–LowDem,air cargo,2026,kerosene,17.7971
+AN–LowDem,air cargo,2026,HEFA SAF,0.3268
+AN–LowDem,air cargo,2026,e-kerosene,0.2148
+AN–LowDem,air cargo,2026,hydrogen,0.0
+AN–LowDem,air cargo,2027,kerosene,17.4793
+AN–LowDem,air cargo,2027,HEFA SAF,0.4789
+AN–LowDem,air cargo,2027,e-kerosene,0.2129
+AN–LowDem,air cargo,2027,hydrogen,0.0
+AN–LowDem,air cargo,2028,kerosene,17.2275
+AN–LowDem,air cargo,2028,HEFA SAF,0.6644
+AN–LowDem,air cargo,2028,e-kerosene,0.2121
+AN–LowDem,air cargo,2028,hydrogen,0.0
+AN–LowDem,air cargo,2029,kerosene,17.0013
+AN–LowDem,air cargo,2029,HEFA SAF,0.8495
+AN–LowDem,air cargo,2029,e-kerosene,0.2116
+AN–LowDem,air cargo,2029,hydrogen,0.0
+AN–LowDem,air cargo,2030,kerosene,19.0075
+AN–LowDem,air cargo,2030,HEFA SAF,1.3785
+AN–LowDem,air cargo,2030,e-kerosene,0.2476
+AN–LowDem,air cargo,2030,hydrogen,0.1409
+AN–LowDem,air cargo,2031,kerosene,18.6706
+AN–LowDem,air cargo,2031,HEFA SAF,1.6018
+AN–LowDem,air cargo,2031,e-kerosene,0.2462
+AN–LowDem,air cargo,2031,hydrogen,0.1401
+AN–LowDem,air cargo,2032,kerosene,18.2374
+AN–LowDem,air cargo,2032,HEFA SAF,1.8191
+AN–LowDem,air cargo,2032,e-kerosene,0.4093
+AN–LowDem,air cargo,2032,hydrogen,0.1401
+AN–LowDem,air cargo,2033,kerosene,18.0156
+AN–LowDem,air cargo,2033,HEFA SAF,2.0409
+AN–LowDem,air cargo,2033,e-kerosene,0.4093
+AN–LowDem,air cargo,2033,hydrogen,0.1401
+AN–LowDem,air cargo,2034,kerosene,17.7937
+AN–LowDem,air cargo,2034,HEFA SAF,2.2627
+AN–LowDem,air cargo,2034,e-kerosene,0.4093
+AN–LowDem,air cargo,2034,hydrogen,0.1401
+AN–LowDem,air cargo,2035,kerosene,18.3751
+AN–LowDem,air cargo,2035,HEFA SAF,3.8336
+AN–LowDem,air cargo,2035,e-kerosene,1.1689
+AN–LowDem,air cargo,2035,hydrogen,0.4339
+AN–LowDem,air cargo,2036,kerosene,18.1278
+AN–LowDem,air cargo,2036,HEFA SAF,3.7823
+AN–LowDem,air cargo,2036,e-kerosene,1.1532
+AN–LowDem,air cargo,2036,hydrogen,0.4291
+AN–LowDem,air cargo,2037,kerosene,18.0644
+AN–LowDem,air cargo,2037,HEFA SAF,3.7823
+AN–LowDem,air cargo,2037,e-kerosene,1.1498
+AN–LowDem,air cargo,2037,hydrogen,0.471
+AN–LowDem,air cargo,2038,kerosene,18.0699
+AN–LowDem,air cargo,2038,HEFA SAF,3.7845
+AN–LowDem,air cargo,2038,e-kerosene,1.1502
+AN–LowDem,air cargo,2038,hydrogen,0.4743
+AN–LowDem,air cargo,2039,kerosene,18.0059
+AN–LowDem,air cargo,2039,HEFA SAF,3.8485
+AN–LowDem,air cargo,2039,e-kerosene,1.1502
+AN–LowDem,air cargo,2039,hydrogen,0.4743
+AN–LowDem,air cargo,2040,kerosene,16.8557
+AN–LowDem,air cargo,2040,HEFA SAF,3.8485
+AN–LowDem,air cargo,2040,e-kerosene,2.3005
+AN–LowDem,air cargo,2040,hydrogen,0.4743
+AN–LowDem,air cargo,2041,kerosene,16.7887
+AN–LowDem,air cargo,2041,HEFA SAF,3.9155
+AN–LowDem,air cargo,2041,e-kerosene,2.3005
+AN–LowDem,air cargo,2041,hydrogen,0.4743
+AN–LowDem,air cargo,2042,kerosene,16.6957
+AN–LowDem,air cargo,2042,HEFA SAF,4.0085
+AN–LowDem,air cargo,2042,e-kerosene,2.3005
+AN–LowDem,air cargo,2042,hydrogen,0.4743
+AN–LowDem,air cargo,2043,kerosene,16.5057
+AN–LowDem,air cargo,2043,HEFA SAF,4.2861
+AN–LowDem,air cargo,2043,e-kerosene,2.3102
+AN–LowDem,air cargo,2043,hydrogen,0.4743
+AN–LowDem,air cargo,2044,kerosene,15.8657
+AN–LowDem,air cargo,2044,HEFA SAF,4.8001
+AN–LowDem,air cargo,2044,e-kerosene,2.2962
+AN–LowDem,air cargo,2044,hydrogen,0.4743
+AN–LowDem,air cargo,2045,kerosene,9.505
+AN–LowDem,air cargo,2045,HEFA SAF,6.0528
+AN–LowDem,air cargo,2045,e-kerosene,7.4042
+AN–LowDem,air cargo,2045,hydrogen,0.4743
+AN–LowDem,air cargo,2046,kerosene,8.816
+AN–LowDem,air cargo,2046,HEFA SAF,6.7418
+AN–LowDem,air cargo,2046,e-kerosene,7.4042
+AN–LowDem,air cargo,2046,hydrogen,0.4743
+AN–LowDem,air cargo,2047,kerosene,8.358
+AN–LowDem,air cargo,2047,HEFA SAF,7.1998
+AN–LowDem,air cargo,2047,e-kerosene,7.4042
+AN–LowDem,air cargo,2047,hydrogen,0.4743
+AN–LowDem,air cargo,2048,kerosene,7.8862
+AN–LowDem,air cargo,2048,HEFA SAF,7.6716
+AN–LowDem,air cargo,2048,e-kerosene,7.4042
+AN–LowDem,air cargo,2048,hydrogen,0.4743
+AN–LowDem,air cargo,2049,kerosene,7.6371
+AN–LowDem,air cargo,2049,HEFA SAF,7.9207
+AN–LowDem,air cargo,2049,e-kerosene,7.4042
+AN–LowDem,air cargo,2049,hydrogen,0.4743
+AN–LowDem,air cargo,2050,kerosene,6.89
+AN–LowDem,air cargo,2050,HEFA SAF,8.0353
+AN–LowDem,air cargo,2050,e-kerosene,8.0367
+AN–LowDem,air cargo,2050,hydrogen,0.4743
+AN–LowDem,maritime cargo,2025,marine diesel,15.5803
+AN–LowDem,maritime cargo,2025,LNG,0.0
+AN–LowDem,maritime cargo,2025,methanol,0.0
+AN–LowDem,maritime cargo,2025,biofuel,0.113
+AN–LowDem,maritime cargo,2025,electricity,0.0
+AN–LowDem,maritime cargo,2026,marine diesel,9.4293
+AN–LowDem,maritime cargo,2026,LNG,6.4203
+AN–LowDem,maritime cargo,2026,methanol,0.0
+AN–LowDem,maritime cargo,2026,biofuel,0.0
+AN–LowDem,maritime cargo,2026,electricity,2.1326
+AN–LowDem,maritime cargo,2027,marine diesel,8.3446
+AN–LowDem,maritime cargo,2027,LNG,5.1507
+AN–LowDem,maritime cargo,2027,methanol,0.0
+AN–LowDem,maritime cargo,2027,biofuel,0.0
+AN–LowDem,maritime cargo,2027,electricity,1.9032
+AN–LowDem,maritime cargo,2028,marine diesel,8.2903
+AN–LowDem,maritime cargo,2028,LNG,5.1179
+AN–LowDem,maritime cargo,2028,methanol,0.0
+AN–LowDem,maritime cargo,2028,biofuel,0.0
+AN–LowDem,maritime cargo,2028,electricity,1.8911
+AN–LowDem,maritime cargo,2029,marine diesel,8.237
+AN–LowDem,maritime cargo,2029,LNG,5.085
+AN–LowDem,maritime cargo,2029,methanol,0.0
+AN–LowDem,maritime cargo,2029,biofuel,0.0
+AN–LowDem,maritime cargo,2029,electricity,1.8789
+AN–LowDem,maritime cargo,2030,marine diesel,8.1837
+AN–LowDem,maritime cargo,2030,LNG,5.0521
+AN–LowDem,maritime cargo,2030,methanol,0.0
+AN–LowDem,maritime cargo,2030,biofuel,0.0
+AN–LowDem,maritime cargo,2030,electricity,1.8668
+AN–LowDem,maritime cargo,2031,marine diesel,7.9422
+AN–LowDem,maritime cargo,2031,LNG,4.9027
+AN–LowDem,maritime cargo,2031,methanol,0.0
+AN–LowDem,maritime cargo,2031,biofuel,0.0
+AN–LowDem,maritime cargo,2031,electricity,1.8116
+AN–LowDem,maritime cargo,2032,marine diesel,7.7006
+AN–LowDem,maritime cargo,2032,LNG,4.7533
+AN–LowDem,maritime cargo,2032,methanol,0.0
+AN–LowDem,maritime cargo,2032,biofuel,0.0
+AN–LowDem,maritime cargo,2032,electricity,1.7564
+AN–LowDem,maritime cargo,2033,marine diesel,7.459
+AN–LowDem,maritime cargo,2033,LNG,4.6039
+AN–LowDem,maritime cargo,2033,methanol,0.0
+AN–LowDem,maritime cargo,2033,biofuel,0.0
+AN–LowDem,maritime cargo,2033,electricity,1.7012
+AN–LowDem,maritime cargo,2034,marine diesel,7.2067
+AN–LowDem,maritime cargo,2034,LNG,4.4686
+AN–LowDem,maritime cargo,2034,methanol,0.0
+AN–LowDem,maritime cargo,2034,biofuel,0.0
+AN–LowDem,maritime cargo,2034,electricity,1.646
+AN–LowDem,maritime cargo,2035,marine diesel,6.9654
+AN–LowDem,maritime cargo,2035,LNG,4.3187
+AN–LowDem,maritime cargo,2035,methanol,0.0
+AN–LowDem,maritime cargo,2035,biofuel,0.0
+AN–LowDem,maritime cargo,2035,electricity,1.5908
+AN–LowDem,maritime cargo,2036,marine diesel,8.0475
+AN–LowDem,maritime cargo,2036,LNG,1.0868
+AN–LowDem,maritime cargo,2036,methanol,3.905
+AN–LowDem,maritime cargo,2036,biofuel,0.0
+AN–LowDem,maritime cargo,2036,electricity,1.8405
+AN–LowDem,maritime cargo,2037,marine diesel,7.0709
+AN–LowDem,maritime cargo,2037,LNG,1.084
+AN–LowDem,maritime cargo,2037,methanol,3.2166
+AN–LowDem,maritime cargo,2037,biofuel,0.0
+AN–LowDem,maritime cargo,2037,electricity,1.6053
+AN–LowDem,maritime cargo,2038,marine diesel,6.9468
+AN–LowDem,maritime cargo,2038,LNG,1.0812
+AN–LowDem,maritime cargo,2038,methanol,3.1374
+AN–LowDem,maritime cargo,2038,biofuel,0.0
+AN–LowDem,maritime cargo,2038,electricity,1.5773
+AN–LowDem,maritime cargo,2039,marine diesel,6.8282
+AN–LowDem,maritime cargo,2039,LNG,1.0784
+AN–LowDem,maritime cargo,2039,methanol,3.0581
+AN–LowDem,maritime cargo,2039,biofuel,0.0
+AN–LowDem,maritime cargo,2039,electricity,1.5493
+AN–LowDem,maritime cargo,2040,marine diesel,6.7096
+AN–LowDem,maritime cargo,2040,LNG,1.0756
+AN–LowDem,maritime cargo,2040,methanol,2.9789
+AN–LowDem,maritime cargo,2040,biofuel,0.0
+AN–LowDem,maritime cargo,2040,electricity,1.5213
+AN–LowDem,maritime cargo,2041,marine diesel,6.6634
+AN–LowDem,maritime cargo,2041,LNG,1.0783
+AN–LowDem,maritime cargo,2041,methanol,2.9417
+AN–LowDem,maritime cargo,2041,biofuel,0.0
+AN–LowDem,maritime cargo,2041,electricity,1.5101
+AN–LowDem,maritime cargo,2042,marine diesel,6.6207
+AN–LowDem,maritime cargo,2042,LNG,1.0811
+AN–LowDem,maritime cargo,2042,methanol,2.9045
+AN–LowDem,maritime cargo,2042,biofuel,0.0
+AN–LowDem,maritime cargo,2042,electricity,1.4989
+AN–LowDem,maritime cargo,2043,marine diesel,6.5747
+AN–LowDem,maritime cargo,2043,LNG,1.0838
+AN–LowDem,maritime cargo,2043,methanol,2.8674
+AN–LowDem,maritime cargo,2043,biofuel,0.0
+AN–LowDem,maritime cargo,2043,electricity,1.4877
+AN–LowDem,maritime cargo,2044,marine diesel,6.5291
+AN–LowDem,maritime cargo,2044,LNG,1.0953
+AN–LowDem,maritime cargo,2044,methanol,2.8302
+AN–LowDem,maritime cargo,2044,biofuel,0.0
+AN–LowDem,maritime cargo,2044,electricity,1.4765
+AN–LowDem,maritime cargo,2045,marine diesel,6.4831
+AN–LowDem,maritime cargo,2045,LNG,1.0984
+AN–LowDem,maritime cargo,2045,methanol,2.793
+AN–LowDem,maritime cargo,2045,biofuel,0.0
+AN–LowDem,maritime cargo,2045,electricity,1.4654
+AN–LowDem,maritime cargo,2046,marine diesel,8.0935
+AN–LowDem,maritime cargo,2046,LNG,5.0326
+AN–LowDem,maritime cargo,2046,methanol,0.0
+AN–LowDem,maritime cargo,2046,biofuel,0.0
+AN–LowDem,maritime cargo,2046,electricity,1.8537
+AN–LowDem,maritime cargo,2047,marine diesel,6.5396
+AN–LowDem,maritime cargo,2047,LNG,3.9201
+AN–LowDem,maritime cargo,2047,methanol,0.0
+AN–LowDem,maritime cargo,2047,biofuel,0.0
+AN–LowDem,maritime cargo,2047,electricity,1.4754
+AN–LowDem,maritime cargo,2048,marine diesel,6.561
+AN–LowDem,maritime cargo,2048,LNG,3.9345
+AN–LowDem,maritime cargo,2048,methanol,0.0
+AN–LowDem,maritime cargo,2048,biofuel,0.0
+AN–LowDem,maritime cargo,2048,electricity,1.4805
+AN–LowDem,maritime cargo,2049,marine diesel,6.5823
+AN–LowDem,maritime cargo,2049,LNG,3.9489
+AN–LowDem,maritime cargo,2049,methanol,0.0
+AN–LowDem,maritime cargo,2049,biofuel,0.0
+AN–LowDem,maritime cargo,2049,electricity,1.4855
+AN–LowDem,maritime cargo,2050,marine diesel,6.6037
+AN–LowDem,maritime cargo,2050,LNG,3.9632
+AN–LowDem,maritime cargo,2050,methanol,0.0
+AN–LowDem,maritime cargo,2050,biofuel,0.0
+AN–LowDem,maritime cargo,2050,electricity,1.4905
+WC-mean,passenger aviation,2025,kerosene,44.0654
+WC-mean,passenger aviation,2025,HEFA SAF,0.0
+WC-mean,passenger aviation,2025,e-kerosene,1.0605
+WC-mean,passenger aviation,2025,hydrogen,0.0
+WC-mean,passenger aviation,2026,kerosene,50.3884
+WC-mean,passenger aviation,2026,HEFA SAF,0.9917
+WC-mean,passenger aviation,2026,e-kerosene,1.2365
+WC-mean,passenger aviation,2026,hydrogen,0.0
+WC-mean,passenger aviation,2027,kerosene,49.4389
+WC-mean,passenger aviation,2027,HEFA SAF,1.5597
+WC-mean,passenger aviation,2027,e-kerosene,1.2273
+WC-mean,passenger aviation,2027,hydrogen,0.0
+WC-mean,passenger aviation,2028,kerosene,48.9515
+WC-mean,passenger aviation,2028,HEFA SAF,2.0471
+WC-mean,passenger aviation,2028,e-kerosene,1.2273
+WC-mean,passenger aviation,2028,hydrogen,0.0
+WC-mean,passenger aviation,2029,kerosene,48.3559
+WC-mean,passenger aviation,2029,HEFA SAF,2.6427
+WC-mean,passenger aviation,2029,e-kerosene,1.2273
+WC-mean,passenger aviation,2029,hydrogen,0.0
+WC-mean,passenger aviation,2030,kerosene,46.4932
+WC-mean,passenger aviation,2030,HEFA SAF,3.4265
+WC-mean,passenger aviation,2030,e-kerosene,1.2013
+WC-mean,passenger aviation,2030,hydrogen,0.0
+WC-mean,passenger aviation,2031,kerosene,45.3696
+WC-mean,passenger aviation,2031,HEFA SAF,4.5501
+WC-mean,passenger aviation,2031,e-kerosene,1.2013
+WC-mean,passenger aviation,2031,hydrogen,0.0
+WC-mean,passenger aviation,2032,kerosene,43.2461
+WC-mean,passenger aviation,2032,HEFA SAF,6.6736
+WC-mean,passenger aviation,2032,e-kerosene,1.2013
+WC-mean,passenger aviation,2032,hydrogen,0.0
+WC-mean,passenger aviation,2033,kerosene,41.5734
+WC-mean,passenger aviation,2033,HEFA SAF,8.3463
+WC-mean,passenger aviation,2033,e-kerosene,1.2013
+WC-mean,passenger aviation,2033,hydrogen,0.0
+WC-mean,passenger aviation,2034,kerosene,39.3845
+WC-mean,passenger aviation,2034,HEFA SAF,10.5352
+WC-mean,passenger aviation,2034,e-kerosene,1.2013
+WC-mean,passenger aviation,2034,hydrogen,0.0
+WC-mean,passenger aviation,2035,kerosene,35.1028
+WC-mean,passenger aviation,2035,HEFA SAF,12.8354
+WC-mean,passenger aviation,2035,e-kerosene,2.5231
+WC-mean,passenger aviation,2035,hydrogen,0.4369
+WC-mean,passenger aviation,2036,kerosene,34.9093
+WC-mean,passenger aviation,2036,HEFA SAF,13.0246
+WC-mean,passenger aviation,2036,e-kerosene,2.5228
+WC-mean,passenger aviation,2036,hydrogen,0.5034
+WC-mean,passenger aviation,2037,kerosene,34.752
+WC-mean,passenger aviation,2037,HEFA SAF,13.1888
+WC-mean,passenger aviation,2037,e-kerosene,2.5232
+WC-mean,passenger aviation,2037,hydrogen,0.5045
+WC-mean,passenger aviation,2038,kerosene,34.5359
+WC-mean,passenger aviation,2038,HEFA SAF,13.4039
+WC-mean,passenger aviation,2038,e-kerosene,2.5231
+WC-mean,passenger aviation,2038,hydrogen,0.5045
+WC-mean,passenger aviation,2039,kerosene,34.4426
+WC-mean,passenger aviation,2039,HEFA SAF,13.4948
+WC-mean,passenger aviation,2039,e-kerosene,2.523
+WC-mean,passenger aviation,2039,hydrogen,0.5045
+WC-mean,passenger aviation,2040,kerosene,31.7709
+WC-mean,passenger aviation,2040,HEFA SAF,13.6436
+WC-mean,passenger aviation,2040,e-kerosene,5.046
+WC-mean,passenger aviation,2040,hydrogen,0.5045
+WC-mean,passenger aviation,2041,kerosene,31.7007
+WC-mean,passenger aviation,2041,HEFA SAF,13.7137
+WC-mean,passenger aviation,2041,e-kerosene,5.046
+WC-mean,passenger aviation,2041,hydrogen,0.5045
+WC-mean,passenger aviation,2042,kerosene,31.6511
+WC-mean,passenger aviation,2042,HEFA SAF,13.7634
+WC-mean,passenger aviation,2042,e-kerosene,5.046
+WC-mean,passenger aviation,2042,hydrogen,0.5045
+WC-mean,passenger aviation,2043,kerosene,31.5096
+WC-mean,passenger aviation,2043,HEFA SAF,13.9049
+WC-mean,passenger aviation,2043,e-kerosene,5.046
+WC-mean,passenger aviation,2043,hydrogen,0.5045
+WC-mean,passenger aviation,2044,kerosene,31.4371
+WC-mean,passenger aviation,2044,HEFA SAF,13.9774
+WC-mean,passenger aviation,2044,e-kerosene,5.046
+WC-mean,passenger aviation,2044,hydrogen,0.5045
+WC-mean,passenger aviation,2045,kerosene,28.8265
+WC-mean,passenger aviation,2045,HEFA SAF,14.0649
+WC-mean,passenger aviation,2045,e-kerosene,7.5691
+WC-mean,passenger aviation,2045,hydrogen,0.5045
+WC-mean,passenger aviation,2046,kerosene,28.7978
+WC-mean,passenger aviation,2046,HEFA SAF,14.0936
+WC-mean,passenger aviation,2046,e-kerosene,7.5691
+WC-mean,passenger aviation,2046,hydrogen,0.5045
+WC-mean,passenger aviation,2047,kerosene,28.7851
+WC-mean,passenger aviation,2047,HEFA SAF,14.1063
+WC-mean,passenger aviation,2047,e-kerosene,7.5691
+WC-mean,passenger aviation,2047,hydrogen,0.5045
+WC-mean,passenger aviation,2048,kerosene,28.7637
+WC-mean,passenger aviation,2048,HEFA SAF,14.1277
+WC-mean,passenger aviation,2048,e-kerosene,7.5691
+WC-mean,passenger aviation,2048,hydrogen,0.5045
+WC-mean,passenger aviation,2049,kerosene,28.7637
+WC-mean,passenger aviation,2049,HEFA SAF,14.1277
+WC-mean,passenger aviation,2049,e-kerosene,7.5691
+WC-mean,passenger aviation,2049,hydrogen,0.5045
+WC-mean,passenger aviation,2050,kerosene,18.6706
+WC-mean,passenger aviation,2050,HEFA SAF,14.1288
+WC-mean,passenger aviation,2050,e-kerosene,17.6612
+WC-mean,passenger aviation,2050,hydrogen,0.5045
+WC-mean,air cargo,2025,kerosene,12.2367
+WC-mean,air cargo,2025,HEFA SAF,0.0
+WC-mean,air cargo,2025,e-kerosene,0.2945
+WC-mean,air cargo,2025,hydrogen,0.0
+WC-mean,air cargo,2026,kerosene,17.5809
+WC-mean,air cargo,2026,HEFA SAF,0.3268
+WC-mean,air cargo,2026,e-kerosene,0.431
+WC-mean,air cargo,2026,hydrogen,0.0
+WC-mean,air cargo,2027,kerosene,17.2652
+WC-mean,air cargo,2027,HEFA SAF,0.4789
+WC-mean,air cargo,2027,e-kerosene,0.427
+WC-mean,air cargo,2027,hydrogen,0.0
+WC-mean,air cargo,2028,kerosene,17.0276
+WC-mean,air cargo,2028,HEFA SAF,0.6508
+WC-mean,air cargo,2028,e-kerosene,0.4254
+WC-mean,air cargo,2028,hydrogen,0.0
+WC-mean,air cargo,2029,kerosene,16.7884
+WC-mean,air cargo,2029,HEFA SAF,0.8495
+WC-mean,air cargo,2029,e-kerosene,0.4245
+WC-mean,air cargo,2029,hydrogen,0.0
+WC-mean,air cargo,2030,kerosene,18.7702
+WC-mean,air cargo,2030,HEFA SAF,1.3785
+WC-mean,air cargo,2030,e-kerosene,0.4849
+WC-mean,air cargo,2030,hydrogen,0.1409
+WC-mean,air cargo,2031,kerosene,18.4346
+WC-mean,air cargo,2031,HEFA SAF,1.6018
+WC-mean,air cargo,2031,e-kerosene,0.4822
+WC-mean,air cargo,2031,hydrogen,0.1401
+WC-mean,air cargo,2032,kerosene,18.1658
+WC-mean,air cargo,2032,HEFA SAF,1.8191
+WC-mean,air cargo,2032,e-kerosene,0.4809
+WC-mean,air cargo,2032,hydrogen,0.1401
+WC-mean,air cargo,2033,kerosene,17.9439
+WC-mean,air cargo,2033,HEFA SAF,2.0409
+WC-mean,air cargo,2033,e-kerosene,0.4809
+WC-mean,air cargo,2033,hydrogen,0.1401
+WC-mean,air cargo,2034,kerosene,17.6494
+WC-mean,air cargo,2034,HEFA SAF,2.2627
+WC-mean,air cargo,2034,e-kerosene,0.4792
+WC-mean,air cargo,2034,hydrogen,0.2069
+WC-mean,air cargo,2035,kerosene,18.3993
+WC-mean,air cargo,2035,HEFA SAF,3.7453
+WC-mean,air cargo,2035,e-kerosene,1.1655
+WC-mean,air cargo,2035,hydrogen,0.4763
+WC-mean,air cargo,2036,kerosene,18.0699
+WC-mean,air cargo,2036,HEFA SAF,3.7845
+WC-mean,air cargo,2036,e-kerosene,1.1502
+WC-mean,air cargo,2036,hydrogen,0.4743
+WC-mean,air cargo,2037,kerosene,18.0699
+WC-mean,air cargo,2037,HEFA SAF,3.7845
+WC-mean,air cargo,2037,e-kerosene,1.1502
+WC-mean,air cargo,2037,hydrogen,0.4743
+WC-mean,air cargo,2038,kerosene,18.0699
+WC-mean,air cargo,2038,HEFA SAF,3.7845
+WC-mean,air cargo,2038,e-kerosene,1.1502
+WC-mean,air cargo,2038,hydrogen,0.4743
+WC-mean,air cargo,2039,kerosene,18.0699
+WC-mean,air cargo,2039,HEFA SAF,3.7845
+WC-mean,air cargo,2039,e-kerosene,1.1502
+WC-mean,air cargo,2039,hydrogen,0.4743
+WC-mean,air cargo,2040,kerosene,16.8557
+WC-mean,air cargo,2040,HEFA SAF,3.8485
+WC-mean,air cargo,2040,e-kerosene,2.3005
+WC-mean,air cargo,2040,hydrogen,0.4743
+WC-mean,air cargo,2041,kerosene,16.7887
+WC-mean,air cargo,2041,HEFA SAF,3.9155
+WC-mean,air cargo,2041,e-kerosene,2.3005
+WC-mean,air cargo,2041,hydrogen,0.4743
+WC-mean,air cargo,2042,kerosene,16.7887
+WC-mean,air cargo,2042,HEFA SAF,3.9155
+WC-mean,air cargo,2042,e-kerosene,2.3005
+WC-mean,air cargo,2042,hydrogen,0.4743
+WC-mean,air cargo,2043,kerosene,16.823
+WC-mean,air cargo,2043,HEFA SAF,3.9688
+WC-mean,air cargo,2043,e-kerosene,2.3102
+WC-mean,air cargo,2043,hydrogen,0.4743
+WC-mean,air cargo,2044,kerosene,16.4189
+WC-mean,air cargo,2044,HEFA SAF,4.2469
+WC-mean,air cargo,2044,e-kerosene,2.2962
+WC-mean,air cargo,2044,hydrogen,0.4743
+WC-mean,air cargo,2045,kerosene,15.2708
+WC-mean,air cargo,2045,HEFA SAF,4.2469
+WC-mean,air cargo,2045,e-kerosene,3.4443
+WC-mean,air cargo,2045,hydrogen,0.4743
+WC-mean,air cargo,2046,kerosene,14.7176
+WC-mean,air cargo,2046,HEFA SAF,4.8001
+WC-mean,air cargo,2046,e-kerosene,3.4443
+WC-mean,air cargo,2046,hydrogen,0.4743
+WC-mean,air cargo,2047,kerosene,14.2846
+WC-mean,air cargo,2047,HEFA SAF,5.2331
+WC-mean,air cargo,2047,e-kerosene,3.4443
+WC-mean,air cargo,2047,hydrogen,0.4743
+WC-mean,air cargo,2048,kerosene,13.8406
+WC-mean,air cargo,2048,HEFA SAF,5.6299
+WC-mean,air cargo,2048,e-kerosene,3.436
+WC-mean,air cargo,2048,hydrogen,0.5292
+WC-mean,air cargo,2049,kerosene,13.6078
+WC-mean,air cargo,2049,HEFA SAF,5.8543
+WC-mean,air cargo,2049,e-kerosene,3.4345
+WC-mean,air cargo,2049,hydrogen,0.5247
+WC-mean,air cargo,2050,kerosene,8.7665
+WC-mean,air cargo,2050,HEFA SAF,6.1163
+WC-mean,air cargo,2050,e-kerosene,8.0138
+WC-mean,air cargo,2050,hydrogen,0.5247
+WC-mean,maritime cargo,2025,marine diesel,15.5803
+WC-mean,maritime cargo,2025,LNG,0.0
+WC-mean,maritime cargo,2025,methanol,0.0
+WC-mean,maritime cargo,2025,biofuel,0.113
+WC-mean,maritime cargo,2025,electricity,0.0
+WC-mean,maritime cargo,2026,marine diesel,9.4293
+WC-mean,maritime cargo,2026,LNG,6.4203
+WC-mean,maritime cargo,2026,methanol,0.0
+WC-mean,maritime cargo,2026,biofuel,0.0
+WC-mean,maritime cargo,2026,electricity,2.1326
+WC-mean,maritime cargo,2027,marine diesel,8.3117
+WC-mean,maritime cargo,2027,LNG,5.1304
+WC-mean,maritime cargo,2027,methanol,0.0
+WC-mean,maritime cargo,2027,biofuel,0.0
+WC-mean,maritime cargo,2027,electricity,1.8957
+WC-mean,maritime cargo,2028,marine diesel,8.241
+WC-mean,maritime cargo,2028,LNG,5.0873
+WC-mean,maritime cargo,2028,methanol,0.0
+WC-mean,maritime cargo,2028,biofuel,0.0
+WC-mean,maritime cargo,2028,electricity,1.8798
+WC-mean,maritime cargo,2029,marine diesel,8.1712
+WC-mean,maritime cargo,2029,LNG,5.0443
+WC-mean,maritime cargo,2029,methanol,0.0
+WC-mean,maritime cargo,2029,biofuel,0.0
+WC-mean,maritime cargo,2029,electricity,1.8639
+WC-mean,maritime cargo,2030,marine diesel,8.1014
+WC-mean,maritime cargo,2030,LNG,5.0012
+WC-mean,maritime cargo,2030,methanol,0.0
+WC-mean,maritime cargo,2030,biofuel,0.0
+WC-mean,maritime cargo,2030,electricity,1.8479
+WC-mean,maritime cargo,2031,marine diesel,8.0982
+WC-mean,maritime cargo,2031,LNG,4.9992
+WC-mean,maritime cargo,2031,methanol,0.0
+WC-mean,maritime cargo,2031,biofuel,0.0
+WC-mean,maritime cargo,2031,electricity,1.8472
+WC-mean,maritime cargo,2032,marine diesel,8.0949
+WC-mean,maritime cargo,2032,LNG,4.9972
+WC-mean,maritime cargo,2032,methanol,0.0
+WC-mean,maritime cargo,2032,biofuel,0.0
+WC-mean,maritime cargo,2032,electricity,1.8465
+WC-mean,maritime cargo,2033,marine diesel,8.0917
+WC-mean,maritime cargo,2033,LNG,4.9952
+WC-mean,maritime cargo,2033,methanol,0.0
+WC-mean,maritime cargo,2033,biofuel,0.0
+WC-mean,maritime cargo,2033,electricity,1.8457
+WC-mean,maritime cargo,2034,marine diesel,8.0764
+WC-mean,maritime cargo,2034,LNG,5.0089
+WC-mean,maritime cargo,2034,methanol,0.0
+WC-mean,maritime cargo,2034,biofuel,0.0
+WC-mean,maritime cargo,2034,electricity,1.845
+WC-mean,maritime cargo,2035,marine diesel,8.0732
+WC-mean,maritime cargo,2035,LNG,5.0068
+WC-mean,maritime cargo,2035,methanol,0.0
+WC-mean,maritime cargo,2035,biofuel,0.0
+WC-mean,maritime cargo,2035,electricity,1.8442
+WC-mean,maritime cargo,2036,marine diesel,8.0567
+WC-mean,maritime cargo,2036,LNG,1.0917
+WC-mean,maritime cargo,2036,methanol,3.905
+WC-mean,maritime cargo,2036,biofuel,0.0
+WC-mean,maritime cargo,2036,electricity,1.8405
+WC-mean,maritime cargo,2037,marine diesel,8.0403
+WC-mean,maritime cargo,2037,LNG,1.0895
+WC-mean,maritime cargo,2037,methanol,3.897
+WC-mean,maritime cargo,2037,biofuel,0.0
+WC-mean,maritime cargo,2037,electricity,1.8367
+WC-mean,maritime cargo,2038,marine diesel,8.0238
+WC-mean,maritime cargo,2038,LNG,1.0872
+WC-mean,maritime cargo,2038,methanol,3.889
+WC-mean,maritime cargo,2038,biofuel,0.0
+WC-mean,maritime cargo,2038,electricity,1.833
+WC-mean,maritime cargo,2039,marine diesel,8.0074
+WC-mean,maritime cargo,2039,LNG,1.085
+WC-mean,maritime cargo,2039,methanol,3.8811
+WC-mean,maritime cargo,2039,biofuel,0.0
+WC-mean,maritime cargo,2039,electricity,1.8292
+WC-mean,maritime cargo,2040,marine diesel,7.991
+WC-mean,maritime cargo,2040,LNG,1.0828
+WC-mean,maritime cargo,2040,methanol,3.8731
+WC-mean,maritime cargo,2040,biofuel,0.0
+WC-mean,maritime cargo,2040,electricity,1.8255
+WC-mean,maritime cargo,2041,marine diesel,8.014
+WC-mean,maritime cargo,2041,LNG,1.0859
+WC-mean,maritime cargo,2041,methanol,3.8843
+WC-mean,maritime cargo,2041,biofuel,0.0
+WC-mean,maritime cargo,2041,electricity,1.8307
+WC-mean,maritime cargo,2042,marine diesel,8.0371
+WC-mean,maritime cargo,2042,LNG,1.089
+WC-mean,maritime cargo,2042,methanol,3.8954
+WC-mean,maritime cargo,2042,biofuel,0.0
+WC-mean,maritime cargo,2042,electricity,1.836
+WC-mean,maritime cargo,2043,marine diesel,8.0602
+WC-mean,maritime cargo,2043,LNG,1.0921
+WC-mean,maritime cargo,2043,methanol,3.9066
+WC-mean,maritime cargo,2043,biofuel,0.0
+WC-mean,maritime cargo,2043,electricity,1.8413
+WC-mean,maritime cargo,2044,marine diesel,8.0832
+WC-mean,maritime cargo,2044,LNG,1.0953
+WC-mean,maritime cargo,2044,methanol,3.9178
+WC-mean,maritime cargo,2044,biofuel,0.0
+WC-mean,maritime cargo,2044,electricity,1.8465
+WC-mean,maritime cargo,2045,marine diesel,8.1063
+WC-mean,maritime cargo,2045,LNG,1.0984
+WC-mean,maritime cargo,2045,methanol,3.929
+WC-mean,maritime cargo,2045,biofuel,0.0
+WC-mean,maritime cargo,2045,electricity,1.8518
+WC-mean,maritime cargo,2046,marine diesel,8.1148
+WC-mean,maritime cargo,2046,LNG,5.0326
+WC-mean,maritime cargo,2046,methanol,0.0
+WC-mean,maritime cargo,2046,biofuel,0.0
+WC-mean,maritime cargo,2046,electricity,1.8537
+WC-mean,maritime cargo,2047,marine diesel,8.1233
+WC-mean,maritime cargo,2047,LNG,5.0379
+WC-mean,maritime cargo,2047,methanol,0.0
+WC-mean,maritime cargo,2047,biofuel,0.0
+WC-mean,maritime cargo,2047,electricity,1.8557
+WC-mean,maritime cargo,2048,marine diesel,8.1318
+WC-mean,maritime cargo,2048,LNG,5.0432
+WC-mean,maritime cargo,2048,methanol,0.0
+WC-mean,maritime cargo,2048,biofuel,0.0
+WC-mean,maritime cargo,2048,electricity,1.8576
+WC-mean,maritime cargo,2049,marine diesel,8.1403
+WC-mean,maritime cargo,2049,LNG,5.0485
+WC-mean,maritime cargo,2049,methanol,0.0
+WC-mean,maritime cargo,2049,biofuel,0.0
+WC-mean,maritime cargo,2049,electricity,1.8596
+WC-mean,maritime cargo,2050,marine diesel,8.1488
+WC-mean,maritime cargo,2050,LNG,5.0537
+WC-mean,maritime cargo,2050,methanol,0.0
+WC-mean,maritime cargo,2050,biofuel,0.0
+WC-mean,maritime cargo,2050,electricity,1.8615
+WC-ES,passenger aviation,2025,kerosene,44.0654
+WC-ES,passenger aviation,2025,HEFA SAF,0.0
+WC-ES,passenger aviation,2025,e-kerosene,1.0605
+WC-ES,passenger aviation,2025,hydrogen,0.0
+WC-ES,passenger aviation,2026,kerosene,50.3641
+WC-ES,passenger aviation,2026,HEFA SAF,1.016
+WC-ES,passenger aviation,2026,e-kerosene,1.2365
+WC-ES,passenger aviation,2026,hydrogen,0.0
+WC-ES,passenger aviation,2027,kerosene,49.4389
+WC-ES,passenger aviation,2027,HEFA SAF,1.5597
+WC-ES,passenger aviation,2027,e-kerosene,1.2273
+WC-ES,passenger aviation,2027,hydrogen,0.0
+WC-ES,passenger aviation,2028,kerosene,48.9515
+WC-ES,passenger aviation,2028,HEFA SAF,2.0471
+WC-ES,passenger aviation,2028,e-kerosene,1.2273
+WC-ES,passenger aviation,2028,hydrogen,0.0
+WC-ES,passenger aviation,2029,kerosene,48.2989
+WC-ES,passenger aviation,2029,HEFA SAF,2.6997
+WC-ES,passenger aviation,2029,e-kerosene,1.2273
+WC-ES,passenger aviation,2029,hydrogen,0.0
+WC-ES,passenger aviation,2030,kerosene,46.4096
+WC-ES,passenger aviation,2030,HEFA SAF,3.5101
+WC-ES,passenger aviation,2030,e-kerosene,1.2013
+WC-ES,passenger aviation,2030,hydrogen,0.0
+WC-ES,passenger aviation,2031,kerosene,44.8894
+WC-ES,passenger aviation,2031,HEFA SAF,5.0303
+WC-ES,passenger aviation,2031,e-kerosene,1.2013
+WC-ES,passenger aviation,2031,hydrogen,0.0
+WC-ES,passenger aviation,2032,kerosene,42.8133
+WC-ES,passenger aviation,2032,HEFA SAF,7.1064
+WC-ES,passenger aviation,2032,e-kerosene,1.2013
+WC-ES,passenger aviation,2032,hydrogen,0.0
+WC-ES,passenger aviation,2033,kerosene,41.176
+WC-ES,passenger aviation,2033,HEFA SAF,8.7437
+WC-ES,passenger aviation,2033,e-kerosene,1.2013
+WC-ES,passenger aviation,2033,hydrogen,0.0
+WC-ES,passenger aviation,2034,kerosene,38.865
+WC-ES,passenger aviation,2034,HEFA SAF,11.0547
+WC-ES,passenger aviation,2034,e-kerosene,1.2013
+WC-ES,passenger aviation,2034,hydrogen,0.0
+WC-ES,passenger aviation,2035,kerosene,34.9582
+WC-ES,passenger aviation,2035,HEFA SAF,12.9725
+WC-ES,passenger aviation,2035,e-kerosene,2.5227
+WC-ES,passenger aviation,2035,hydrogen,0.4448
+WC-ES,passenger aviation,2036,kerosene,34.6909
+WC-ES,passenger aviation,2036,HEFA SAF,13.1851
+WC-ES,passenger aviation,2036,e-kerosene,2.5198
+WC-ES,passenger aviation,2036,hydrogen,0.5636
+WC-ES,passenger aviation,2037,kerosene,34.4996
+WC-ES,passenger aviation,2037,HEFA SAF,13.3403
+WC-ES,passenger aviation,2037,e-kerosene,2.5179
+WC-ES,passenger aviation,2037,hydrogen,0.6153
+WC-ES,passenger aviation,2038,kerosene,34.3769
+WC-ES,passenger aviation,2038,HEFA SAF,13.4667
+WC-ES,passenger aviation,2038,e-kerosene,2.5181
+WC-ES,passenger aviation,2038,hydrogen,0.616
+WC-ES,passenger aviation,2039,kerosene,34.3168
+WC-ES,passenger aviation,2039,HEFA SAF,13.5268
+WC-ES,passenger aviation,2039,e-kerosene,2.5181
+WC-ES,passenger aviation,2039,hydrogen,0.616
+WC-ES,passenger aviation,2040,kerosene,31.6956
+WC-ES,passenger aviation,2040,HEFA SAF,13.63
+WC-ES,passenger aviation,2040,e-kerosene,5.0362
+WC-ES,passenger aviation,2040,hydrogen,0.616
+WC-ES,passenger aviation,2041,kerosene,31.6394
+WC-ES,passenger aviation,2041,HEFA SAF,13.6861
+WC-ES,passenger aviation,2041,e-kerosene,5.0362
+WC-ES,passenger aviation,2041,hydrogen,0.616
+WC-ES,passenger aviation,2042,kerosene,31.554
+WC-ES,passenger aviation,2042,HEFA SAF,13.7715
+WC-ES,passenger aviation,2042,e-kerosene,5.0362
+WC-ES,passenger aviation,2042,hydrogen,0.616
+WC-ES,passenger aviation,2043,kerosene,31.4587
+WC-ES,passenger aviation,2043,HEFA SAF,13.8669
+WC-ES,passenger aviation,2043,e-kerosene,5.0362
+WC-ES,passenger aviation,2043,hydrogen,0.616
+WC-ES,passenger aviation,2044,kerosene,31.3847
+WC-ES,passenger aviation,2044,HEFA SAF,13.9408
+WC-ES,passenger aviation,2044,e-kerosene,5.0362
+WC-ES,passenger aviation,2044,hydrogen,0.616
+WC-ES,passenger aviation,2045,kerosene,28.7791
+WC-ES,passenger aviation,2045,HEFA SAF,14.0283
+WC-ES,passenger aviation,2045,e-kerosene,7.5543
+WC-ES,passenger aviation,2045,hydrogen,0.616
+WC-ES,passenger aviation,2046,kerosene,28.7415
+WC-ES,passenger aviation,2046,HEFA SAF,14.0659
+WC-ES,passenger aviation,2046,e-kerosene,7.5543
+WC-ES,passenger aviation,2046,hydrogen,0.616
+WC-ES,passenger aviation,2047,kerosene,28.7345
+WC-ES,passenger aviation,2047,HEFA SAF,14.0729
+WC-ES,passenger aviation,2047,e-kerosene,7.5543
+WC-ES,passenger aviation,2047,hydrogen,0.616
+WC-ES,passenger aviation,2048,kerosene,28.7074
+WC-ES,passenger aviation,2048,HEFA SAF,14.1001
+WC-ES,passenger aviation,2048,e-kerosene,7.5543
+WC-ES,passenger aviation,2048,hydrogen,0.616
+WC-ES,passenger aviation,2049,kerosene,28.7074
+WC-ES,passenger aviation,2049,HEFA SAF,14.1001
+WC-ES,passenger aviation,2049,e-kerosene,7.5543
+WC-ES,passenger aviation,2049,hydrogen,0.616
+WC-ES,passenger aviation,2050,kerosene,18.634
+WC-ES,passenger aviation,2050,HEFA SAF,14.1011
+WC-ES,passenger aviation,2050,e-kerosene,17.6266
+WC-ES,passenger aviation,2050,hydrogen,0.616
+WC-ES,air cargo,2025,kerosene,12.2367
+WC-ES,air cargo,2025,HEFA SAF,0.0
+WC-ES,air cargo,2025,e-kerosene,0.2945
+WC-ES,air cargo,2025,hydrogen,0.0
+WC-ES,air cargo,2026,kerosene,17.5809
+WC-ES,air cargo,2026,HEFA SAF,0.3268
+WC-ES,air cargo,2026,e-kerosene,0.431
+WC-ES,air cargo,2026,hydrogen,0.0
+WC-ES,air cargo,2027,kerosene,17.2652
+WC-ES,air cargo,2027,HEFA SAF,0.4789
+WC-ES,air cargo,2027,e-kerosene,0.427
+WC-ES,air cargo,2027,hydrogen,0.0
+WC-ES,air cargo,2028,kerosene,17.0208
+WC-ES,air cargo,2028,HEFA SAF,0.6577
+WC-ES,air cargo,2028,e-kerosene,0.4254
+WC-ES,air cargo,2028,hydrogen,0.0
+WC-ES,air cargo,2029,kerosene,16.7884
+WC-ES,air cargo,2029,HEFA SAF,0.8495
+WC-ES,air cargo,2029,e-kerosene,0.4245
+WC-ES,air cargo,2029,hydrogen,0.0
+WC-ES,air cargo,2030,kerosene,18.7702
+WC-ES,air cargo,2030,HEFA SAF,1.3785
+WC-ES,air cargo,2030,e-kerosene,0.4849
+WC-ES,air cargo,2030,hydrogen,0.1409
+WC-ES,air cargo,2031,kerosene,18.4346
+WC-ES,air cargo,2031,HEFA SAF,1.6018
+WC-ES,air cargo,2031,e-kerosene,0.4822
+WC-ES,air cargo,2031,hydrogen,0.1401
+WC-ES,air cargo,2032,kerosene,18.1658
+WC-ES,air cargo,2032,HEFA SAF,1.8191
+WC-ES,air cargo,2032,e-kerosene,0.4809
+WC-ES,air cargo,2032,hydrogen,0.1401
+WC-ES,air cargo,2033,kerosene,17.802
+WC-ES,air cargo,2033,HEFA SAF,2.0409
+WC-ES,air cargo,2033,e-kerosene,0.4775
+WC-ES,air cargo,2033,hydrogen,0.2514
+WC-ES,air cargo,2034,kerosene,17.5151
+WC-ES,air cargo,2034,HEFA SAF,2.2629
+WC-ES,air cargo,2034,e-kerosene,0.476
+WC-ES,air cargo,2034,hydrogen,0.3138
+WC-ES,air cargo,2035,kerosene,18.311
+WC-ES,air cargo,2035,HEFA SAF,3.8336
+WC-ES,air cargo,2035,e-kerosene,1.1655
+WC-ES,air cargo,2035,hydrogen,0.4763
+WC-ES,air cargo,2036,kerosene,18.0699
+WC-ES,air cargo,2036,HEFA SAF,3.7845
+WC-ES,air cargo,2036,e-kerosene,1.1502
+WC-ES,air cargo,2036,hydrogen,0.4743
+WC-ES,air cargo,2037,kerosene,18.0699
+WC-ES,air cargo,2037,HEFA SAF,3.7845
+WC-ES,air cargo,2037,e-kerosene,1.1502
+WC-ES,air cargo,2037,hydrogen,0.4743
+WC-ES,air cargo,2038,kerosene,18.0699
+WC-ES,air cargo,2038,HEFA SAF,3.7845
+WC-ES,air cargo,2038,e-kerosene,1.1502
+WC-ES,air cargo,2038,hydrogen,0.4743
+WC-ES,air cargo,2039,kerosene,18.0059
+WC-ES,air cargo,2039,HEFA SAF,3.8485
+WC-ES,air cargo,2039,e-kerosene,1.1502
+WC-ES,air cargo,2039,hydrogen,0.4743
+WC-ES,air cargo,2040,kerosene,16.8557
+WC-ES,air cargo,2040,HEFA SAF,3.8485
+WC-ES,air cargo,2040,e-kerosene,2.3005
+WC-ES,air cargo,2040,hydrogen,0.4743
+WC-ES,air cargo,2041,kerosene,16.7887
+WC-ES,air cargo,2041,HEFA SAF,3.9155
+WC-ES,air cargo,2041,e-kerosene,2.3005
+WC-ES,air cargo,2041,hydrogen,0.4743
+WC-ES,air cargo,2042,kerosene,16.7887
+WC-ES,air cargo,2042,HEFA SAF,3.9155
+WC-ES,air cargo,2042,e-kerosene,2.3005
+WC-ES,air cargo,2042,hydrogen,0.4743
+WC-ES,air cargo,2043,kerosene,16.823
+WC-ES,air cargo,2043,HEFA SAF,3.9688
+WC-ES,air cargo,2043,e-kerosene,2.3102
+WC-ES,air cargo,2043,hydrogen,0.4743
+WC-ES,air cargo,2044,kerosene,16.4189
+WC-ES,air cargo,2044,HEFA SAF,4.2469
+WC-ES,air cargo,2044,e-kerosene,2.2962
+WC-ES,air cargo,2044,hydrogen,0.4743
+WC-ES,air cargo,2045,kerosene,15.2708
+WC-ES,air cargo,2045,HEFA SAF,4.2469
+WC-ES,air cargo,2045,e-kerosene,3.4443
+WC-ES,air cargo,2045,hydrogen,0.4743
+WC-ES,air cargo,2046,kerosene,15.1767
+WC-ES,air cargo,2046,HEFA SAF,4.341
+WC-ES,air cargo,2046,e-kerosene,3.4443
+WC-ES,air cargo,2046,hydrogen,0.4743
+WC-ES,air cargo,2047,kerosene,14.3433
+WC-ES,air cargo,2047,HEFA SAF,5.1502
+WC-ES,air cargo,2047,e-kerosene,3.44
+WC-ES,air cargo,2047,hydrogen,0.4922
+WC-ES,air cargo,2048,kerosene,13.9871
+WC-ES,air cargo,2048,HEFA SAF,5.4862
+WC-ES,air cargo,2048,e-kerosene,3.4365
+WC-ES,air cargo,2048,hydrogen,0.5308
+WC-ES,air cargo,2049,kerosene,13.7014
+WC-ES,air cargo,2049,HEFA SAF,5.7608
+WC-ES,air cargo,2049,e-kerosene,3.4345
+WC-ES,air cargo,2049,hydrogen,0.5247
+WC-ES,air cargo,2050,kerosene,8.8522
+WC-ES,air cargo,2050,HEFA SAF,6.0307
+WC-ES,air cargo,2050,e-kerosene,8.0138
+WC-ES,air cargo,2050,hydrogen,0.5247
+WC-ES,maritime cargo,2025,marine diesel,15.5803
+WC-ES,maritime cargo,2025,LNG,0.0
+WC-ES,maritime cargo,2025,methanol,0.0
+WC-ES,maritime cargo,2025,biofuel,0.113
+WC-ES,maritime cargo,2025,electricity,0.0
+WC-ES,maritime cargo,2026,marine diesel,9.4293
+WC-ES,maritime cargo,2026,LNG,6.4203
+WC-ES,maritime cargo,2026,methanol,0.0
+WC-ES,maritime cargo,2026,biofuel,0.0
+WC-ES,maritime cargo,2026,electricity,2.1326
+WC-ES,maritime cargo,2027,marine diesel,8.3117
+WC-ES,maritime cargo,2027,LNG,5.1304
+WC-ES,maritime cargo,2027,methanol,0.0
+WC-ES,maritime cargo,2027,biofuel,0.0
+WC-ES,maritime cargo,2027,electricity,1.8957
+WC-ES,maritime cargo,2028,marine diesel,8.241
+WC-ES,maritime cargo,2028,LNG,5.0873
+WC-ES,maritime cargo,2028,methanol,0.0
+WC-ES,maritime cargo,2028,biofuel,0.0
+WC-ES,maritime cargo,2028,electricity,1.8798
+WC-ES,maritime cargo,2029,marine diesel,8.1712
+WC-ES,maritime cargo,2029,LNG,5.0443
+WC-ES,maritime cargo,2029,methanol,0.0
+WC-ES,maritime cargo,2029,biofuel,0.0
+WC-ES,maritime cargo,2029,electricity,1.8639
+WC-ES,maritime cargo,2030,marine diesel,8.1014
+WC-ES,maritime cargo,2030,LNG,5.0012
+WC-ES,maritime cargo,2030,methanol,0.0
+WC-ES,maritime cargo,2030,biofuel,0.0
+WC-ES,maritime cargo,2030,electricity,1.8479
+WC-ES,maritime cargo,2031,marine diesel,8.0982
+WC-ES,maritime cargo,2031,LNG,4.9992
+WC-ES,maritime cargo,2031,methanol,0.0
+WC-ES,maritime cargo,2031,biofuel,0.0
+WC-ES,maritime cargo,2031,electricity,1.8472
+WC-ES,maritime cargo,2032,marine diesel,8.0949
+WC-ES,maritime cargo,2032,LNG,4.9972
+WC-ES,maritime cargo,2032,methanol,0.0
+WC-ES,maritime cargo,2032,biofuel,0.0
+WC-ES,maritime cargo,2032,electricity,1.8465
+WC-ES,maritime cargo,2033,marine diesel,8.0797
+WC-ES,maritime cargo,2033,LNG,5.0109
+WC-ES,maritime cargo,2033,methanol,0.0
+WC-ES,maritime cargo,2033,biofuel,0.0
+WC-ES,maritime cargo,2033,electricity,1.8457
+WC-ES,maritime cargo,2034,marine diesel,8.0764
+WC-ES,maritime cargo,2034,LNG,5.0089
+WC-ES,maritime cargo,2034,methanol,0.0
+WC-ES,maritime cargo,2034,biofuel,0.0
+WC-ES,maritime cargo,2034,electricity,1.845
+WC-ES,maritime cargo,2035,marine diesel,8.0732
+WC-ES,maritime cargo,2035,LNG,5.0068
+WC-ES,maritime cargo,2035,methanol,0.0
+WC-ES,maritime cargo,2035,biofuel,0.0
+WC-ES,maritime cargo,2035,electricity,1.8442
+WC-ES,maritime cargo,2036,marine diesel,8.0567
+WC-ES,maritime cargo,2036,LNG,1.0917
+WC-ES,maritime cargo,2036,methanol,3.905
+WC-ES,maritime cargo,2036,biofuel,0.0
+WC-ES,maritime cargo,2036,electricity,1.8405
+WC-ES,maritime cargo,2037,marine diesel,8.0403
+WC-ES,maritime cargo,2037,LNG,1.0895
+WC-ES,maritime cargo,2037,methanol,3.897
+WC-ES,maritime cargo,2037,biofuel,0.0
+WC-ES,maritime cargo,2037,electricity,1.8367
+WC-ES,maritime cargo,2038,marine diesel,8.0238
+WC-ES,maritime cargo,2038,LNG,1.0872
+WC-ES,maritime cargo,2038,methanol,3.889
+WC-ES,maritime cargo,2038,biofuel,0.0
+WC-ES,maritime cargo,2038,electricity,1.833
+WC-ES,maritime cargo,2039,marine diesel,8.0074
+WC-ES,maritime cargo,2039,LNG,1.085
+WC-ES,maritime cargo,2039,methanol,3.8811
+WC-ES,maritime cargo,2039,biofuel,0.0
+WC-ES,maritime cargo,2039,electricity,1.8292
+WC-ES,maritime cargo,2040,marine diesel,7.991
+WC-ES,maritime cargo,2040,LNG,1.0828
+WC-ES,maritime cargo,2040,methanol,3.8731
+WC-ES,maritime cargo,2040,biofuel,0.0
+WC-ES,maritime cargo,2040,electricity,1.8255
+WC-ES,maritime cargo,2041,marine diesel,8.014
+WC-ES,maritime cargo,2041,LNG,1.0859
+WC-ES,maritime cargo,2041,methanol,3.8843
+WC-ES,maritime cargo,2041,biofuel,0.0
+WC-ES,maritime cargo,2041,electricity,1.8307
+WC-ES,maritime cargo,2042,marine diesel,8.0371
+WC-ES,maritime cargo,2042,LNG,1.089
+WC-ES,maritime cargo,2042,methanol,3.8954
+WC-ES,maritime cargo,2042,biofuel,0.0
+WC-ES,maritime cargo,2042,electricity,1.836
+WC-ES,maritime cargo,2043,marine diesel,8.0602
+WC-ES,maritime cargo,2043,LNG,1.0921
+WC-ES,maritime cargo,2043,methanol,3.9066
+WC-ES,maritime cargo,2043,biofuel,0.0
+WC-ES,maritime cargo,2043,electricity,1.8413
+WC-ES,maritime cargo,2044,marine diesel,8.0832
+WC-ES,maritime cargo,2044,LNG,1.0953
+WC-ES,maritime cargo,2044,methanol,3.9178
+WC-ES,maritime cargo,2044,biofuel,0.0
+WC-ES,maritime cargo,2044,electricity,1.8465
+WC-ES,maritime cargo,2045,marine diesel,8.1063
+WC-ES,maritime cargo,2045,LNG,1.0984
+WC-ES,maritime cargo,2045,methanol,3.929
+WC-ES,maritime cargo,2045,biofuel,0.0
+WC-ES,maritime cargo,2045,electricity,1.8518
+WC-ES,maritime cargo,2046,marine diesel,8.1148
+WC-ES,maritime cargo,2046,LNG,1.0995
+WC-ES,maritime cargo,2046,methanol,3.9331
+WC-ES,maritime cargo,2046,biofuel,0.0
+WC-ES,maritime cargo,2046,electricity,1.8537
+WC-ES,maritime cargo,2047,marine diesel,8.1233
+WC-ES,maritime cargo,2047,LNG,1.1007
+WC-ES,maritime cargo,2047,methanol,3.9372
+WC-ES,maritime cargo,2047,biofuel,0.0
+WC-ES,maritime cargo,2047,electricity,1.8557
+WC-ES,maritime cargo,2048,marine diesel,8.1318
+WC-ES,maritime cargo,2048,LNG,1.1018
+WC-ES,maritime cargo,2048,methanol,3.9413
+WC-ES,maritime cargo,2048,biofuel,0.0
+WC-ES,maritime cargo,2048,electricity,1.8576
+WC-ES,maritime cargo,2049,marine diesel,8.1403
+WC-ES,maritime cargo,2049,LNG,1.103
+WC-ES,maritime cargo,2049,methanol,3.9455
+WC-ES,maritime cargo,2049,biofuel,0.0
+WC-ES,maritime cargo,2049,electricity,1.8596
+WC-ES,maritime cargo,2050,marine diesel,8.1488
+WC-ES,maritime cargo,2050,LNG,1.1042
+WC-ES,maritime cargo,2050,methanol,3.9496
+WC-ES,maritime cargo,2050,biofuel,0.0
+WC-ES,maritime cargo,2050,electricity,1.8615

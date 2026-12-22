@@ -1,0 +1,1041 @@
+case,year,source,electricity_twh
+AN–ExPol,2025,aviation PtL (passenger),2.2093
+AN–ExPol,2025,aviation PtL (air cargo),0.6135
+AN–ExPol,2025,hydrogen (electrolysis),0.0
+AN–ExPol,2025,maritime direct charging,0.0
+AN–ExPol,2025,TOTAL,2.8228
+AN–ExPol,2026,aviation PtL (passenger),2.576
+AN–ExPol,2026,aviation PtL (air cargo),0.8978
+AN–ExPol,2026,hydrogen (electrolysis),0.0
+AN–ExPol,2026,maritime direct charging,2.2449
+AN–ExPol,2026,TOTAL,5.7187
+AN–ExPol,2027,aviation PtL (passenger),2.5569
+AN–ExPol,2027,aviation PtL (air cargo),0.8896
+AN–ExPol,2027,hydrogen (electrolysis),0.0
+AN–ExPol,2027,maritime direct charging,1.9955
+AN–ExPol,2027,TOTAL,5.442
+AN–ExPol,2028,aviation PtL (passenger),2.5569
+AN–ExPol,2028,aviation PtL (air cargo),0.8863
+AN–ExPol,2028,hydrogen (electrolysis),0.0
+AN–ExPol,2028,maritime direct charging,1.9787
+AN–ExPol,2028,TOTAL,5.4219
+AN–ExPol,2029,aviation PtL (passenger),2.5569
+AN–ExPol,2029,aviation PtL (air cargo),0.8843
+AN–ExPol,2029,hydrogen (electrolysis),0.0
+AN–ExPol,2029,maritime direct charging,1.962
+AN–ExPol,2029,TOTAL,5.4032
+AN–ExPol,2030,aviation PtL (passenger),2.5028
+AN–ExPol,2030,aviation PtL (air cargo),1.0102
+AN–ExPol,2030,hydrogen (electrolysis),0.2072
+AN–ExPol,2030,maritime direct charging,1.9452
+AN–ExPol,2030,TOTAL,5.6654
+AN–ExPol,2031,aviation PtL (passenger),2.5028
+AN–ExPol,2031,aviation PtL (air cargo),1.0046
+AN–ExPol,2031,hydrogen (electrolysis),0.2061
+AN–ExPol,2031,maritime direct charging,1.9444
+AN–ExPol,2031,TOTAL,5.6579
+AN–ExPol,2032,aviation PtL (passenger),2.5028
+AN–ExPol,2032,aviation PtL (air cargo),1.002
+AN–ExPol,2032,hydrogen (electrolysis),0.2061
+AN–ExPol,2032,maritime direct charging,1.9436
+AN–ExPol,2032,TOTAL,5.6545
+AN–ExPol,2033,aviation PtL (passenger),2.5028
+AN–ExPol,2033,aviation PtL (air cargo),1.002
+AN–ExPol,2033,hydrogen (electrolysis),0.2061
+AN–ExPol,2033,maritime direct charging,1.9429
+AN–ExPol,2033,TOTAL,5.6537
+AN–ExPol,2034,aviation PtL (passenger),2.5028
+AN–ExPol,2034,aviation PtL (air cargo),1.002
+AN–ExPol,2034,hydrogen (electrolysis),0.2061
+AN–ExPol,2034,maritime direct charging,1.9421
+AN–ExPol,2034,TOTAL,5.653
+AN–ExPol,2035,aviation PtL (passenger),5.3019
+AN–ExPol,2035,aviation PtL (air cargo),2.4504
+AN–ExPol,2035,hydrogen (electrolysis),0.4736
+AN–ExPol,2035,maritime direct charging,1.9413
+AN–ExPol,2035,TOTAL,10.1672
+AN–ExPol,2036,aviation PtL (passenger),5.3019
+AN–ExPol,2036,aviation PtL (air cargo),2.4174
+AN–ExPol,2036,hydrogen (electrolysis),0.4681
+AN–ExPol,2036,maritime direct charging,1.9374
+AN–ExPol,2036,TOTAL,10.1247
+AN–ExPol,2037,aviation PtL (passenger),5.3019
+AN–ExPol,2037,aviation PtL (air cargo),2.4174
+AN–ExPol,2037,hydrogen (electrolysis),0.4681
+AN–ExPol,2037,maritime direct charging,1.9334
+AN–ExPol,2037,TOTAL,10.1208
+AN–ExPol,2038,aviation PtL (passenger),5.3019
+AN–ExPol,2038,aviation PtL (air cargo),2.4174
+AN–ExPol,2038,hydrogen (electrolysis),0.4681
+AN–ExPol,2038,maritime direct charging,1.9294
+AN–ExPol,2038,TOTAL,10.1168
+AN–ExPol,2039,aviation PtL (passenger),5.3018
+AN–ExPol,2039,aviation PtL (air cargo),2.4174
+AN–ExPol,2039,hydrogen (electrolysis),0.4681
+AN–ExPol,2039,maritime direct charging,1.9255
+AN–ExPol,2039,TOTAL,10.1128
+AN–ExPol,2040,aviation PtL (passenger),10.603
+AN–ExPol,2040,aviation PtL (air cargo),4.8348
+AN–ExPol,2040,hydrogen (electrolysis),0.4681
+AN–ExPol,2040,maritime direct charging,1.9215
+AN–ExPol,2040,TOTAL,17.8275
+AN–ExPol,2041,aviation PtL (passenger),10.603
+AN–ExPol,2041,aviation PtL (air cargo),4.8348
+AN–ExPol,2041,hydrogen (electrolysis),0.4681
+AN–ExPol,2041,maritime direct charging,1.9271
+AN–ExPol,2041,TOTAL,17.833
+AN–ExPol,2042,aviation PtL (passenger),10.603
+AN–ExPol,2042,aviation PtL (air cargo),4.8348
+AN–ExPol,2042,hydrogen (electrolysis),0.4681
+AN–ExPol,2042,maritime direct charging,1.9326
+AN–ExPol,2042,TOTAL,17.8386
+AN–ExPol,2043,aviation PtL (passenger),10.603
+AN–ExPol,2043,aviation PtL (air cargo),4.8551
+AN–ExPol,2043,hydrogen (electrolysis),0.4681
+AN–ExPol,2043,maritime direct charging,1.9382
+AN–ExPol,2043,TOTAL,17.8644
+AN–ExPol,2044,aviation PtL (passenger),10.603
+AN–ExPol,2044,aviation PtL (air cargo),4.8259
+AN–ExPol,2044,hydrogen (electrolysis),0.4681
+AN–ExPol,2044,maritime direct charging,1.9437
+AN–ExPol,2044,TOTAL,17.8408
+AN–ExPol,2045,aviation PtL (passenger),15.9046
+AN–ExPol,2045,aviation PtL (air cargo),7.2158
+AN–ExPol,2045,hydrogen (electrolysis),0.5363
+AN–ExPol,2045,maritime direct charging,1.9493
+AN–ExPol,2045,TOTAL,25.606
+AN–ExPol,2046,aviation PtL (passenger),15.9046
+AN–ExPol,2046,aviation PtL (air cargo),7.1857
+AN–ExPol,2046,hydrogen (electrolysis),0.6682
+AN–ExPol,2046,maritime direct charging,1.9513
+AN–ExPol,2046,TOTAL,25.7097
+AN–ExPol,2047,aviation PtL (passenger),15.9046
+AN–ExPol,2047,aviation PtL (air cargo),7.1844
+AN–ExPol,2047,hydrogen (electrolysis),0.6658
+AN–ExPol,2047,maritime direct charging,1.9534
+AN–ExPol,2047,TOTAL,25.7081
+AN–ExPol,2048,aviation PtL (passenger),15.9046
+AN–ExPol,2048,aviation PtL (air cargo),7.1844
+AN–ExPol,2048,hydrogen (electrolysis),0.6658
+AN–ExPol,2048,maritime direct charging,1.9554
+AN–ExPol,2048,TOTAL,25.7102
+AN–ExPol,2049,aviation PtL (passenger),15.9046
+AN–ExPol,2049,aviation PtL (air cargo),7.1844
+AN–ExPol,2049,hydrogen (electrolysis),0.6658
+AN–ExPol,2049,maritime direct charging,1.9574
+AN–ExPol,2049,TOTAL,25.7122
+AN–ExPol,2050,aviation PtL (passenger),37.1107
+AN–ExPol,2050,aviation PtL (air cargo),16.7635
+AN–ExPol,2050,hydrogen (electrolysis),0.6658
+AN–ExPol,2050,maritime direct charging,1.9595
+AN–ExPol,2050,TOTAL,56.4995
+AN–Elec,2025,aviation PtL (passenger),1.0545
+AN–Elec,2025,aviation PtL (air cargo),0.2928
+AN–Elec,2025,hydrogen (electrolysis),0.0
+AN–Elec,2025,maritime direct charging,0.0
+AN–Elec,2025,TOTAL,1.3473
+AN–Elec,2026,aviation PtL (passenger),1.2295
+AN–Elec,2026,aviation PtL (air cargo),0.4285
+AN–Elec,2026,hydrogen (electrolysis),0.0
+AN–Elec,2026,maritime direct charging,2.2449
+AN–Elec,2026,TOTAL,3.9029
+AN–Elec,2027,aviation PtL (passenger),1.2204
+AN–Elec,2027,aviation PtL (air cargo),0.4246
+AN–Elec,2027,hydrogen (electrolysis),0.0
+AN–Elec,2027,maritime direct charging,1.9572
+AN–Elec,2027,TOTAL,3.6022
+AN–Elec,2028,aviation PtL (passenger),1.2204
+AN–Elec,2028,aviation PtL (air cargo),0.423
+AN–Elec,2028,hydrogen (electrolysis),0.0
+AN–Elec,2028,maritime direct charging,1.9213
+AN–Elec,2028,TOTAL,3.5648
+AN–Elec,2029,aviation PtL (passenger),1.2204
+AN–Elec,2029,aviation PtL (air cargo),0.4221
+AN–Elec,2029,hydrogen (electrolysis),0.0
+AN–Elec,2029,maritime direct charging,1.8855
+AN–Elec,2029,TOTAL,3.5279
+AN–Elec,2030,aviation PtL (passenger),1.2287
+AN–Elec,2030,aviation PtL (air cargo),0.5158
+AN–Elec,2030,hydrogen (electrolysis),0.2072
+AN–Elec,2030,maritime direct charging,1.8496
+AN–Elec,2030,TOTAL,3.8013
+AN–Elec,2031,aviation PtL (passenger),1.2287
+AN–Elec,2031,aviation PtL (air cargo),0.513
+AN–Elec,2031,hydrogen (electrolysis),0.2061
+AN–Elec,2031,maritime direct charging,1.8111
+AN–Elec,2031,TOTAL,3.7588
+AN–Elec,2032,aviation PtL (passenger),2.0478
+AN–Elec,2032,aviation PtL (air cargo),0.8527
+AN–Elec,2032,hydrogen (electrolysis),0.2061
+AN–Elec,2032,maritime direct charging,1.7726
+AN–Elec,2032,TOTAL,4.8792
+AN–Elec,2033,aviation PtL (passenger),2.0478
+AN–Elec,2033,aviation PtL (air cargo),0.8527
+AN–Elec,2033,hydrogen (electrolysis),0.2061
+AN–Elec,2033,maritime direct charging,1.7341
+AN–Elec,2033,TOTAL,4.8407
+AN–Elec,2034,aviation PtL (passenger),2.0388
+AN–Elec,2034,aviation PtL (air cargo),0.8496
+AN–Elec,2034,hydrogen (electrolysis),0.3042
+AN–Elec,2034,maritime direct charging,1.6956
+AN–Elec,2034,TOTAL,4.8883
+AN–Elec,2035,aviation PtL (passenger),4.593
+AN–Elec,2035,aviation PtL (air cargo),2.4352
+AN–Elec,2035,hydrogen (electrolysis),0.8134
+AN–Elec,2035,maritime direct charging,1.6571
+AN–Elec,2035,TOTAL,9.4986
+AN–Elec,2036,aviation PtL (passenger),4.5997
+AN–Elec,2036,aviation PtL (air cargo),2.3955
+AN–Elec,2036,hydrogen (electrolysis),0.8688
+AN–Elec,2036,maritime direct charging,1.9374
+AN–Elec,2036,TOTAL,9.8014
+AN–Elec,2037,aviation PtL (passenger),4.5945
+AN–Elec,2037,aviation PtL (air cargo),2.3963
+AN–Elec,2037,hydrogen (electrolysis),0.8736
+AN–Elec,2037,maritime direct charging,1.6802
+AN–Elec,2037,TOTAL,9.5447
+AN–Elec,2038,aviation PtL (passenger),4.5943
+AN–Elec,2038,aviation PtL (air cargo),2.3963
+AN–Elec,2038,hydrogen (electrolysis),0.8736
+AN–Elec,2038,maritime direct charging,1.6522
+AN–Elec,2038,TOTAL,9.5165
+AN–Elec,2039,aviation PtL (passenger),4.5944
+AN–Elec,2039,aviation PtL (air cargo),2.3963
+AN–Elec,2039,hydrogen (electrolysis),0.8736
+AN–Elec,2039,maritime direct charging,1.6243
+AN–Elec,2039,TOTAL,9.4887
+AN–Elec,2040,aviation PtL (passenger),9.1889
+AN–Elec,2040,aviation PtL (air cargo),4.7926
+AN–Elec,2040,hydrogen (electrolysis),0.8736
+AN–Elec,2040,maritime direct charging,1.5963
+AN–Elec,2040,TOTAL,16.4515
+AN–Elec,2041,aviation PtL (passenger),9.1842
+AN–Elec,2041,aviation PtL (air cargo),4.7926
+AN–Elec,2041,hydrogen (electrolysis),0.8736
+AN–Elec,2041,maritime direct charging,1.5895
+AN–Elec,2041,TOTAL,16.44
+AN–Elec,2042,aviation PtL (passenger),9.1842
+AN–Elec,2042,aviation PtL (air cargo),4.7926
+AN–Elec,2042,hydrogen (electrolysis),0.8736
+AN–Elec,2042,maritime direct charging,1.5827
+AN–Elec,2042,TOTAL,16.4332
+AN–Elec,2043,aviation PtL (passenger),9.1842
+AN–Elec,2043,aviation PtL (air cargo),4.8129
+AN–Elec,2043,hydrogen (electrolysis),0.8736
+AN–Elec,2043,maritime direct charging,1.5759
+AN–Elec,2043,TOTAL,16.4466
+AN–Elec,2044,aviation PtL (passenger),9.1842
+AN–Elec,2044,aviation PtL (air cargo),4.7838
+AN–Elec,2044,hydrogen (electrolysis),0.8736
+AN–Elec,2044,maritime direct charging,1.5691
+AN–Elec,2044,TOTAL,16.4107
+AN–Elec,2045,aviation PtL (passenger),19.2198
+AN–Elec,2045,aviation PtL (air cargo),9.9016
+AN–Elec,2045,hydrogen (electrolysis),0.8736
+AN–Elec,2045,maritime direct charging,1.5623
+AN–Elec,2045,TOTAL,31.5573
+AN–Elec,2046,aviation PtL (passenger),19.2998
+AN–Elec,2046,aviation PtL (air cargo),9.9016
+AN–Elec,2046,hydrogen (electrolysis),0.8736
+AN–Elec,2046,maritime direct charging,1.9513
+AN–Elec,2046,TOTAL,32.0263
+AN–Elec,2047,aviation PtL (passenger),19.2999
+AN–Elec,2047,aviation PtL (air cargo),9.9016
+AN–Elec,2047,hydrogen (electrolysis),0.8736
+AN–Elec,2047,maritime direct charging,1.5856
+AN–Elec,2047,TOTAL,31.6607
+AN–Elec,2048,aviation PtL (passenger),19.387
+AN–Elec,2048,aviation PtL (air cargo),9.9016
+AN–Elec,2048,hydrogen (electrolysis),0.8736
+AN–Elec,2048,maritime direct charging,1.5973
+AN–Elec,2048,TOTAL,31.7595
+AN–Elec,2049,aviation PtL (passenger),19.7093
+AN–Elec,2049,aviation PtL (air cargo),9.9016
+AN–Elec,2049,hydrogen (electrolysis),0.8736
+AN–Elec,2049,maritime direct charging,1.609
+AN–Elec,2049,TOTAL,32.0935
+AN–Elec,2050,aviation PtL (passenger),33.3474
+AN–Elec,2050,aviation PtL (air cargo),16.7432
+AN–Elec,2050,hydrogen (electrolysis),0.8736
+AN–Elec,2050,maritime direct charging,1.6206
+AN–Elec,2050,TOTAL,52.5848
+AN–H₂,2025,aviation PtL (passenger),1.0806
+AN–H₂,2025,aviation PtL (air cargo),0.3001
+AN–H₂,2025,hydrogen (electrolysis),0.0
+AN–H₂,2025,maritime direct charging,0.0
+AN–H₂,2025,TOTAL,1.3807
+AN–H₂,2026,aviation PtL (passenger),1.26
+AN–H₂,2026,aviation PtL (air cargo),0.4392
+AN–H₂,2026,hydrogen (electrolysis),0.0
+AN–H₂,2026,maritime direct charging,2.2449
+AN–H₂,2026,TOTAL,3.944
+AN–H₂,2027,aviation PtL (passenger),1.2507
+AN–H₂,2027,aviation PtL (air cargo),0.4351
+AN–H₂,2027,hydrogen (electrolysis),0.0
+AN–H₂,2027,maritime direct charging,1.9739
+AN–H₂,2027,TOTAL,3.6597
+AN–H₂,2028,aviation PtL (passenger),1.2507
+AN–H₂,2028,aviation PtL (air cargo),0.4335
+AN–H₂,2028,hydrogen (electrolysis),0.0
+AN–H₂,2028,maritime direct charging,1.9464
+AN–H₂,2028,TOTAL,3.6306
+AN–H₂,2029,aviation PtL (passenger),1.2507
+AN–H₂,2029,aviation PtL (air cargo),0.4325
+AN–H₂,2029,hydrogen (electrolysis),0.0
+AN–H₂,2029,maritime direct charging,1.9188
+AN–H₂,2029,TOTAL,3.602
+AN–H₂,2030,aviation PtL (passenger),1.2466
+AN–H₂,2030,aviation PtL (air cargo),0.5158
+AN–H₂,2030,hydrogen (electrolysis),0.2072
+AN–H₂,2030,maritime direct charging,1.8913
+AN–H₂,2030,TOTAL,3.861
+AN–H₂,2031,aviation PtL (passenger),1.2466
+AN–H₂,2031,aviation PtL (air cargo),0.513
+AN–H₂,2031,hydrogen (electrolysis),0.2061
+AN–H₂,2031,maritime direct charging,1.8402
+AN–H₂,2031,TOTAL,3.8058
+AN–H₂,2032,aviation PtL (passenger),2.0777
+AN–H₂,2032,aviation PtL (air cargo),0.8527
+AN–H₂,2032,hydrogen (electrolysis),0.2061
+AN–H₂,2032,maritime direct charging,1.7891
+AN–H₂,2032,TOTAL,4.9256
+AN–H₂,2033,aviation PtL (passenger),2.0777
+AN–H₂,2033,aviation PtL (air cargo),0.8527
+AN–H₂,2033,hydrogen (electrolysis),0.2061
+AN–H₂,2033,maritime direct charging,1.738
+AN–H₂,2033,TOTAL,4.8745
+AN–H₂,2034,aviation PtL (passenger),2.0724
+AN–H₂,2034,aviation PtL (air cargo),0.8496
+AN–H₂,2034,hydrogen (electrolysis),0.3042
+AN–H₂,2034,maritime direct charging,1.6868
+AN–H₂,2034,TOTAL,4.913
+AN–H₂,2035,aviation PtL (passenger),4.5216
+AN–H₂,2035,aviation PtL (air cargo),2.4352
+AN–H₂,2035,hydrogen (electrolysis),0.8996
+AN–H₂,2035,maritime direct charging,1.6357
+AN–H₂,2035,TOTAL,9.4921
+AN–H₂,2036,aviation PtL (passenger),4.5243
+AN–H₂,2036,aviation PtL (air cargo),2.3955
+AN–H₂,2036,hydrogen (electrolysis),1.0306
+AN–H₂,2036,maritime direct charging,1.9374
+AN–H₂,2036,TOTAL,9.8878
+AN–H₂,2037,aviation PtL (passenger),4.5194
+AN–H₂,2037,aviation PtL (air cargo),2.3963
+AN–H₂,2037,hydrogen (electrolysis),1.0362
+AN–H₂,2037,maritime direct charging,1.6548
+AN–H₂,2037,TOTAL,9.6067
+AN–H₂,2038,aviation PtL (passenger),4.5193
+AN–H₂,2038,aviation PtL (air cargo),2.3963
+AN–H₂,2038,hydrogen (electrolysis),1.0362
+AN–H₂,2038,maritime direct charging,1.6219
+AN–H₂,2038,TOTAL,9.5737
+AN–H₂,2039,aviation PtL (passenger),4.5192
+AN–H₂,2039,aviation PtL (air cargo),2.3963
+AN–H₂,2039,hydrogen (electrolysis),1.0362
+AN–H₂,2039,maritime direct charging,1.5889
+AN–H₂,2039,TOTAL,9.5407
+AN–H₂,2040,aviation PtL (passenger),9.0385
+AN–H₂,2040,aviation PtL (air cargo),4.7926
+AN–H₂,2040,hydrogen (electrolysis),1.0362
+AN–H₂,2040,maritime direct charging,1.556
+AN–H₂,2040,TOTAL,16.4233
+AN–H₂,2041,aviation PtL (passenger),9.0395
+AN–H₂,2041,aviation PtL (air cargo),4.7926
+AN–H₂,2041,hydrogen (electrolysis),1.0362
+AN–H₂,2041,maritime direct charging,1.5457
+AN–H₂,2041,TOTAL,16.4139
+AN–H₂,2042,aviation PtL (passenger),9.0333
+AN–H₂,2042,aviation PtL (air cargo),4.7926
+AN–H₂,2042,hydrogen (electrolysis),1.0362
+AN–H₂,2042,maritime direct charging,1.5354
+AN–H₂,2042,TOTAL,16.3975
+AN–H₂,2043,aviation PtL (passenger),9.0333
+AN–H₂,2043,aviation PtL (air cargo),4.8129
+AN–H₂,2043,hydrogen (electrolysis),1.0362
+AN–H₂,2043,maritime direct charging,1.525
+AN–H₂,2043,TOTAL,16.4075
+AN–H₂,2044,aviation PtL (passenger),9.0333
+AN–H₂,2044,aviation PtL (air cargo),4.7838
+AN–H₂,2044,hydrogen (electrolysis),1.0362
+AN–H₂,2044,maritime direct charging,1.5147
+AN–H₂,2044,TOTAL,16.368
+AN–H₂,2045,aviation PtL (passenger),35.369
+AN–H₂,2045,aviation PtL (air cargo),18.5024
+AN–H₂,2045,hydrogen (electrolysis),1.0362
+AN–H₂,2045,maritime direct charging,1.5044
+AN–H₂,2045,TOTAL,56.412
+AN–H₂,2046,aviation PtL (passenger),35.533
+AN–H₂,2046,aviation PtL (air cargo),18.5024
+AN–H₂,2046,hydrogen (electrolysis),1.0362
+AN–H₂,2046,maritime direct charging,1.9513
+AN–H₂,2046,TOTAL,57.0228
+AN–H₂,2047,aviation PtL (passenger),35.5331
+AN–H₂,2047,aviation PtL (air cargo),18.5024
+AN–H₂,2047,hydrogen (electrolysis),1.0362
+AN–H₂,2047,maritime direct charging,1.5152
+AN–H₂,2047,TOTAL,56.5868
+AN–H₂,2048,aviation PtL (passenger),35.6052
+AN–H₂,2048,aviation PtL (air cargo),18.5024
+AN–H₂,2048,hydrogen (electrolysis),1.0362
+AN–H₂,2048,maritime direct charging,1.5205
+AN–H₂,2048,TOTAL,56.6643
+AN–H₂,2049,aviation PtL (passenger),35.7112
+AN–H₂,2049,aviation PtL (air cargo),18.5024
+AN–H₂,2049,hydrogen (electrolysis),1.0362
+AN–H₂,2049,maritime direct charging,1.5259
+AN–H₂,2049,TOTAL,56.7756
+AN–H₂,2050,aviation PtL (passenger),36.3709
+AN–H₂,2050,aviation PtL (air cargo),18.5024
+AN–H₂,2050,hydrogen (electrolysis),1.0362
+AN–H₂,2050,maritime direct charging,1.5313
+AN–H₂,2050,TOTAL,57.4407
+AN–Mix,2025,aviation PtL (passenger),1.0034
+AN–Mix,2025,aviation PtL (air cargo),0.2786
+AN–Mix,2025,hydrogen (electrolysis),0.0
+AN–Mix,2025,maritime direct charging,0.0
+AN–Mix,2025,TOTAL,1.282
+AN–Mix,2026,aviation PtL (passenger),1.1699
+AN–Mix,2026,aviation PtL (air cargo),0.4078
+AN–Mix,2026,hydrogen (electrolysis),0.0
+AN–Mix,2026,maritime direct charging,2.2449
+AN–Mix,2026,TOTAL,3.8225
+AN–Mix,2027,aviation PtL (passenger),1.1612
+AN–Mix,2027,aviation PtL (air cargo),0.404
+AN–Mix,2027,hydrogen (electrolysis),0.0
+AN–Mix,2027,maritime direct charging,1.9695
+AN–Mix,2027,TOTAL,3.5348
+AN–Mix,2028,aviation PtL (passenger),1.1612
+AN–Mix,2028,aviation PtL (air cargo),0.4025
+AN–Mix,2028,hydrogen (electrolysis),0.0
+AN–Mix,2028,maritime direct charging,1.9398
+AN–Mix,2028,TOTAL,3.5036
+AN–Mix,2029,aviation PtL (passenger),1.1612
+AN–Mix,2029,aviation PtL (air cargo),0.4016
+AN–Mix,2029,hydrogen (electrolysis),0.0
+AN–Mix,2029,maritime direct charging,1.9101
+AN–Mix,2029,TOTAL,3.473
+AN–Mix,2030,aviation PtL (passenger),1.2424
+AN–Mix,2030,aviation PtL (air cargo),0.5158
+AN–Mix,2030,hydrogen (electrolysis),0.2072
+AN–Mix,2030,maritime direct charging,1.8804
+AN–Mix,2030,TOTAL,3.8459
+AN–Mix,2031,aviation PtL (passenger),1.2424
+AN–Mix,2031,aviation PtL (air cargo),0.513
+AN–Mix,2031,hydrogen (electrolysis),0.2061
+AN–Mix,2031,maritime direct charging,1.8467
+AN–Mix,2031,TOTAL,3.8081
+AN–Mix,2032,aviation PtL (passenger),2.0707
+AN–Mix,2032,aviation PtL (air cargo),0.8527
+AN–Mix,2032,hydrogen (electrolysis),0.2061
+AN–Mix,2032,maritime direct charging,1.8129
+AN–Mix,2032,TOTAL,4.9424
+AN–Mix,2033,aviation PtL (passenger),2.0707
+AN–Mix,2033,aviation PtL (air cargo),0.8527
+AN–Mix,2033,hydrogen (electrolysis),0.2061
+AN–Mix,2033,maritime direct charging,1.7792
+AN–Mix,2033,TOTAL,4.9087
+AN–Mix,2034,aviation PtL (passenger),2.0643
+AN–Mix,2034,aviation PtL (air cargo),0.8496
+AN–Mix,2034,hydrogen (electrolysis),0.3042
+AN–Mix,2034,maritime direct charging,1.7455
+AN–Mix,2034,TOTAL,4.9636
+AN–Mix,2035,aviation PtL (passenger),4.7142
+AN–Mix,2035,aviation PtL (air cargo),2.4352
+AN–Mix,2035,hydrogen (electrolysis),0.8189
+AN–Mix,2035,maritime direct charging,1.7117
+AN–Mix,2035,TOTAL,9.6799
+AN–Mix,2036,aviation PtL (passenger),4.7201
+AN–Mix,2036,aviation PtL (air cargo),2.3955
+AN–Mix,2036,hydrogen (electrolysis),0.8744
+AN–Mix,2036,maritime direct charging,1.9374
+AN–Mix,2036,TOTAL,9.9273
+AN–Mix,2037,aviation PtL (passenger),4.7158
+AN–Mix,2037,aviation PtL (air cargo),2.3963
+AN–Mix,2037,hydrogen (electrolysis),0.8792
+AN–Mix,2037,maritime direct charging,1.72
+AN–Mix,2037,TOTAL,9.7113
+AN–Mix,2038,aviation PtL (passenger),4.7156
+AN–Mix,2038,aviation PtL (air cargo),2.3963
+AN–Mix,2038,hydrogen (electrolysis),0.8792
+AN–Mix,2038,maritime direct charging,1.6922
+AN–Mix,2038,TOTAL,9.6833
+AN–Mix,2039,aviation PtL (passenger),4.7157
+AN–Mix,2039,aviation PtL (air cargo),2.3963
+AN–Mix,2039,hydrogen (electrolysis),0.8792
+AN–Mix,2039,maritime direct charging,1.6644
+AN–Mix,2039,TOTAL,9.6556
+AN–Mix,2040,aviation PtL (passenger),9.4313
+AN–Mix,2040,aviation PtL (air cargo),4.7926
+AN–Mix,2040,hydrogen (electrolysis),0.8792
+AN–Mix,2040,maritime direct charging,1.6367
+AN–Mix,2040,TOTAL,16.7398
+AN–Mix,2041,aviation PtL (passenger),9.4275
+AN–Mix,2041,aviation PtL (air cargo),4.7926
+AN–Mix,2041,hydrogen (electrolysis),0.8792
+AN–Mix,2041,maritime direct charging,1.628
+AN–Mix,2041,TOTAL,16.7272
+AN–Mix,2042,aviation PtL (passenger),9.4275
+AN–Mix,2042,aviation PtL (air cargo),4.7926
+AN–Mix,2042,hydrogen (electrolysis),0.8792
+AN–Mix,2042,maritime direct charging,1.6193
+AN–Mix,2042,TOTAL,16.7186
+AN–Mix,2043,aviation PtL (passenger),9.4275
+AN–Mix,2043,aviation PtL (air cargo),4.8129
+AN–Mix,2043,hydrogen (electrolysis),0.8792
+AN–Mix,2043,maritime direct charging,1.6106
+AN–Mix,2043,TOTAL,16.7301
+AN–Mix,2044,aviation PtL (passenger),9.4275
+AN–Mix,2044,aviation PtL (air cargo),4.7838
+AN–Mix,2044,hydrogen (electrolysis),0.8792
+AN–Mix,2044,maritime direct charging,1.6019
+AN–Mix,2044,TOTAL,16.6923
+AN–Mix,2045,aviation PtL (passenger),26.7328
+AN–Mix,2045,aviation PtL (air cargo),13.4461
+AN–Mix,2045,hydrogen (electrolysis),0.8792
+AN–Mix,2045,maritime direct charging,1.5932
+AN–Mix,2045,TOTAL,42.6512
+AN–Mix,2046,aviation PtL (passenger),26.8219
+AN–Mix,2046,aviation PtL (air cargo),13.4461
+AN–Mix,2046,hydrogen (electrolysis),0.8792
+AN–Mix,2046,maritime direct charging,1.9513
+AN–Mix,2046,TOTAL,43.0984
+AN–Mix,2047,aviation PtL (passenger),26.8219
+AN–Mix,2047,aviation PtL (air cargo),13.4461
+AN–Mix,2047,hydrogen (electrolysis),0.8792
+AN–Mix,2047,maritime direct charging,1.6177
+AN–Mix,2047,TOTAL,42.7649
+AN–Mix,2048,aviation PtL (passenger),26.9197
+AN–Mix,2048,aviation PtL (air cargo),13.4461
+AN–Mix,2048,hydrogen (electrolysis),0.8792
+AN–Mix,2048,maritime direct charging,1.6299
+AN–Mix,2048,TOTAL,42.8749
+AN–Mix,2049,aviation PtL (passenger),27.2798
+AN–Mix,2049,aviation PtL (air cargo),13.4461
+AN–Mix,2049,hydrogen (electrolysis),0.8792
+AN–Mix,2049,maritime direct charging,1.6422
+AN–Mix,2049,TOTAL,43.2472
+AN–Mix,2050,aviation PtL (passenger),33.9851
+AN–Mix,2050,aviation PtL (air cargo),16.7432
+AN–Mix,2050,hydrogen (electrolysis),0.8792
+AN–Mix,2050,maritime direct charging,1.6544
+AN–Mix,2050,TOTAL,53.2618
+AN–HighDem,2025,aviation PtL (passenger),1.0592
+AN–HighDem,2025,aviation PtL (air cargo),0.2941
+AN–HighDem,2025,hydrogen (electrolysis),0.0
+AN–HighDem,2025,maritime direct charging,0.0
+AN–HighDem,2025,TOTAL,1.3534
+AN–HighDem,2026,aviation PtL (passenger),1.2351
+AN–HighDem,2026,aviation PtL (air cargo),0.4305
+AN–HighDem,2026,hydrogen (electrolysis),0.0
+AN–HighDem,2026,maritime direct charging,2.2449
+AN–HighDem,2026,TOTAL,3.9104
+AN–HighDem,2027,aviation PtL (passenger),1.2259
+AN–HighDem,2027,aviation PtL (air cargo),0.4265
+AN–HighDem,2027,hydrogen (electrolysis),0.0
+AN–HighDem,2027,maritime direct charging,1.9613
+AN–HighDem,2027,TOTAL,3.6137
+AN–HighDem,2028,aviation PtL (passenger),1.2259
+AN–HighDem,2028,aviation PtL (air cargo),0.425
+AN–HighDem,2028,hydrogen (electrolysis),0.0
+AN–HighDem,2028,maritime direct charging,1.9274
+AN–HighDem,2028,TOTAL,3.5783
+AN–HighDem,2029,aviation PtL (passenger),1.2259
+AN–HighDem,2029,aviation PtL (air cargo),0.424
+AN–HighDem,2029,hydrogen (electrolysis),0.0
+AN–HighDem,2029,maritime direct charging,1.8936
+AN–HighDem,2029,TOTAL,3.5435
+AN–HighDem,2030,aviation PtL (passenger),1.234
+AN–HighDem,2030,aviation PtL (air cargo),0.5158
+AN–HighDem,2030,hydrogen (electrolysis),0.2072
+AN–HighDem,2030,maritime direct charging,1.8598
+AN–HighDem,2030,TOTAL,3.8168
+AN–HighDem,2031,aviation PtL (passenger),1.234
+AN–HighDem,2031,aviation PtL (air cargo),0.513
+AN–HighDem,2031,hydrogen (electrolysis),0.2061
+AN–HighDem,2031,maritime direct charging,1.8112
+AN–HighDem,2031,TOTAL,3.7642
+AN–HighDem,2032,aviation PtL (passenger),2.0566
+AN–HighDem,2032,aviation PtL (air cargo),0.8527
+AN–HighDem,2032,hydrogen (electrolysis),0.2061
+AN–HighDem,2032,maritime direct charging,1.7626
+AN–HighDem,2032,TOTAL,4.878
+AN–HighDem,2033,aviation PtL (passenger),2.0566
+AN–HighDem,2033,aviation PtL (air cargo),0.8527
+AN–HighDem,2033,hydrogen (electrolysis),0.2061
+AN–HighDem,2033,maritime direct charging,1.714
+AN–HighDem,2033,TOTAL,4.8294
+AN–HighDem,2034,aviation PtL (passenger),2.0542
+AN–HighDem,2034,aviation PtL (air cargo),0.8496
+AN–HighDem,2034,hydrogen (electrolysis),0.3042
+AN–HighDem,2034,maritime direct charging,1.6654
+AN–HighDem,2034,TOTAL,4.8735
+AN–HighDem,2035,aviation PtL (passenger),4.5274
+AN–HighDem,2035,aviation PtL (air cargo),2.4281
+AN–HighDem,2035,hydrogen (electrolysis),1.2886
+AN–HighDem,2035,maritime direct charging,1.6168
+AN–HighDem,2035,TOTAL,9.8609
+AN–HighDem,2036,aviation PtL (passenger),4.5587
+AN–HighDem,2036,aviation PtL (air cargo),2.3963
+AN–HighDem,2036,hydrogen (electrolysis),1.2962
+AN–HighDem,2036,maritime direct charging,1.9374
+AN–HighDem,2036,TOTAL,10.1885
+AN–HighDem,2037,aviation PtL (passenger),4.5274
+AN–HighDem,2037,aviation PtL (air cargo),2.3963
+AN–HighDem,2037,hydrogen (electrolysis),1.3683
+AN–HighDem,2037,maritime direct charging,1.649
+AN–HighDem,2037,TOTAL,9.941
+AN–HighDem,2038,aviation PtL (passenger),4.5279
+AN–HighDem,2038,aviation PtL (air cargo),2.3963
+AN–HighDem,2038,hydrogen (electrolysis),1.3698
+AN–HighDem,2038,maritime direct charging,1.6199
+AN–HighDem,2038,TOTAL,9.9139
+AN–HighDem,2039,aviation PtL (passenger),4.5278
+AN–HighDem,2039,aviation PtL (air cargo),2.3963
+AN–HighDem,2039,hydrogen (electrolysis),1.3698
+AN–HighDem,2039,maritime direct charging,1.5908
+AN–HighDem,2039,TOTAL,9.8848
+AN–HighDem,2040,aviation PtL (passenger),9.0557
+AN–HighDem,2040,aviation PtL (air cargo),4.7926
+AN–HighDem,2040,hydrogen (electrolysis),1.3698
+AN–HighDem,2040,maritime direct charging,1.5618
+AN–HighDem,2040,TOTAL,16.7799
+AN–HighDem,2041,aviation PtL (passenger),9.0566
+AN–HighDem,2041,aviation PtL (air cargo),4.7926
+AN–HighDem,2041,hydrogen (electrolysis),1.3698
+AN–HighDem,2041,maritime direct charging,1.5524
+AN–HighDem,2041,TOTAL,16.7715
+AN–HighDem,2042,aviation PtL (passenger),9.0566
+AN–HighDem,2042,aviation PtL (air cargo),4.7926
+AN–HighDem,2042,hydrogen (electrolysis),1.3698
+AN–HighDem,2042,maritime direct charging,1.5431
+AN–HighDem,2042,TOTAL,16.7621
+AN–HighDem,2043,aviation PtL (passenger),9.0507
+AN–HighDem,2043,aviation PtL (air cargo),4.8129
+AN–HighDem,2043,hydrogen (electrolysis),1.3698
+AN–HighDem,2043,maritime direct charging,1.5338
+AN–HighDem,2043,TOTAL,16.7672
+AN–HighDem,2044,aviation PtL (passenger),9.0507
+AN–HighDem,2044,aviation PtL (air cargo),4.7838
+AN–HighDem,2044,hydrogen (electrolysis),1.3698
+AN–HighDem,2044,maritime direct charging,1.5244
+AN–HighDem,2044,TOTAL,16.7287
+AN–HighDem,2045,aviation PtL (passenger),49.9078
+AN–HighDem,2045,aviation PtL (air cargo),26.3668
+AN–HighDem,2045,hydrogen (electrolysis),1.3698
+AN–HighDem,2045,maritime direct charging,1.5151
+AN–HighDem,2045,TOTAL,79.1594
+AN–HighDem,2046,aviation PtL (passenger),50.6962
+AN–HighDem,2046,aviation PtL (air cargo),26.3668
+AN–HighDem,2046,hydrogen (electrolysis),1.3698
+AN–HighDem,2046,maritime direct charging,1.9513
+AN–HighDem,2046,TOTAL,80.384
+AN–HighDem,2047,aviation PtL (passenger),50.6964
+AN–HighDem,2047,aviation PtL (air cargo),26.3668
+AN–HighDem,2047,hydrogen (electrolysis),1.3698
+AN–HighDem,2047,maritime direct charging,1.5234
+AN–HighDem,2047,TOTAL,79.9563
+AN–HighDem,2048,aviation PtL (passenger),50.7957
+AN–HighDem,2048,aviation PtL (air cargo),26.3029
+AN–HighDem,2048,hydrogen (electrolysis),1.4506
+AN–HighDem,2048,maritime direct charging,1.5276
+AN–HighDem,2048,TOTAL,80.0768
+AN–HighDem,2049,aviation PtL (passenger),50.7957
+AN–HighDem,2049,aviation PtL (air cargo),26.2917
+AN–HighDem,2049,hydrogen (electrolysis),1.4438
+AN–HighDem,2049,maritime direct charging,1.5318
+AN–HighDem,2049,TOTAL,80.063
+AN–HighDem,2050,aviation PtL (passenger),50.9406
+AN–HighDem,2050,aviation PtL (air cargo),26.2917
+AN–HighDem,2050,hydrogen (electrolysis),1.4438
+AN–HighDem,2050,maritime direct charging,1.5359
+AN–HighDem,2050,TOTAL,80.2121
+AN–LowDem,2025,aviation PtL (passenger),1.1013
+AN–LowDem,2025,aviation PtL (air cargo),0.3058
+AN–LowDem,2025,hydrogen (electrolysis),0.0
+AN–LowDem,2025,maritime direct charging,0.0
+AN–LowDem,2025,TOTAL,1.4071
+AN–LowDem,2026,aviation PtL (passenger),1.2841
+AN–LowDem,2026,aviation PtL (air cargo),0.4475
+AN–LowDem,2026,hydrogen (electrolysis),0.0
+AN–LowDem,2026,maritime direct charging,2.2449
+AN–LowDem,2026,TOTAL,3.9765
+AN–LowDem,2027,aviation PtL (passenger),1.2745
+AN–LowDem,2027,aviation PtL (air cargo),0.4435
+AN–LowDem,2027,hydrogen (electrolysis),0.0
+AN–LowDem,2027,maritime direct charging,2.0034
+AN–LowDem,2027,TOTAL,3.7214
+AN–LowDem,2028,aviation PtL (passenger),1.2745
+AN–LowDem,2028,aviation PtL (air cargo),0.4418
+AN–LowDem,2028,hydrogen (electrolysis),0.0
+AN–LowDem,2028,maritime direct charging,1.9906
+AN–LowDem,2028,TOTAL,3.7069
+AN–LowDem,2029,aviation PtL (passenger),1.2745
+AN–LowDem,2029,aviation PtL (air cargo),0.4408
+AN–LowDem,2029,hydrogen (electrolysis),0.0
+AN–LowDem,2029,maritime direct charging,1.9778
+AN–LowDem,2029,TOTAL,3.6931
+AN–LowDem,2030,aviation PtL (passenger),1.2359
+AN–LowDem,2030,aviation PtL (air cargo),0.5158
+AN–LowDem,2030,hydrogen (electrolysis),0.2072
+AN–LowDem,2030,maritime direct charging,1.965
+AN–LowDem,2030,TOTAL,3.9239
+AN–LowDem,2031,aviation PtL (passenger),1.2359
+AN–LowDem,2031,aviation PtL (air cargo),0.513
+AN–LowDem,2031,hydrogen (electrolysis),0.2061
+AN–LowDem,2031,maritime direct charging,1.9069
+AN–LowDem,2031,TOTAL,3.8618
+AN–LowDem,2032,aviation PtL (passenger),2.0598
+AN–LowDem,2032,aviation PtL (air cargo),0.8527
+AN–LowDem,2032,hydrogen (electrolysis),0.2061
+AN–LowDem,2032,maritime direct charging,1.8488
+AN–LowDem,2032,TOTAL,4.9674
+AN–LowDem,2033,aviation PtL (passenger),2.0598
+AN–LowDem,2033,aviation PtL (air cargo),0.8527
+AN–LowDem,2033,hydrogen (electrolysis),0.2061
+AN–LowDem,2033,maritime direct charging,1.7907
+AN–LowDem,2033,TOTAL,4.9093
+AN–LowDem,2034,aviation PtL (passenger),2.0517
+AN–LowDem,2034,aviation PtL (air cargo),0.8527
+AN–LowDem,2034,hydrogen (electrolysis),0.2061
+AN–LowDem,2034,maritime direct charging,1.7326
+AN–LowDem,2034,TOTAL,4.8432
+AN–LowDem,2035,aviation PtL (passenger),4.3742
+AN–LowDem,2035,aviation PtL (air cargo),2.4352
+AN–LowDem,2035,hydrogen (electrolysis),0.995
+AN–LowDem,2035,maritime direct charging,1.6745
+AN–LowDem,2035,TOTAL,9.4788
+AN–LowDem,2036,aviation PtL (passenger),4.3841
+AN–LowDem,2036,aviation PtL (air cargo),2.4024
+AN–LowDem,2036,hydrogen (electrolysis),0.9918
+AN–LowDem,2036,maritime direct charging,1.9374
+AN–LowDem,2036,TOTAL,9.7157
+AN–LowDem,2037,aviation PtL (passenger),4.3773
+AN–LowDem,2037,aviation PtL (air cargo),2.3955
+AN–LowDem,2037,hydrogen (electrolysis),1.0535
+AN–LowDem,2037,maritime direct charging,1.6898
+AN–LowDem,2037,TOTAL,9.5161
+AN–LowDem,2038,aviation PtL (passenger),4.3772
+AN–LowDem,2038,aviation PtL (air cargo),2.3963
+AN–LowDem,2038,hydrogen (electrolysis),1.0583
+AN–LowDem,2038,maritime direct charging,1.6603
+AN–LowDem,2038,TOTAL,9.4921
+AN–LowDem,2039,aviation PtL (passenger),4.3772
+AN–LowDem,2039,aviation PtL (air cargo),2.3963
+AN–LowDem,2039,hydrogen (electrolysis),1.0583
+AN–LowDem,2039,maritime direct charging,1.6308
+AN–LowDem,2039,TOTAL,9.4626
+AN–LowDem,2040,aviation PtL (passenger),8.7544
+AN–LowDem,2040,aviation PtL (air cargo),4.7926
+AN–LowDem,2040,hydrogen (electrolysis),1.0583
+AN–LowDem,2040,maritime direct charging,1.6013
+AN–LowDem,2040,TOTAL,16.2066
+AN–LowDem,2041,aviation PtL (passenger),8.7556
+AN–LowDem,2041,aviation PtL (air cargo),4.7926
+AN–LowDem,2041,hydrogen (electrolysis),1.0583
+AN–LowDem,2041,maritime direct charging,1.5896
+AN–LowDem,2041,TOTAL,16.1961
+AN–LowDem,2042,aviation PtL (passenger),8.7482
+AN–LowDem,2042,aviation PtL (air cargo),4.7926
+AN–LowDem,2042,hydrogen (electrolysis),1.0583
+AN–LowDem,2042,maritime direct charging,1.5778
+AN–LowDem,2042,TOTAL,16.1769
+AN–LowDem,2043,aviation PtL (passenger),8.7482
+AN–LowDem,2043,aviation PtL (air cargo),4.8129
+AN–LowDem,2043,hydrogen (electrolysis),1.0583
+AN–LowDem,2043,maritime direct charging,1.566
+AN–LowDem,2043,TOTAL,16.1854
+AN–LowDem,2044,aviation PtL (passenger),8.7482
+AN–LowDem,2044,aviation PtL (air cargo),4.7838
+AN–LowDem,2044,hydrogen (electrolysis),1.0583
+AN–LowDem,2044,maritime direct charging,1.5542
+AN–LowDem,2044,TOTAL,16.1445
+AN–LowDem,2045,aviation PtL (passenger),28.6493
+AN–LowDem,2045,aviation PtL (air cargo),15.4255
+AN–LowDem,2045,hydrogen (electrolysis),1.0583
+AN–LowDem,2045,maritime direct charging,1.5425
+AN–LowDem,2045,TOTAL,46.6755
+AN–LowDem,2046,aviation PtL (passenger),28.8181
+AN–LowDem,2046,aviation PtL (air cargo),15.4255
+AN–LowDem,2046,hydrogen (electrolysis),1.0583
+AN–LowDem,2046,maritime direct charging,1.9513
+AN–LowDem,2046,TOTAL,47.2532
+AN–LowDem,2047,aviation PtL (passenger),28.8183
+AN–LowDem,2047,aviation PtL (air cargo),15.4255
+AN–LowDem,2047,hydrogen (electrolysis),1.0583
+AN–LowDem,2047,maritime direct charging,1.5531
+AN–LowDem,2047,TOTAL,46.8551
+AN–LowDem,2048,aviation PtL (passenger),28.8866
+AN–LowDem,2048,aviation PtL (air cargo),15.4255
+AN–LowDem,2048,hydrogen (electrolysis),1.0583
+AN–LowDem,2048,maritime direct charging,1.5584
+AN–LowDem,2048,TOTAL,46.9287
+AN–LowDem,2049,aviation PtL (passenger),28.9935
+AN–LowDem,2049,aviation PtL (air cargo),15.4255
+AN–LowDem,2049,hydrogen (electrolysis),1.0583
+AN–LowDem,2049,maritime direct charging,1.5637
+AN–LowDem,2049,TOTAL,47.0409
+AN–LowDem,2050,aviation PtL (passenger),32.1927
+AN–LowDem,2050,aviation PtL (air cargo),16.7432
+AN–LowDem,2050,hydrogen (electrolysis),1.0583
+AN–LowDem,2050,maritime direct charging,1.569
+AN–LowDem,2050,TOTAL,51.5631
+WC-mean,2025,aviation PtL (passenger),2.2093
+WC-mean,2025,aviation PtL (air cargo),0.6135
+WC-mean,2025,hydrogen (electrolysis),0.0
+WC-mean,2025,maritime direct charging,0.0
+WC-mean,2025,TOTAL,2.8228
+WC-mean,2026,aviation PtL (passenger),2.576
+WC-mean,2026,aviation PtL (air cargo),0.8978
+WC-mean,2026,hydrogen (electrolysis),0.0
+WC-mean,2026,maritime direct charging,2.2449
+WC-mean,2026,TOTAL,5.7187
+WC-mean,2027,aviation PtL (passenger),2.5569
+WC-mean,2027,aviation PtL (air cargo),0.8896
+WC-mean,2027,hydrogen (electrolysis),0.0
+WC-mean,2027,maritime direct charging,1.9955
+WC-mean,2027,TOTAL,5.442
+WC-mean,2028,aviation PtL (passenger),2.5569
+WC-mean,2028,aviation PtL (air cargo),0.8863
+WC-mean,2028,hydrogen (electrolysis),0.0
+WC-mean,2028,maritime direct charging,1.9787
+WC-mean,2028,TOTAL,5.4219
+WC-mean,2029,aviation PtL (passenger),2.5569
+WC-mean,2029,aviation PtL (air cargo),0.8843
+WC-mean,2029,hydrogen (electrolysis),0.0
+WC-mean,2029,maritime direct charging,1.962
+WC-mean,2029,TOTAL,5.4032
+WC-mean,2030,aviation PtL (passenger),2.5028
+WC-mean,2030,aviation PtL (air cargo),1.0102
+WC-mean,2030,hydrogen (electrolysis),0.2072
+WC-mean,2030,maritime direct charging,1.9452
+WC-mean,2030,TOTAL,5.6654
+WC-mean,2031,aviation PtL (passenger),2.5028
+WC-mean,2031,aviation PtL (air cargo),1.0046
+WC-mean,2031,hydrogen (electrolysis),0.2061
+WC-mean,2031,maritime direct charging,1.9444
+WC-mean,2031,TOTAL,5.6579
+WC-mean,2032,aviation PtL (passenger),2.5028
+WC-mean,2032,aviation PtL (air cargo),1.002
+WC-mean,2032,hydrogen (electrolysis),0.2061
+WC-mean,2032,maritime direct charging,1.9436
+WC-mean,2032,TOTAL,5.6545
+WC-mean,2033,aviation PtL (passenger),2.5028
+WC-mean,2033,aviation PtL (air cargo),1.002
+WC-mean,2033,hydrogen (electrolysis),0.2061
+WC-mean,2033,maritime direct charging,1.9429
+WC-mean,2033,TOTAL,5.6537
+WC-mean,2034,aviation PtL (passenger),2.5028
+WC-mean,2034,aviation PtL (air cargo),0.9983
+WC-mean,2034,hydrogen (electrolysis),0.3042
+WC-mean,2034,maritime direct charging,1.9421
+WC-mean,2034,TOTAL,5.7474
+WC-mean,2035,aviation PtL (passenger),5.2564
+WC-mean,2035,aviation PtL (air cargo),2.4281
+WC-mean,2035,hydrogen (electrolysis),1.343
+WC-mean,2035,maritime direct charging,1.9413
+WC-mean,2035,TOTAL,10.9688
+WC-mean,2036,aviation PtL (passenger),5.2559
+WC-mean,2036,aviation PtL (air cargo),2.3963
+WC-mean,2036,hydrogen (electrolysis),1.4378
+WC-mean,2036,maritime direct charging,1.9374
+WC-mean,2036,TOTAL,11.0274
+WC-mean,2037,aviation PtL (passenger),5.2567
+WC-mean,2037,aviation PtL (air cargo),2.3963
+WC-mean,2037,hydrogen (electrolysis),1.4394
+WC-mean,2037,maritime direct charging,1.9334
+WC-mean,2037,TOTAL,11.0258
+WC-mean,2038,aviation PtL (passenger),5.2566
+WC-mean,2038,aviation PtL (air cargo),2.3963
+WC-mean,2038,hydrogen (electrolysis),1.4394
+WC-mean,2038,maritime direct charging,1.9294
+WC-mean,2038,TOTAL,11.0217
+WC-mean,2039,aviation PtL (passenger),5.2563
+WC-mean,2039,aviation PtL (air cargo),2.3963
+WC-mean,2039,hydrogen (electrolysis),1.4394
+WC-mean,2039,maritime direct charging,1.9255
+WC-mean,2039,TOTAL,11.0175
+WC-mean,2040,aviation PtL (passenger),10.5126
+WC-mean,2040,aviation PtL (air cargo),4.7926
+WC-mean,2040,hydrogen (electrolysis),1.4394
+WC-mean,2040,maritime direct charging,1.9215
+WC-mean,2040,TOTAL,18.6662
+WC-mean,2041,aviation PtL (passenger),10.5126
+WC-mean,2041,aviation PtL (air cargo),4.7926
+WC-mean,2041,hydrogen (electrolysis),1.4394
+WC-mean,2041,maritime direct charging,1.9271
+WC-mean,2041,TOTAL,18.6717
+WC-mean,2042,aviation PtL (passenger),10.5126
+WC-mean,2042,aviation PtL (air cargo),4.7926
+WC-mean,2042,hydrogen (electrolysis),1.4394
+WC-mean,2042,maritime direct charging,1.9326
+WC-mean,2042,TOTAL,18.6773
+WC-mean,2043,aviation PtL (passenger),10.5126
+WC-mean,2043,aviation PtL (air cargo),4.8129
+WC-mean,2043,hydrogen (electrolysis),1.4394
+WC-mean,2043,maritime direct charging,1.9382
+WC-mean,2043,TOTAL,18.7031
+WC-mean,2044,aviation PtL (passenger),10.5126
+WC-mean,2044,aviation PtL (air cargo),4.7838
+WC-mean,2044,hydrogen (electrolysis),1.4394
+WC-mean,2044,maritime direct charging,1.9437
+WC-mean,2044,TOTAL,18.6795
+WC-mean,2045,aviation PtL (passenger),15.7689
+WC-mean,2045,aviation PtL (air cargo),7.1756
+WC-mean,2045,hydrogen (electrolysis),1.4394
+WC-mean,2045,maritime direct charging,1.9493
+WC-mean,2045,TOTAL,26.3332
+WC-mean,2046,aviation PtL (passenger),15.7689
+WC-mean,2046,aviation PtL (air cargo),7.1756
+WC-mean,2046,hydrogen (electrolysis),1.4394
+WC-mean,2046,maritime direct charging,1.9513
+WC-mean,2046,TOTAL,26.3353
+WC-mean,2047,aviation PtL (passenger),15.7689
+WC-mean,2047,aviation PtL (air cargo),7.1756
+WC-mean,2047,hydrogen (electrolysis),1.4394
+WC-mean,2047,maritime direct charging,1.9534
+WC-mean,2047,TOTAL,26.3373
+WC-mean,2048,aviation PtL (passenger),15.7689
+WC-mean,2048,aviation PtL (air cargo),7.1583
+WC-mean,2048,hydrogen (electrolysis),1.5202
+WC-mean,2048,maritime direct charging,1.9554
+WC-mean,2048,TOTAL,26.4028
+WC-mean,2049,aviation PtL (passenger),15.7689
+WC-mean,2049,aviation PtL (air cargo),7.1552
+WC-mean,2049,hydrogen (electrolysis),1.5135
+WC-mean,2049,maritime direct charging,1.9574
+WC-mean,2049,TOTAL,26.395
+WC-mean,2050,aviation PtL (passenger),36.7941
+WC-mean,2050,aviation PtL (air cargo),16.6955
+WC-mean,2050,hydrogen (electrolysis),1.5135
+WC-mean,2050,maritime direct charging,1.9595
+WC-mean,2050,TOTAL,56.9626
+WC-ES,2025,aviation PtL (passenger),2.2093
+WC-ES,2025,aviation PtL (air cargo),0.6135
+WC-ES,2025,hydrogen (electrolysis),0.0
+WC-ES,2025,maritime direct charging,0.0
+WC-ES,2025,TOTAL,2.8228
+WC-ES,2026,aviation PtL (passenger),2.576
+WC-ES,2026,aviation PtL (air cargo),0.8978
+WC-ES,2026,hydrogen (electrolysis),0.0
+WC-ES,2026,maritime direct charging,2.2449
+WC-ES,2026,TOTAL,5.7187
+WC-ES,2027,aviation PtL (passenger),2.5569
+WC-ES,2027,aviation PtL (air cargo),0.8896
+WC-ES,2027,hydrogen (electrolysis),0.0
+WC-ES,2027,maritime direct charging,1.9955
+WC-ES,2027,TOTAL,5.442
+WC-ES,2028,aviation PtL (passenger),2.5569
+WC-ES,2028,aviation PtL (air cargo),0.8863
+WC-ES,2028,hydrogen (electrolysis),0.0
+WC-ES,2028,maritime direct charging,1.9787
+WC-ES,2028,TOTAL,5.4219
+WC-ES,2029,aviation PtL (passenger),2.5569
+WC-ES,2029,aviation PtL (air cargo),0.8843
+WC-ES,2029,hydrogen (electrolysis),0.0
+WC-ES,2029,maritime direct charging,1.962
+WC-ES,2029,TOTAL,5.4032
+WC-ES,2030,aviation PtL (passenger),2.5028
+WC-ES,2030,aviation PtL (air cargo),1.0102
+WC-ES,2030,hydrogen (electrolysis),0.2072
+WC-ES,2030,maritime direct charging,1.9452
+WC-ES,2030,TOTAL,5.6654
+WC-ES,2031,aviation PtL (passenger),2.5028
+WC-ES,2031,aviation PtL (air cargo),1.0046
+WC-ES,2031,hydrogen (electrolysis),0.2061
+WC-ES,2031,maritime direct charging,1.9444
+WC-ES,2031,TOTAL,5.6579
+WC-ES,2032,aviation PtL (passenger),2.5028
+WC-ES,2032,aviation PtL (air cargo),1.002
+WC-ES,2032,hydrogen (electrolysis),0.2061
+WC-ES,2032,maritime direct charging,1.9436
+WC-ES,2032,TOTAL,5.6545
+WC-ES,2033,aviation PtL (passenger),2.5028
+WC-ES,2033,aviation PtL (air cargo),0.9949
+WC-ES,2033,hydrogen (electrolysis),0.3697
+WC-ES,2033,maritime direct charging,1.9429
+WC-ES,2033,TOTAL,5.8103
+WC-ES,2034,aviation PtL (passenger),2.5028
+WC-ES,2034,aviation PtL (air cargo),0.9916
+WC-ES,2034,hydrogen (electrolysis),0.4615
+WC-ES,2034,maritime direct charging,1.9421
+WC-ES,2034,TOTAL,5.898
+WC-ES,2035,aviation PtL (passenger),5.2556
+WC-ES,2035,aviation PtL (air cargo),2.4281
+WC-ES,2035,hydrogen (electrolysis),1.3547
+WC-ES,2035,maritime direct charging,1.9413
+WC-ES,2035,TOTAL,10.9797
+WC-ES,2036,aviation PtL (passenger),5.2496
+WC-ES,2036,aviation PtL (air cargo),2.3963
+WC-ES,2036,hydrogen (electrolysis),1.5264
+WC-ES,2036,maritime direct charging,1.9374
+WC-ES,2036,TOTAL,11.1096
+WC-ES,2037,aviation PtL (passenger),5.2456
+WC-ES,2037,aviation PtL (air cargo),2.3963
+WC-ES,2037,hydrogen (electrolysis),1.6023
+WC-ES,2037,maritime direct charging,1.9334
+WC-ES,2037,TOTAL,11.1777
+WC-ES,2038,aviation PtL (passenger),5.246
+WC-ES,2038,aviation PtL (air cargo),2.3963
+WC-ES,2038,hydrogen (electrolysis),1.6034
+WC-ES,2038,maritime direct charging,1.9294
+WC-ES,2038,TOTAL,11.1752
+WC-ES,2039,aviation PtL (passenger),5.246
+WC-ES,2039,aviation PtL (air cargo),2.3963
+WC-ES,2039,hydrogen (electrolysis),1.6034
+WC-ES,2039,maritime direct charging,1.9255
+WC-ES,2039,TOTAL,11.1712
+WC-ES,2040,aviation PtL (passenger),10.492
+WC-ES,2040,aviation PtL (air cargo),4.7926
+WC-ES,2040,hydrogen (electrolysis),1.6034
+WC-ES,2040,maritime direct charging,1.9215
+WC-ES,2040,TOTAL,18.8096
+WC-ES,2041,aviation PtL (passenger),10.492
+WC-ES,2041,aviation PtL (air cargo),4.7926
+WC-ES,2041,hydrogen (electrolysis),1.6034
+WC-ES,2041,maritime direct charging,1.9271
+WC-ES,2041,TOTAL,18.8152
+WC-ES,2042,aviation PtL (passenger),10.492
+WC-ES,2042,aviation PtL (air cargo),4.7926
+WC-ES,2042,hydrogen (electrolysis),1.6034
+WC-ES,2042,maritime direct charging,1.9326
+WC-ES,2042,TOTAL,18.8207
+WC-ES,2043,aviation PtL (passenger),10.492
+WC-ES,2043,aviation PtL (air cargo),4.8129
+WC-ES,2043,hydrogen (electrolysis),1.6034
+WC-ES,2043,maritime direct charging,1.9382
+WC-ES,2043,TOTAL,18.8465
+WC-ES,2044,aviation PtL (passenger),10.492
+WC-ES,2044,aviation PtL (air cargo),4.7838
+WC-ES,2044,hydrogen (electrolysis),1.6034
+WC-ES,2044,maritime direct charging,1.9437
+WC-ES,2044,TOTAL,18.8229
+WC-ES,2045,aviation PtL (passenger),15.738
+WC-ES,2045,aviation PtL (air cargo),7.1756
+WC-ES,2045,hydrogen (electrolysis),1.6034
+WC-ES,2045,maritime direct charging,1.9493
+WC-ES,2045,TOTAL,26.4664
+WC-ES,2046,aviation PtL (passenger),15.738
+WC-ES,2046,aviation PtL (air cargo),7.1756
+WC-ES,2046,hydrogen (electrolysis),1.6034
+WC-ES,2046,maritime direct charging,1.9513
+WC-ES,2046,TOTAL,26.4684
+WC-ES,2047,aviation PtL (passenger),15.738
+WC-ES,2047,aviation PtL (air cargo),7.1667
+WC-ES,2047,hydrogen (electrolysis),1.6298
+WC-ES,2047,maritime direct charging,1.9534
+WC-ES,2047,TOTAL,26.4879
+WC-ES,2048,aviation PtL (passenger),15.738
+WC-ES,2048,aviation PtL (air cargo),7.1593
+WC-ES,2048,hydrogen (electrolysis),1.6865
+WC-ES,2048,maritime direct charging,1.9554
+WC-ES,2048,TOTAL,26.5393
+WC-ES,2049,aviation PtL (passenger),15.738
+WC-ES,2049,aviation PtL (air cargo),7.1552
+WC-ES,2049,hydrogen (electrolysis),1.6775
+WC-ES,2049,maritime direct charging,1.9574
+WC-ES,2049,TOTAL,26.5282
+WC-ES,2050,aviation PtL (passenger),36.7221
+WC-ES,2050,aviation PtL (air cargo),16.6955
+WC-ES,2050,hydrogen (electrolysis),1.6775
+WC-ES,2050,maritime direct charging,1.9595
+WC-ES,2050,TOTAL,57.0545

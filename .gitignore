@@ -18,4 +18,6 @@ data/output/
 !data/output/.gitkeep
 # Large generated 15-min electricity demand/price series (exceed GitHub's file-size limit)
 data/processed/electricity_15min/
+# Per-world NATM->ASSUME transport demand deliverable (578 MB, regenerated)
+data/processed/transport_assume/
 *.csv.gz

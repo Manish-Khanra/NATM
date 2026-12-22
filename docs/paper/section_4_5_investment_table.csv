@@ -1,0 +1,588 @@
+comparison,sector,asset_id,operator,segment,first_divergence_year,option_selected,option_alternative,divergence_type,NPV_ExPol,NPV_Elec,NPV_H₂,NPV_Mix,NPV_HighDem,NPV_LowDem,score_sel_eur_m,score_alt_eur_m,score_margin_eur_m
+RN–LowDem vs RN–Elec,passenger,38,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,86.407,45.97,46.186,45.295,43.956,48.709,45.438,59.097,-13.659
+RN–LowDem vs RN–Elec,passenger,46,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,391.647,137.813,139.713,133.597,125.567,154.237,130.926,221.681,-90.755
+RN–LowDem vs RN–Elec,passenger,50,Lufthansa,long,2047,kerosene_long,drop_in_saf_long,which option chosen,-55.273,-83.414,-81.359,-83.878,-84.881,-80.328,-86.999,-69.94,-17.059
+RN–LowDem vs RN–Elec,passenger,51,Lufthansa,long,2044,kerosene_long,drop_in_saf_long,which option chosen,83.138,-7.081,-1.433,-8.637,-11.87,2.075,-14.374,30.131,-44.505
+RN–LowDem vs RN–Elec,passenger,55,Lufthansa,long,2045,kerosene_long,drop_in_saf_long,which option chosen,55.739,-19.371,-13.887,-20.605,-23.291,-11.106,-25.599,13.604,-39.203
+RN–LowDem vs RN–Elec,passenger,56,Lufthansa,long,2041,kerosene_long,drop_in_saf_long,which option chosen,189.558,42.906,47.929,40.048,34.761,54.366,34.534,96.474,-61.94
+RN–LowDem vs RN–Elec,passenger,58,Lufthansa,long,2039,kerosene_long,drop_in_saf_long,which option chosen,258.886,71.784,75.935,68.153,61.569,84.878,63.892,137.422,-73.531
+RN–LowDem vs RN–Elec,passenger,59,Lufthansa,long,2037,kerosene_long,drop_in_saf_long,which option chosen,306.002,83.71,86.86,79.734,72.343,98.627,76.392,159.389,-82.997
+RN–LowDem vs RN–Elec,passenger,60,Lufthansa,long,2040,kerosene_long,drop_in_saf_long,which option chosen,232.242,60.956,65.597,57.521,51.338,73.332,53.31,122.648,-69.338
+RN–LowDem vs RN–Elec,passenger,74,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,490.923,212.893,212.646,208.069,197.321,234.779,220.553,294.714,-74.161
+RN–LowDem vs RN–Elec,passenger,76,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,447.57,201.299,200.51,196.963,186.941,221.703,212.31,270.997,-58.687
+RN–LowDem vs RN–Elec,passenger,80,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,356.091,136.764,136.57,132.959,124.481,154.03,142.875,201.641,-58.766
+RN–LowDem vs RN–Elec,passenger,83,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,393.868,157.321,157.112,153.217,144.073,175.943,163.413,226.694,-63.282
+RN–LowDem vs RN–Elec,passenger,85,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,395.333,158.119,157.909,154.003,144.834,176.793,164.319,227.776,-63.457
+RN–LowDem vs RN–Elec,passenger,89,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,124.596,61.559,61.773,60.494,58.298,66.042,61.191,81.23,-20.038
+RN–LowDem vs RN–Elec,passenger,90,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,133.521,68.211,68.433,67.108,64.832,72.855,68.207,88.968,-20.761
+RN–LowDem vs RN–Elec,passenger,114,Eurowings,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,209.806,134.437,135.243,133.139,130.697,139.401,132.514,160.071,-27.558
+RN–LowDem vs RN–Elec,passenger,115,Eurowings,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,185.258,118.149,119.1,116.949,114.717,122.652,115.798,140.946,-25.148
+RN–LowDem vs RN–Elec,passenger,116,Eurowings,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,190.783,121.788,122.767,120.555,118.26,126.419,119.736,145.59,-25.854
+RN–LowDem vs RN–Elec,passenger,118,Eurowings,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,182.672,117.366,118.542,116.151,113.919,121.839,114.783,139.905,-25.122
+RN–LowDem vs RN–Elec,passenger,120,Eurowings,short,2042,kerosene_short,drop_in_saf_short,which option chosen,56.947,21.036,22.564,20.36,19.068,24.088,18.854,34.836,-15.982
+RN–LowDem vs RN–Elec,passenger,122,Eurowings,short,2026,kerosene_short,drop_in_saf_short,which option chosen,112.52,71.257,70.675,70.482,68.408,75.478,64.806,70.162,-5.357
+RN–LowDem vs RN–Elec,passenger,125,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,138.961,56.602,57.222,55.233,52.627,61.932,54.604,84.039,-29.435
+RN–LowDem vs RN–Elec,passenger,126,Eurowings,short,2037,kerosene_short,drop_in_saf_short,which option chosen,121.022,48.954,49.979,47.665,45.268,53.792,46.243,73.257,-27.014
+RN–LowDem vs RN–Elec,passenger,136,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,118.91,55.159,55.375,54.082,51.861,59.692,54.905,75.17,-20.265
+RN–LowDem vs RN–Elec,passenger,172,Condor,short,2026,kerosene_short,drop_in_saf_short,which option chosen,6.805,-16.128,-16.449,-16.558,-17.708,-13.788,-15.067,-12.089,-2.978
+RN–LowDem vs RN–Elec,passenger,185,Condor,short,2040,kerosene_short,drop_in_saf_short,which option chosen,-31.755,-39.493,-39.283,-39.648,-39.928,-38.933,-39.839,-36.679,-3.16
+RN–LowDem vs RN–Elec,passenger,186,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,1.597,-29.038,-28.602,-29.586,-30.605,-26.982,-30.029,-18.546,-11.483
+RN–LowDem vs RN–Elec,passenger,188,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,11.757,-26.241,-25.834,-26.896,-28.128,-23.739,-27.351,-13.453,-13.897
+RN–LowDem vs RN–Elec,passenger,189,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,10.88,-26.431,-26.031,-27.074,-28.283,-23.973,-27.648,-14.003,-13.646
+RN–LowDem vs RN–Elec,passenger,205,Eurowings,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,189.34,132.567,132.517,131.582,129.387,137.035,133.765,149.291,-15.526
+RN–LowDem vs RN–Elec,passenger,208,Eurowings,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,171.365,132.346,131.799,131.615,129.657,136.327,130.524,135.59,-5.066
+RN–LowDem vs RN–Elec,passenger,210,Eurowings,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,197.631,139.082,139.03,138.066,135.803,143.69,140.571,156.582,-16.011
+RN–LowDem vs RN–Elec,passenger,212,Eurowings,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,118.798,77.888,76.702,77.111,69.397,79.89,67.043,148.432,-81.39
+RN–LowDem vs RN–Elec,passenger,214,Lufthansa,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,192.448,123.484,123.851,122.332,120.049,128.154,122.297,145.593,-23.296
+RN–LowDem vs RN–Elec,passenger,220,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,175.97,79.12,79.636,77.502,74.297,85.675,78.058,110.77,-32.711
+RN–LowDem vs RN–Elec,passenger,221,Lufthansa,short,2044,kerosene_short,drop_in_saf_short,which option chosen,30.341,3.467,5.154,3.004,2.041,6.198,1.228,14.488,-13.259
+RN–LowDem vs RN–Elec,passenger,225,Lufthansa,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,205.977,129.851,130.665,128.541,126.074,134.865,127.268,155.102,-27.834
+RN–LowDem vs RN–Elec,passenger,226,Lufthansa,medium,2039,kerosene_medium,drop_in_saf_medium,which option chosen,162.299,102.112,103.448,100.944,98.826,106.325,99.639,123.449,-23.81
+RN–LowDem vs RN–Elec,passenger,228,Lufthansa,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,211.736,133.142,133.731,131.837,129.35,138.228,130.894,158.976,-28.083
+RN–LowDem vs RN–Elec,passenger,229,Lufthansa,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,231.223,146.2,146.836,144.787,142.097,151.701,144.22,174.6,-30.38
+RN–LowDem vs RN–Elec,passenger,239,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,339.404,179.31,177.064,176.308,168.277,195.643,198.486,215.708,-17.222
+RN–LowDem vs RN–Elec,passenger,245,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,353.266,164.842,163.76,161.471,153.373,181.331,176.255,216.316,-40.061
+RN–LowDem vs RN–Elec,passenger,246,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,351.922,164.033,162.954,160.671,152.596,180.475,175.356,215.303,-39.947
+RN–LowDem vs RN–Elec,passenger,247,Lufthansa CityLine,short,2040,kerosene_short,drop_in_saf_short,which option chosen,71.409,14.128,15.686,12.98,10.912,18.272,10.991,34.383,-23.392
+RN–LowDem vs RN–Elec,passenger,248,Lufthansa CityLine,short,2041,kerosene_short,drop_in_saf_short,which option chosen,65.414,12.384,14.206,11.351,9.439,16.533,9.707,32.272,-22.565
+RN–LowDem vs RN–Elec,passenger,249,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,91.999,22.081,23.343,20.779,18.389,26.87,19.087,45.992,-26.905
+RN–LowDem vs RN–Elec,passenger,250,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,74.968,13.841,14.944,12.702,10.613,18.028,11.18,34.703,-23.522
+RN–LowDem vs RN–Elec,passenger,252,Lufthansa CityLine,short,2040,kerosene_short,drop_in_saf_short,which option chosen,53.792,5.246,6.566,4.273,2.521,8.758,2.635,22.46,-19.825
+RN–LowDem vs RN–Elec,passenger,254,Lufthansa,medium,2037,kerosene_short,drop_in_saf_medium,which option chosen,16.33,0.084,0.314,-0.207,-0.747,1.174,2.654,2.381,0.273
+RN–LowDem vs RN–Elec,passenger,255,Lufthansa CityLine,short,2037,kerosene_short,drop_in_saf_short,which option chosen,90.049,19.862,20.86,18.606,16.272,24.573,17.696,44.004,-26.309
+RN–LowDem vs RN–Elec,passenger,256,Lufthansa CityLine,short,2037,kerosene_short,drop_in_saf_short,which option chosen,88.16,19.073,20.055,17.837,15.539,23.71,16.732,42.629,-25.897
+RN–LowDem vs RN–Elec,passenger,258,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,79.794,15.894,17.047,14.704,12.519,20.271,13.675,38.264,-24.589
+RN–LowDem vs RN–Elec,passenger,259,Lufthansa CityLine,short,2026,kerosene_short,drop_in_saf_short,which option chosen,70.279,32.499,31.969,31.79,29.895,36.353,30.902,35.807,-4.905
+RN–LowDem vs RN–Elec,passenger,261,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,93.52,22.728,24.006,21.41,18.99,27.577,19.873,47.115,-27.241
+RN–LowDem vs RN–Elec,passenger,270,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,33.209,-58.784,-58.295,-60.321,-63.367,-52.554,-60.863,-28.542,-32.322
+RN–LowDem vs RN–Elec,passenger,272,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,367.954,196.255,193.847,193.035,184.422,213.772,223.299,241.95,-18.651
+RN–LowDem vs RN–Elec,passenger,310,Lufthansa,short,2036,kerosene_short,drop_in_saf_short,which option chosen,154.463,77.573,78.397,76.248,73.756,82.637,75.567,103.689,-28.121
+RN–LowDem vs RN–Elec,passenger,313,Lufthansa,short,2044,kerosene_short,drop_in_saf_short,which option chosen,24.725,2.019,3.444,1.628,0.814,4.327,0.282,11.485,-11.203
+RN–LowDem vs RN–Elec,passenger,315,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,182.368,93.686,94.159,92.205,89.27,99.688,92.049,122.002,-29.953
+RN–LowDem vs RN–Elec,passenger,334,Lufthansa,short,2026,kerosene_short,drop_in_saf_short,which option chosen,109.281,70.313,69.766,69.582,67.628,74.289,75.8,80.86,-5.06
+RN–LowDem vs RN–Elec,passenger,376,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,156.893,91.201,91.423,90.091,87.802,95.872,91.257,112.14,-20.883
+RN–LowDem vs RN–Elec,passenger,377,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,154.428,90.137,90.354,89.05,86.81,94.708,89.969,110.407,-20.437
+RN–LowDem vs RN–Elec,passenger,380,Eurowings Discover,short,2026,kerosene_short,drop_in_saf_short,which option chosen,13.135,-8.086,-8.384,-8.484,-9.549,-5.921,-15.298,-12.542,-2.756
+RN–LowDem vs RN–Elec,passenger,381,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,48.261,11.993,12.365,11.372,10.201,14.377,10.77,23.991,-13.221
+RN–LowDem vs RN–Elec,passenger,383,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,51.572,13.876,14.263,13.231,12.014,16.355,12.879,26.62,-13.741
+RN–LowDem vs RN–Elec,passenger,385,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,52.141,14.2,14.59,13.551,12.326,16.695,13.241,27.072,-13.83
+RN–LowDem vs RN–Elec,passenger,386,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,50.75,13.409,13.792,12.77,11.564,15.864,12.355,25.967,-13.612
+RN–LowDem vs RN–Elec,passenger,388,Eurowings Discover,short,2037,kerosene_short,drop_in_saf_short,which option chosen,2.437,-27.613,-27.186,-28.151,-29.15,-25.596,-28.697,-17.433,-11.264
+RN–LowDem vs RN–Elec,passenger,390,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,721.319,347.429,347.098,340.942,326.489,376.862,358.117,457.417,-99.3
+RN–LowDem vs RN–Elec,passenger,396,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,51.351,13.751,14.136,13.107,11.893,16.223,12.738,26.444,-13.706
+RN–LowDem vs RN–Elec,passenger,404,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,135.742,72.972,73.185,71.912,69.725,77.436,72.562,92.515,-19.953
+RN–LowDem vs RN–Elec,passenger,405,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,139.142,74.748,74.966,73.66,71.416,79.327,74.597,95.067,-20.47
+RN–LowDem vs RN–Elec,passenger,414,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,448.954,163.996,164.957,159.18,149.244,184.277,162.878,252.318,-89.439
+RN–LowDem vs RN–Elec,passenger,418,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,461.151,169.766,170.749,164.842,154.682,190.505,169.676,261.076,-91.4
+RN–LowDem vs RN–Elec,passenger,423,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,684.155,322.665,322.345,316.393,302.42,351.122,331.325,427.373,-96.048
+RN–LowDem vs RN–Elec,passenger,425,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,586.947,251.541,251.976,245.804,233.483,276.64,255.302,351.961,-96.658
+RN–LowDem vs RN–Elec,passenger,426,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,593.235,255.54,255.979,249.764,237.36,280.811,259.672,356.982,-97.309
+RN–LowDem vs RN–Elec,passenger,429,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,612.356,264.976,265.427,259.034,246.274,290.971,270.674,370.738,-100.065
+RN–LowDem vs RN–Elec,passenger,444,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,153.346,89.303,89.52,88.22,85.989,93.857,89.096,109.454,-20.358
+RN–LowDem vs RN–Elec,passenger,446,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,153.142,89.82,90.035,88.75,86.544,94.323,89.498,109.627,-20.129
+RN–LowDem vs RN–Elec,passenger,447,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,151.214,86.794,87.012,85.706,83.461,91.375,86.647,107.125,-20.478
+RN–LowDem vs RN–Elec,passenger,455,German Airways,short,2044,drop_in_saf_short,drop_in_saf_long,which option chosen,22.207,12.296,11.866,12.06,6.019,12.962,-2.923,278.344,-281.266
+RN–LowDem vs RN–Elec,passenger,456,German Airways,medium,2036,drop_in_saf_medium,drop_in_saf_long,which option chosen,80.097,58.181,57.55,57.769,53.706,59.257,45.146,230.092,-184.946
+RN–LowDem vs RN–Elec,passenger,475,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,425.754,250.522,250.972,247.247,222.176,259.589,230.092,23.991,206.102
+RN–LowDem vs RN–Elec,passenger,476,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,425.754,250.522,250.972,247.247,222.176,259.589,230.092,20.41,209.682
+RN–LowDem vs RN–Elec,passenger,477,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,425.754,250.522,250.972,247.247,222.176,259.589,230.092,14.895,215.197
+RN–LowDem vs RN–Elec,passenger,478,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,425.754,250.522,250.972,247.247,222.176,259.589,230.092,-33.665,263.757
+RN–LowDem vs RN–Elec,passenger,479,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,124.79,94.593,93.718,94.02,88.334,96.071,110.618,89.436,21.182
+RN–LowDem vs RN–Elec,passenger,480,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,119.736,90.57,89.725,90.017,84.525,91.998,110.618,89.436,21.182
+RN–LowDem vs RN–Elec,passenger,481,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,120.501,91.179,90.329,90.622,85.101,92.614,110.618,89.436,21.182
+RN–LowDem vs RN–Elec,passenger,482,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,119.31,90.232,89.389,89.68,84.204,91.655,110.618,89.436,21.182
+RN–LowDem vs RN–Elec,passenger,483,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.727,-13.231,-13.447,-13.372,-14.763,-12.863,-28.596,110.618,-139.215
+RN–LowDem vs RN–Elec,passenger,484,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.727,-13.231,-13.447,-13.372,-14.763,-12.863,-28.596,36.407,-65.003
+RN–LowDem vs RN–Elec,passenger,485,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,22.801,-17.134,-16.706,-17.822,-19.117,-14.504,-26.512,110.618,-137.131
+RN–LowDem vs RN–Elec,passenger,486,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,28.525,-15.898,-15.422,-16.663,-18.103,-12.972,-24.57,110.618,-135.188
+RN–LowDem vs RN–Elec,passenger,487,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,109.575,53.499,54.083,52.537,50.725,57.188,34.202,54.304,-20.103
+RN–LowDem vs RN–Elec,passenger,488,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,110.165,53.825,54.412,52.859,51.038,57.532,34.753,55.0,-20.247
+RN–LowDem vs RN–Elec,passenger,490,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,16.842,-19.014,-18.629,-19.631,-20.794,-16.652,-28.278,110.618,-138.897
+RN–LowDem vs RN–Elec,passenger,491,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,51.902,3.538,4.056,2.704,1.136,6.723,-26.477,-11.841,-14.635
+RN–LowDem vs RN–Elec,passenger,492,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,40.062,1.376,1.791,0.709,-0.545,3.924,-32.761,-23.435,-9.326
+RN–LowDem vs RN–Elec,passenger,493,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,57.426,4.73,5.295,3.823,2.114,8.201,-23.665,-6.653,-17.011
+RN–LowDem vs RN–Elec,passenger,494,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,52.468,3.66,4.183,2.819,1.237,6.875,-26.189,-11.31,-14.879
+RN–LowDem vs RN–Elec,passenger,495,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,52.516,3.67,4.194,2.829,1.245,6.887,-26.164,-11.265,-14.9
+RN–LowDem vs RN–Elec,passenger,496,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,57.083,4.656,5.219,3.753,2.054,8.109,-23.839,-6.975,-16.864
+RN–LowDem vs RN–Elec,passenger,497,Lufthansa,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,130.442,91.499,90.37,90.759,83.416,93.405,80.387,6.541,73.846
+RN–LowDem vs RN–Elec,passenger,498,LEAV Aviation,medium,2036,drop_in_saf_medium,drop_in_saf_short,which option chosen,33.515,21.15,20.794,20.917,18.625,21.757,6.818,80.387,-73.569
+RN–LowDem vs RN–Elec,passenger,499,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,307.883,212.352,219.972,210.257,165.141,220.247,180.717,94.495,86.222
+RN–LowDem vs RN–Elec,passenger,500,Condor,long,2044,drop_in_saf_long,drop_in_saf_short,which option chosen,303.249,199.728,206.253,197.419,155.459,207.39,169.049,92.705,76.344
+RN–LowDem vs RN–Elec,passenger,501,Condor,long,2043,drop_in_saf_long,drop_in_saf_short,which option chosen,334.273,211.265,217.116,208.479,166.231,219.386,183.131,90.653,92.478
+RN–LowDem vs RN–Elec,passenger,502,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,305.501,210.563,218.136,208.482,163.646,218.41,178.844,94.495,84.348
+RN–LowDem vs RN–Elec,passenger,503,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,287.97,197.397,204.622,195.412,152.637,204.883,165.054,94.495,70.559
+RN–LowDem vs RN–Elec,passenger,504,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,299.122,205.772,213.218,203.726,159.64,213.488,173.826,94.495,79.331
+RN–LowDem vs RN–Elec,passenger,505,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,297.933,204.879,212.301,202.839,158.893,212.57,172.89,94.495,78.395
+RN–LowDem vs RN–Elec,passenger,506,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,295.103,202.754,210.12,200.729,157.116,210.386,170.665,94.495,76.169
+RN–LowDem vs RN–Elec,passenger,507,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,295.268,202.877,210.247,200.852,157.219,210.513,170.794,94.495,76.298
+RN–LowDem vs RN–Elec,passenger,508,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,299.86,42.607,43.977,38.311,29.792,60.03,38.673,124.574,-85.901
+RN–LowDem vs RN–Elec,passenger,515,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,323.706,51.694,53.142,47.151,38.144,70.116,48.052,138.738,-90.687
+RN–LowDem vs RN–Elec,passenger,516,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,297.375,41.804,43.165,37.536,29.073,59.113,37.604,122.96,-85.356
+RN–LowDem vs RN–Elec,passenger,529,Condor,short,2039,drop_in_saf_short,drop_in_saf_medium,which option chosen,19.658,-0.251,-0.928,-0.705,-6.126,0.67,-11.823,67.733,-79.556
+RN–LowDem vs RN–Elec,passenger,530,TUIfly,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,78.676,55.434,55.105,54.998,53.826,57.818,51.439,54.456,-3.017
+RN–LowDem vs RN–Elec,passenger,531,Condor,short,2045,drop_in_saf_short,drop_in_saf_medium,which option chosen,12.624,1.266,0.738,0.996,-7.289,2.124,-5.708,44.878,-50.586
+RN–LowDem vs RN–Elec,passenger,532,Condor,short,2045,drop_in_saf_short,drop_in_saf_medium,which option chosen,12.624,1.266,0.738,0.996,-7.289,2.124,-5.708,62.115,-67.823
+RN–LowDem vs RN–Elec,passenger,533,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,70.532,33.344,33.623,32.727,31.55,35.751,32.244,45.531,-13.288
+RN–LowDem vs RN–Elec,passenger,534,Condor,short,2040,drop_in_saf_short,drop_in_saf_medium,which option chosen,18.772,-0.112,-0.792,-0.568,-6.433,0.755,-11.029,67.26,-78.289
+RN–LowDem vs RN–Elec,passenger,535,Condor,short,2044,drop_in_saf_short,drop_in_saf_medium,which option chosen,13.967,1.144,0.587,0.838,-6.978,2.005,-6.741,64.551,-71.292
+RN–LowDem vs RN–Elec,passenger,536,Universal Sky Carrier,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,-16.048,-21.068,-21.138,-21.162,-21.414,-20.556,-23.126,-22.474,-0.652
+RN–LowDem vs RN–Elec,passenger,537,Universal Sky Carrier,short,2026,kerosene_short,drop_in_saf_short,which option chosen,-41.508,-41.592,-41.593,-41.593,-41.597,-41.583,-43.64,-43.629,-0.011
+RN–LowDem vs RN–Elec,passenger,538,German Airways,short,2043,drop_in_saf_short,kerosene_long,which option chosen,29.467,16.676,16.155,16.369,9.947,17.437,1.828,-123.886,125.715
+RN–LowDem vs RN–Elec,passenger,539,Eurowings Discover,long,2036,drop_in_saf_long,drop_in_saf_medium,which option chosen,51.218,-19.475,-19.293,-20.796,-30.91,-15.817,-9.449,-28.397,18.948
+RN–LowDem vs RN–Elec,passenger,540,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,134.243,-16.906,-16.101,-19.43,-24.435,-6.669,-19.75,31.751,-51.501
+RN–LowDem vs RN–Elec,maritime,38,CPO Vigo Offen Reederei,deepsea,2036,hybrid_deepsea,lng_regional,which option chosen,115929.536,115845.112,115847.708,115845.063,115841.652,115852.928,125437.445,9.139,125428.306
+RN–LowDem vs RN–Elec,maritime,50,Steingrund Schiffahrts GmbH,regional,2036,lng_deepsea,lng_regional,which option chosen,119.208,102.194,102.424,101.926,101.313,103.555,79.203,8.094,71.109
+RN–LowDem vs RN–Elec,maritime,54,"PR ms ""Heike Braren""",regional,2036,marine_diesel_regional,lng_regional,which option chosen,9.08,-4.32,-4.138,-4.53,-5.013,-3.248,-1.389,-1.071,-0.319
+RN–LowDem vs RN–Elec,maritime,55,"PR ms ""Heike Braren""",regional,2036,marine_diesel_regional,lng_regional,which option chosen,13.264,-3.093,-2.871,-3.35,-3.939,-1.784,-1.389,-1.071,-0.319
+RN–LowDem vs RN–Elec,maritime,64,Hans Rinck GmbH & Co KG,regional,2036,marine_diesel_regional,lng_regional,which option chosen,10.435,-6.107,-5.883,-6.368,-6.963,-4.784,15.35,10.62,4.73
+RN–LowDem vs RN–Elec,maritime,67,BOT Broering Oil Trans GmbH,regional,2036,lng_regional,marine_diesel_regional,which option chosen,1.595,-9.759,-9.605,-9.937,-10.346,-8.851,-33.594,-48.883,15.289
+RN–LowDem vs RN–Elec,maritime,70,Broring Feuerschutztechnik GmbH,regional,2036,marine_diesel_regional,hybrid_deepsea,which option chosen,28.981,27.812,27.828,27.794,27.752,27.906,22.613,152491.539,-152468.926
+RN–LowDem vs RN–Elec,maritime,71,German Govt,regional,2036,marine_diesel_regional,lng_regional,which option chosen,20.658,7.548,7.726,7.342,6.87,8.597,25.318,23.852,1.466
+RN–LowDem vs RN–Elec,maritime,73,SAL Heavy Lift GmbH & Co. KG,regional,2036,lng_deepsea,lng_regional,which option chosen,160.929,143.914,144.145,143.647,143.034,145.275,120.923,9.678,111.245
+RN–LowDem vs RN–Elec,maritime,109,MS Michael Braren GmbH & Co. KG,regional,2026,marine_diesel_regional,lng_regional,which option chosen,21.544,10.941,10.819,10.743,10.21,12.079,10.647,12.589,-1.942
+RN–LowDem vs RN–Elec,maritime,110,GBS-Shipmanagement GmbH & Co. KG,regional,2036,marine_diesel_regional,lng_regional,which option chosen,18.084,10.459,10.563,10.339,10.064,11.069,20.443,8.4,12.043
+RN–LowDem vs RN–Elec,maritime,112,"TMS ""SEALING"" GmbH & Co KG",regional,2036,lng_regional,marine_diesel_regional,which option chosen,-3.894,-17.26,-17.078,-17.469,-17.951,-16.19,-33.594,-48.883,15.289
+RN–LowDem vs RN–Elec,maritime,113,"TMS ""SEASHARK"" GmbH & CO. KG",regional,2036,lng_regional,marine_diesel_regional,which option chosen,16.938,11.21,11.287,11.12,10.913,11.668,7.212,-17.898,25.109
+RN–LowDem vs RN–Elec,maritime,116,B.O.T. - Broering Oil Transport GmbH,regional,2038,marine_diesel_regional,lng_regional,which option chosen,16.923,5.439,5.677,5.248,4.808,6.417,16.182,13.735,2.447
+RN–LowDem vs RN–Elec,maritime,123,Briese Schiffahrts GmbH & Co. KG MS Ostermoor,regional,2036,lng_deepsea,marine_diesel_regional,which option chosen,116.424,99.409,99.64,99.142,98.529,100.77,76.418,21.883,54.535
+RN–LowDem vs RN–Elec,maritime,124,German Tanker Shipping GmbH,regional,2036,lng_regional,marine_diesel_regional,which option chosen,17.992,5.548,5.717,5.353,4.904,6.544,1.711,-43.346,45.056
+RN–LowDem vs RN–Elec,maritime,125,German Tanker Shipping,regional,2036,lng_regional,marine_diesel_regional,which option chosen,22.771,15.25,15.352,15.132,14.861,15.852,18.341,7.066,11.276
+RN–LowDem vs RN–Elec,maritime,126,German Tanker Shipping,regional,2036,lng_regional,marine_diesel_regional,which option chosen,23.799,18.718,18.787,18.638,18.455,19.124,18.341,7.066,11.276
+RN–LowDem vs RN–Elec,maritime,127,German Tanker Shipping,regional,2036,lng_regional,marine_diesel_regional,which option chosen,23.799,18.718,18.787,18.638,18.455,19.124,18.341,7.066,11.276
+RN–LowDem vs RN–Elec,maritime,128,German Tanker Shipping,regional,2036,lng_regional,marine_diesel_regional,which option chosen,23.799,18.718,18.787,18.638,18.455,19.124,18.341,7.066,11.276
+RN–LowDem vs RN–Elec,maritime,129,Karl Meyer Reederei GmbH & Co,regional,2036,marine_diesel_regional,lng_deepsea,which option chosen,30.074,27.435,27.471,27.393,27.298,27.646,23.832,97.016,-73.185
+RN–ExPol vs RN–H₂,passenger,33,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,81.742,27.419,27.85,26.539,24.786,31.101,53.078,62.725,-9.647
+RN–ExPol vs RN–H₂,passenger,34,TUIfly,medium,2032,kerosene_medium,drop_in_saf_medium,which option chosen,91.483,52.965,53.045,52.321,50.875,55.969,72.616,78.484,-5.868
+RN–ExPol vs RN–H₂,passenger,35,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,62.843,27.48,27.761,26.908,25.767,29.877,43.866,50.146,-6.28
+RN–ExPol vs RN–H₂,passenger,36,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,90.255,48.175,48.432,47.487,46.06,51.162,67.529,74.695,-7.166
+RN–ExPol vs RN–H₂,passenger,37,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,77.686,37.071,37.394,36.414,35.103,39.824,56.738,63.951,-7.213
+RN–ExPol vs RN–H₂,passenger,38,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,87.217,46.151,46.402,45.479,44.086,49.066,64.872,71.865,-6.993
+RN–ExPol vs RN–H₂,passenger,39,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,106.125,45.222,45.594,44.225,42.16,49.544,73.872,84.243,-10.37
+RN–ExPol vs RN–H₂,passenger,40,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,68.862,20.529,20.913,19.746,18.187,23.805,42.446,51.03,-8.584
+RN–ExPol vs RN–H₂,passenger,41,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,97.846,40.307,40.659,39.366,37.414,44.39,66.856,76.654,-9.797
+RN–ExPol vs RN–H₂,passenger,42,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,109.037,46.413,46.796,45.389,43.265,50.857,76.138,86.801,-10.663
+RN–ExPol vs RN–H₂,passenger,43,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,104.334,42.979,43.354,41.976,39.895,47.333,71.912,82.358,-10.447
+RN–ExPol vs RN–H₂,passenger,44,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,102.292,42.943,43.305,41.971,39.959,47.154,70.622,80.728,-10.105
+RN–ExPol vs RN–H₂,passenger,45,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,488.908,183.026,184.894,178.02,167.645,204.736,325.468,378.546,-53.078
+RN–ExPol vs RN–H₂,passenger,46,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,400.879,139.384,141.462,135.151,126.713,157.107,256.053,304.88,-48.827
+RN–ExPol vs RN–H₂,passenger,47,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,417.47,136.284,138.518,131.732,122.659,155.342,265.254,317.476,-52.222
+RN–ExPol vs RN–H₂,passenger,48,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,414.677,137.138,139.343,132.645,123.689,155.948,263.83,315.423,-51.593
+RN–ExPol vs RN–H₂,passenger,49,Lufthansa,long,2037,kerosene_long,drop_in_saf_long,which option chosen,309.405,85.337,88.596,81.446,73.838,101.161,185.155,228.36,-43.205
+RN–ExPol vs RN–H₂,passenger,51,Lufthansa,long,2045,kerosene_long,drop_in_saf_long,which option chosen,84.073,-7.345,-0.706,-8.773,-12.196,3.272,30.179,54.374,-24.195
+RN–ExPol vs RN–H₂,passenger,53,Lufthansa,long,2043,kerosene_long,drop_in_saf_long,which option chosen,105.975,-1.646,3.795,-3.533,-7.545,8.765,42.424,68.132,-25.708
+RN–ExPol vs RN–H₂,passenger,54,Lufthansa,long,2042,kerosene_long,drop_in_saf_long,which option chosen,152.842,23.597,28.979,21.233,16.423,35.088,77.926,107.022,-29.096
+RN–ExPol vs RN–H₂,passenger,55,Lufthansa,long,2045,kerosene_long,drop_in_saf_long,which option chosen,60.079,-18.974,-13.233,-20.209,-23.169,-9.793,10.741,32.17,-21.429
+RN–ExPol vs RN–H₂,passenger,56,Lufthansa,long,2042,kerosene_long,drop_in_saf_long,which option chosen,192.687,44.112,50.298,41.393,35.864,57.321,107.566,140.454,-32.888
+RN–ExPol vs RN–H₂,passenger,57,Lufthansa,long,2047,kerosene_long,drop_in_saf_long,which option chosen,-3.54,-52.587,-49.017,-53.369,-55.172,-47.012,-34.463,-19.576,-14.887
+RN–ExPol vs RN–H₂,passenger,58,Lufthansa,long,2039,kerosene_long,drop_in_saf_long,which option chosen,266.455,72.502,76.848,68.862,61.888,86.857,155.96,194.717,-38.758
+RN–ExPol vs RN–H₂,passenger,59,Lufthansa,long,2037,kerosene_long,drop_in_saf_long,which option chosen,314.187,84.535,87.875,80.547,72.75,100.754,185.57,229.758,-44.188
+RN–ExPol vs RN–H₂,passenger,60,Lufthansa,long,2040,kerosene_long,drop_in_saf_long,which option chosen,239.7,61.389,66.186,57.9,51.284,74.932,137.634,174.018,-36.384
+RN–ExPol vs RN–H₂,passenger,61,Lufthansa,long,2042,kerosene_long,drop_in_saf_long,which option chosen,184.776,40.474,46.482,37.833,32.463,53.303,101.248,133.297,-32.05
+RN–ExPol vs RN–H₂,passenger,62,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,225.642,99.834,98.144,97.577,91.103,113.0,173.811,179.408,-5.597
+RN–ExPol vs RN–H₂,passenger,63,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,264.407,124.902,123.028,122.399,115.22,139.501,207.428,213.905,-6.478
+RN–ExPol vs RN–H₂,passenger,70,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,348.931,131.33,131.297,127.648,119.043,149.137,243.634,274.804,-31.171
+RN–ExPol vs RN–H₂,passenger,71,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,447.371,198.129,197.505,193.863,183.478,219.542,326.996,358.338,-31.342
+RN–ExPol vs RN–H₂,passenger,72,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,477.782,215.164,214.507,210.67,199.727,237.727,349.381,382.405,-33.024
+RN–ExPol vs RN–H₂,passenger,73,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,466.69,180.888,181.479,176.107,165.374,203.18,324.099,367.642,-43.543
+RN–ExPol vs RN–H₂,passenger,74,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,495.778,213.512,213.47,208.737,197.574,236.612,351.964,392.027,-40.063
+RN–ExPol vs RN–H₂,passenger,75,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,325.925,120.89,120.859,117.421,109.312,137.669,222.167,251.61,-29.443
+RN–ExPol vs RN–H₂,passenger,76,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,451.906,201.854,201.227,197.574,187.155,223.336,328.225,359.669,-31.444
+RN–ExPol vs RN–H₂,passenger,77,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,507.148,232.221,231.532,227.515,216.06,255.841,374.123,408.696,-34.572
+RN–ExPol vs RN–H₂,passenger,78,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,418.29,156.7,157.241,152.324,142.5,177.103,284.79,324.751,-39.96
+RN–ExPol vs RN–H₂,passenger,79,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,392.778,143.437,143.952,139.266,129.902,162.885,263.878,302.025,-38.147
+RN–ExPol vs RN–H₂,passenger,80,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,359.908,137.24,137.207,133.473,124.667,155.463,246.526,278.394,-31.868
+RN–ExPol vs RN–H₂,passenger,81,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,383.381,149.517,149.482,145.56,136.311,168.655,265.794,299.201,-33.407
+RN–ExPol vs RN–H₂,passenger,82,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,367.186,141.489,141.455,137.67,128.745,159.959,252.666,284.95,-32.284
+RN–ExPol vs RN–H₂,passenger,83,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,397.984,157.834,157.798,153.77,144.273,177.487,275.201,309.472,-34.272
+RN–ExPol vs RN–H₂,passenger,84,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,424.004,171.381,171.343,167.106,157.116,192.054,296.536,332.523,-35.987
+RN–ExPol vs RN–H₂,passenger,85,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,399.461,158.633,158.597,154.558,145.034,178.341,276.423,310.788,-34.365
+RN–ExPol vs RN–H₂,passenger,86,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,434.579,178.274,178.235,173.937,163.801,199.249,305.729,342.222,-36.493
+RN–ExPol vs RN–H₂,passenger,87,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,419.076,169.955,169.918,165.74,155.888,190.342,292.924,328.429,-35.505
+RN–ExPol vs RN–H₂,passenger,88,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,88.345,32.847,33.288,31.949,30.158,36.608,59.24,69.096,-9.856
+RN–ExPol vs RN–H₂,passenger,89,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,125.594,57.489,57.905,56.375,54.065,62.322,90.638,102.234,-11.596
+RN–ExPol vs RN–H₂,passenger,90,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,134.84,68.519,68.794,67.421,65.056,73.45,99.496,110.232,-10.735
+RN–ExPol vs RN–H₂,passenger,91,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,156.561,79.6,79.92,78.327,75.582,85.322,117.223,129.68,-12.457
+RN–ExPol vs RN–H₂,passenger,92,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,136.163,68.174,68.456,67.049,64.624,73.229,100.193,111.198,-11.005
+RN–ExPol vs RN–H₂,passenger,93,German Airways,short,2035,kerosene_short,drop_in_saf_short,which option chosen,-15.366,-31.512,-31.384,-31.774,-32.295,-30.418,-23.02,-20.153,-2.867
+RN–ExPol vs RN–H₂,passenger,114,Eurowings,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,214.004,136.244,137.108,134.942,132.37,141.621,171.038,185.034,-13.996
+RN–ExPol vs RN–H₂,passenger,115,Eurowings,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,188.419,119.783,121.039,118.545,116.149,124.742,150.589,163.317,-12.728
+RN–ExPol vs RN–H₂,passenger,116,Eurowings,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,194.72,123.432,124.469,122.194,119.774,128.467,155.015,168.033,-13.017
+RN–ExPol vs RN–H₂,passenger,117,Eurowings,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,180.596,114.169,115.384,112.971,110.652,118.968,143.593,155.912,-12.319
+RN–ExPol vs RN–H₂,passenger,118,Eurowings,medium,2039,kerosene_medium,drop_in_saf_medium,which option chosen,185.854,119.01,120.508,117.756,115.352,123.957,148.706,161.31,-12.604
+RN–ExPol vs RN–H₂,passenger,120,Eurowings,short,2043,kerosene_short,drop_in_saf_short,which option chosen,57.73,21.28,23.123,20.641,19.282,24.806,37.1,45.002,-7.903
+RN–ExPol vs RN–H₂,passenger,122,Eurowings,short,2026,kerosene_short,drop_in_saf_short,which option chosen,112.923,71.023,70.458,70.271,68.11,75.419,83.502,86.301,-2.799
+RN–ExPol vs RN–H₂,passenger,125,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,142.391,57.426,58.101,56.05,53.309,63.184,95.591,110.681,-15.089
+RN–ExPol vs RN–H₂,passenger,126,Eurowings,short,2038,kerosene_short,drop_in_saf_short,which option chosen,123.581,49.777,51.128,48.446,45.87,55.109,82.641,96.328,-13.687
+RN–ExPol vs RN–H₂,passenger,129,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,102.155,42.895,43.257,41.925,39.915,47.1,70.519,80.609,-10.09
+RN–ExPol vs RN–H₂,passenger,132,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,109.472,46.651,47.035,45.623,43.492,51.109,76.499,87.196,-10.697
+RN–ExPol vs RN–H₂,passenger,133,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,108.832,46.766,47.145,45.751,43.646,51.17,76.142,86.71,-10.568
+RN–ExPol vs RN–H₂,passenger,134,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,108.325,44.833,45.221,43.794,41.641,49.338,75.1,85.911,-10.811
+RN–ExPol vs RN–H₂,passenger,135,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,107.172,44.881,45.262,43.862,41.75,49.302,74.399,85.005,-10.606
+RN–ExPol vs RN–H₂,passenger,136,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,119.89,51.014,51.435,49.887,47.551,55.901,84.644,96.372,-11.728
+RN–ExPol vs RN–H₂,passenger,137,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,110.578,45.793,46.189,44.733,42.536,50.39,76.868,87.899,-11.031
+RN–ExPol vs RN–H₂,passenger,139,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,113.479,46.867,47.275,45.778,43.518,51.594,79.083,90.425,-11.342
+RN–ExPol vs RN–H₂,passenger,140,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,105.8,42.927,43.312,41.899,39.766,47.389,72.808,83.513,-10.705
+RN–ExPol vs RN–H₂,passenger,141,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,114.502,49.237,49.636,48.169,45.956,53.868,80.612,91.725,-11.113
+RN–ExPol vs RN–H₂,passenger,142,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,112.495,45.758,46.166,44.666,42.402,50.494,78.052,89.416,-11.363
+RN–ExPol vs RN–H₂,passenger,143,Eurowings Discover,long,2033,kerosene_long,drop_in_saf_long,which option chosen,105.487,-24.507,-23.967,-26.657,-31.295,-14.838,36.476,59.413,-22.937
+RN–ExPol vs RN–H₂,passenger,144,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,50.745,-53.213,-52.578,-54.914,-58.441,-45.835,-4.913,14.775,-19.687
+RN–ExPol vs RN–H₂,passenger,166,TUIfly,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,82.353,48.592,48.587,48.021,46.686,51.355,65.27,70.05,-4.78
+RN–ExPol vs RN–H₂,passenger,167,Condor,short,2034,kerosene_short,drop_in_saf_short,which option chosen,9.258,-27.504,-27.28,-28.106,-29.353,-24.896,-9.049,-2.789,-6.26
+RN–ExPol vs RN–H₂,passenger,171,Condor,short,2033,kerosene_short,drop_in_saf_short,which option chosen,26.145,-19.827,-19.635,-20.587,-22.227,-16.409,3.048,10.49,-7.441
+RN–ExPol vs RN–H₂,passenger,172,Condor,short,2026,kerosene_short,drop_in_saf_short,which option chosen,7.031,-16.256,-16.569,-16.674,-17.872,-13.819,-4.671,-3.117,-1.555
+RN–ExPol vs RN–H₂,passenger,186,Condor,short,2038,kerosene_short,drop_in_saf_short,which option chosen,1.344,-30.029,-29.455,-30.595,-31.69,-27.763,-14.925,-9.107,-5.818
+RN–ExPol vs RN–H₂,passenger,187,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,4.238,-28.748,-28.268,-29.321,-30.441,-26.419,-13.972,-7.949,-6.023
+RN–ExPol vs RN–H₂,passenger,188,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,11.785,-27.1,-26.535,-27.775,-29.096,-24.354,-8.637,-1.537,-7.1
+RN–ExPol vs RN–H₂,passenger,189,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,10.884,-27.297,-26.742,-27.96,-29.256,-24.601,-9.274,-2.302,-6.972
+RN–ExPol vs RN–H₂,passenger,190,Condor,short,2038,kerosene_short,drop_in_saf_short,which option chosen,-2.449,-30.894,-30.373,-31.407,-32.4,-28.839,-17.621,-12.346,-5.275
+RN–ExPol vs RN–H₂,passenger,194,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,76.62,30.958,31.148,30.203,28.574,34.353,53.639,61.031,-7.391
+RN–ExPol vs RN–H₂,passenger,195,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,119.371,58.447,58.573,57.428,55.141,63.196,89.402,98.682,-9.28
+RN–ExPol vs RN–H₂,passenger,202,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,105.673,50.695,50.809,49.775,47.712,54.981,77.937,86.311,-8.374
+RN–ExPol vs RN–H₂,passenger,203,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,122.377,63.438,63.56,62.452,60.24,68.032,93.154,102.131,-8.977
+RN–ExPol vs RN–H₂,passenger,205,Eurowings,medium,2032,kerosene_medium,drop_in_saf_medium,which option chosen,190.175,128.884,129.01,127.858,125.557,133.664,160.231,169.569,-9.338
+RN–ExPol vs RN–H₂,passenger,206,Eurowings,medium,2032,kerosene_medium,drop_in_saf_medium,which option chosen,178.346,120.31,120.43,119.339,117.16,124.837,149.624,158.466,-8.842
+RN–ExPol vs RN–H₂,passenger,207,Eurowings,medium,2032,kerosene_medium,drop_in_saf_medium,which option chosen,164.398,110.537,110.648,109.636,107.613,114.737,137.244,145.45,-8.206
+RN–ExPol vs RN–H₂,passenger,208,Eurowings,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,171.749,132.128,131.596,131.417,129.378,136.274,148.211,150.856,-2.645
+RN–ExPol vs RN–H₂,passenger,209,Eurowings,short,2032,kerosene_short,drop_in_saf_short,which option chosen,99.814,41.392,41.514,40.415,38.222,45.946,70.785,79.684,-8.898
+RN–ExPol vs RN–H₂,passenger,210,Eurowings,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,198.981,139.538,139.53,138.533,136.182,144.403,168.572,176.988,-8.416
+RN–ExPol vs RN–H₂,passenger,212,Eurowings,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,121.831,78.97,77.84,78.191,70.365,81.333,88.817,169.589,-80.772
+RN–ExPol vs RN–H₂,passenger,214,Lufthansa,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,193.713,119.187,119.779,117.981,115.576,124.238,154.563,167.798,-13.235
+RN–ExPol vs RN–H₂,passenger,220,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,177.752,79.382,79.983,77.773,74.437,86.363,124.444,141.193,-16.75
+RN–ExPol vs RN–H₂,passenger,221,Lufthansa,short,2045,kerosene_short,drop_in_saf_short,which option chosen,29.883,2.895,4.855,2.473,1.463,6.029,14.1,20.577,-6.476
+RN–ExPol vs RN–H₂,passenger,225,Lufthansa,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,209.543,131.742,132.874,130.391,127.75,137.237,166.573,180.779,-14.206
+RN–ExPol vs RN–H₂,passenger,226,Lufthansa,medium,2040,kerosene_medium,drop_in_saf_medium,which option chosen,165.161,103.503,105.162,102.297,100.009,108.186,130.887,142.723,-11.836
+RN–ExPol vs RN–H₂,passenger,228,Lufthansa,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,215.332,135.061,135.953,133.717,131.062,140.611,171.425,185.872,-14.448
+RN–ExPol vs RN–H₂,passenger,229,Lufthansa,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,235.734,148.134,148.83,146.716,143.889,154.071,187.547,203.105,-15.557
+RN–ExPol vs RN–H₂,passenger,230,Lufthansa,long,2027,kerosene_long,drop_in_saf_long,which option chosen,200.108,79.844,78.573,77.709,71.816,91.872,150.371,158.996,-8.625
+RN–ExPol vs RN–H₂,passenger,232,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,353.478,186.191,183.944,183.189,174.581,203.697,281.781,290.046,-8.265
+RN–ExPol vs RN–H₂,passenger,238,Lufthansa,long,2027,kerosene_long,drop_in_saf_long,which option chosen,161.442,56.06,54.946,54.19,49.026,66.6,117.297,124.701,-7.403
+RN–ExPol vs RN–H₂,passenger,239,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,340.978,178.414,176.23,175.497,167.132,195.426,271.057,279.018,-7.961
+RN–ExPol vs RN–H₂,passenger,240,Lufthansa,long,2027,kerosene_long,drop_in_saf_long,which option chosen,187.225,72.343,71.129,70.304,64.675,83.833,139.51,147.693,-8.183
+RN–ExPol vs RN–H₂,passenger,243,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,251.511,93.078,92.682,90.367,83.766,106.69,175.369,195.291,-19.923
+RN–ExPol vs RN–H₂,passenger,244,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,307.558,123.825,123.365,120.68,113.025,139.61,221.913,245.017,-23.105
+RN–ExPol vs RN–H₂,passenger,245,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,355.383,164.184,163.221,160.872,152.465,181.458,263.348,284.894,-21.546
+RN–ExPol vs RN–H₂,passenger,246,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,354.034,163.376,162.416,160.074,151.691,180.602,262.201,283.686,-21.485
+RN–ExPol vs RN–H₂,passenger,247,Lufthansa CityLine,short,2041,kerosene_short,drop_in_saf_short,which option chosen,72.765,14.635,16.601,13.532,11.373,19.403,39.605,51.186,-11.581
+RN–ExPol vs RN–H₂,passenger,248,Lufthansa CityLine,short,2042,kerosene_short,drop_in_saf_short,which option chosen,66.656,12.835,15.076,11.85,9.847,17.62,36.158,47.322,-11.165
+RN–ExPol vs RN–H₂,passenger,249,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,94.18,22.52,24.126,21.175,18.598,27.824,54.055,67.567,-13.512
+RN–ExPol vs RN–H₂,passenger,250,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,76.67,14.02,15.423,12.844,10.591,18.657,41.752,53.565,-11.813
+RN–ExPol vs RN–H₂,passenger,251,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,85.2,17.326,18.568,16.101,13.732,22.229,47.372,59.959,-12.587
+RN–ExPol vs RN–H₂,passenger,252,Lufthansa CityLine,short,2041,kerosene_short,drop_in_saf_short,which option chosen,54.685,5.42,7.085,4.485,2.654,9.461,26.886,36.7,-9.815
+RN–ExPol vs RN–H₂,passenger,254,Lufthansa,medium,2038,kerosene_short,drop_in_saf_medium,which option chosen,15.111,-1.505,-1.201,-1.805,-2.385,-0.305,8.881,7.407,1.474
+RN–ExPol vs RN–H₂,passenger,255,Lufthansa CityLine,short,2037,kerosene_short,drop_in_saf_short,which option chosen,92.765,20.15,21.206,18.889,16.423,25.278,52.26,65.519,-13.259
+RN–ExPol vs RN–H₂,passenger,256,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,90.144,19.392,20.687,18.116,15.646,24.503,51.237,64.358,-13.121
+RN–ExPol vs RN–H₂,passenger,257,Lufthansa CityLine,short,2035,kerosene_short,drop_in_saf_short,which option chosen,115.245,28.538,29.227,27.135,24.337,34.415,67.792,83.19,-15.399
+RN–ExPol vs RN–H₂,passenger,258,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,82.357,16.137,17.349,14.943,12.631,20.921,45.15,57.43,-12.28
+RN–ExPol vs RN–H₂,passenger,259,Lufthansa CityLine,short,2026,kerosene_short,drop_in_saf_short,which option chosen,70.65,32.288,31.772,31.599,29.625,36.302,48.027,50.588,-2.561
+RN–ExPol vs RN–H₂,passenger,260,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,91.833,21.522,23.097,20.202,17.674,26.726,52.214,65.472,-13.258
+RN–ExPol vs RN–H₂,passenger,261,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,95.738,23.183,24.809,21.821,19.212,28.553,55.278,68.959,-13.681
+RN–ExPol vs RN–H₂,passenger,262,Lufthansa CityLine,short,2036,kerosene_short,drop_in_saf_short,which option chosen,121.279,32.309,33.297,30.818,27.876,38.46,72.231,88.245,-16.014
+RN–ExPol vs RN–H₂,passenger,263,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,83.242,-41.976,-41.211,-44.025,-48.272,-33.088,19.604,42.806,-23.203
+RN–ExPol vs RN–H₂,passenger,264,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,46.683,-54.618,-53.999,-56.276,-59.712,-47.428,-7.977,11.27,-19.248
+RN–ExPol vs RN–H₂,passenger,265,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,46.913,-54.539,-53.919,-56.199,-59.64,-47.338,-7.804,11.468,-19.272
+RN–ExPol vs RN–H₂,passenger,266,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,84.769,-41.448,-40.677,-43.513,-47.794,-32.489,20.756,44.124,-23.368
+RN–ExPol vs RN–H₂,passenger,267,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,70.553,-46.363,-45.65,-48.277,-52.243,-38.065,10.031,31.861,-21.83
+RN–ExPol vs RN–H₂,passenger,268,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,45.38,-55.069,-54.455,-56.712,-60.12,-47.939,-8.96,10.146,-19.107
+RN–ExPol vs RN–H₂,passenger,269,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,50.896,-53.161,-52.526,-54.864,-58.394,-45.776,-4.799,14.904,-19.703
+RN–ExPol vs RN–H₂,passenger,270,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,34.645,-58.781,-58.21,-60.31,-63.479,-52.15,-17.059,0.886,-17.945
+RN–ExPol vs RN–H₂,passenger,271,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,49.136,-53.77,-53.141,-55.454,-58.944,-46.466,-6.127,13.386,-19.513
+RN–ExPol vs RN–H₂,passenger,272,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,369.643,195.294,192.952,192.166,183.194,213.539,301.13,309.849,-8.719
+RN–ExPol vs RN–H₂,passenger,273,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,318.125,138.872,137.969,135.767,127.886,155.067,234.151,254.351,-20.2
+RN–ExPol vs RN–H₂,passenger,274,Eurowings Discover,long,2033,kerosene_long,drop_in_saf_long,which option chosen,101.328,-26.092,-25.564,-28.2,-32.747,-16.615,33.282,55.815,-22.533
+RN–ExPol vs RN–H₂,passenger,275,Eurowings Discover,long,2035,kerosene_long,drop_in_saf_long,which option chosen,16.51,-72.312,-71.607,-73.75,-76.616,-66.292,-29.67,-10.612,-19.057
+RN–ExPol vs RN–H₂,passenger,276,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,75.988,-44.484,-43.749,-46.456,-50.542,-35.934,14.131,36.549,-22.418
+RN–ExPol vs RN–H₂,passenger,277,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,303.662,103.286,103.7,99.934,92.409,118.914,201.665,232.566,-30.901
+RN–ExPol vs RN–H₂,passenger,290,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,553.08,272.897,271.486,268.044,255.725,298.211,424.246,455.819,-31.574
+RN–ExPol vs RN–H₂,passenger,291,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,436.402,206.834,205.678,202.858,192.764,227.575,326.582,352.452,-25.87
+RN–ExPol vs RN–H₂,passenger,292,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,462.896,196.163,196.123,191.65,181.101,217.991,332.965,370.893,-37.927
+RN–ExPol vs RN–H₂,passenger,293,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,398.929,173.205,172.64,169.342,159.937,192.598,290.567,318.952,-28.385
+RN–ExPol vs RN–H₂,passenger,294,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,438.192,182.897,182.859,178.578,168.482,203.789,312.557,348.911,-36.354
+RN–ExPol vs RN–H₂,passenger,295,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,332.816,114.079,114.531,110.419,102.205,131.139,223.925,257.544,-33.619
+RN–ExPol vs RN–H₂,passenger,296,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,557.437,263.296,262.559,258.261,246.006,288.566,414.36,451.349,-36.989
+RN–ExPol vs RN–H₂,passenger,297,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,484.376,207.114,207.073,202.423,191.458,229.804,350.492,389.867,-39.375
+RN–ExPol vs RN–H₂,passenger,299,Lufthansa,short,2037,kerosene_short,drop_in_saf_short,which option chosen,145.929,71.55,72.632,70.258,67.733,76.803,104.762,118.344,-13.582
+RN–ExPol vs RN–H₂,passenger,308,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,193.305,98.138,98.719,96.58,93.353,104.891,141.916,158.12,-16.204
+RN–ExPol vs RN–H₂,passenger,309,Lufthansa,short,2035,kerosene_short,hydrogen_short,which option chosen,171.964,79.988,80.718,78.499,75.531,86.221,122.533,132.748,-10.215
+RN–ExPol vs RN–H₂,passenger,310,Lufthansa,short,2036,kerosene_short,hydrogen_short,which option chosen,156.103,77.535,78.407,76.219,73.62,82.967,112.512,120.294,-7.782
+RN–ExPol vs RN–H₂,passenger,312,Lufthansa,short,2039,kerosene_short,drop_in_saf_short,which option chosen,113.366,51.204,52.596,50.037,47.802,55.804,78.631,90.352,-11.721
+RN–ExPol vs RN–H₂,passenger,313,Lufthansa,short,2045,kerosene_short,drop_in_saf_short,which option chosen,24.092,1.288,2.944,0.932,0.078,3.937,11.182,16.654,-5.472
+RN–ExPol vs RN–H₂,passenger,315,Lufthansa,short,2035,kerosene_short,hydrogen_short,which option chosen,184.414,88.564,89.326,87.013,83.92,95.06,133.529,145.099,-11.57
+RN–ExPol vs RN–H₂,passenger,317,Lufthansa,short,2035,kerosene_short,hydrogen_short,which option chosen,176.72,83.577,84.317,82.069,79.064,89.89,126.851,137.564,-10.713
+RN–ExPol vs RN–H₂,passenger,323,Lufthansa,short,2044,kerosene_short,drop_in_saf_short,which option chosen,51.836,15.215,17.441,14.605,13.238,19.087,30.009,38.342,-8.333
+RN–ExPol vs RN–H₂,passenger,324,Lufthansa,short,2046,kerosene_short,drop_in_saf_short,which option chosen,23.235,-2.222,-0.371,-2.623,-3.568,0.705,8.015,14.169,-6.154
+RN–ExPol vs RN–H₂,passenger,326,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,139.196,80.29,80.65,79.326,77.329,84.47,107.693,117.723,-10.03
+RN–ExPol vs RN–H₂,passenger,327,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,143.982,82.174,82.551,81.162,79.066,86.56,111.389,121.913,-10.524
+RN–ExPol vs RN–H₂,passenger,329,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,124.013,67.227,67.345,66.277,64.146,71.653,95.598,104.247,-8.649
+RN–ExPol vs RN–H₂,passenger,330,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,83.522,37.881,38.071,37.126,35.498,41.275,60.549,67.937,-7.388
+RN–ExPol vs RN–H₂,passenger,333,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,114.915,59.426,59.542,58.498,56.415,63.752,86.987,95.439,-8.452
+RN–ExPol vs RN–H₂,passenger,334,Lufthansa,short,2026,kerosene_short,drop_in_saf_short,which option chosen,109.664,70.095,69.563,69.385,67.349,74.236,93.464,96.105,-2.642
+RN–ExPol vs RN–H₂,passenger,335,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,102.967,52.785,52.889,51.945,50.062,56.696,77.032,84.675,-7.643
+RN–ExPol vs RN–H₂,passenger,336,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,107.113,56.18,56.286,55.329,53.417,60.151,80.896,88.654,-7.758
+RN–ExPol vs RN–H₂,passenger,358,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,108.357,54.07,54.183,53.162,51.125,58.302,80.881,89.15,-8.269
+RN–ExPol vs RN–H₂,passenger,359,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,106.787,53.021,53.133,52.122,50.104,57.212,79.506,87.695,-8.189
+RN–ExPol vs RN–H₂,passenger,361,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,95.261,45.936,46.038,45.111,43.259,49.781,69.648,77.161,-7.513
+RN–ExPol vs RN–H₂,passenger,362,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,115.32,57.728,57.848,56.764,54.603,62.217,86.603,95.375,-8.772
+RN–ExPol vs RN–H₂,passenger,366,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,133.415,71.465,71.843,70.451,68.35,75.861,100.769,111.318,-10.548
+RN–ExPol vs RN–H₂,passenger,367,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,142.742,76.157,76.563,75.067,72.809,80.882,108.356,119.693,-11.338
+RN–ExPol vs RN–H₂,passenger,376,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,158.294,91.583,91.861,90.48,88.1,96.543,122.804,133.602,-10.798
+RN–ExPol vs RN–H₂,passenger,377,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,155.673,86.212,86.637,85.076,82.72,91.142,120.208,132.035,-11.827
+RN–ExPol vs RN–H₂,passenger,378,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,165.825,96.361,96.65,95.212,92.734,101.525,129.301,140.545,-11.244
+RN–ExPol vs RN–H₂,passenger,379,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,138.101,74.311,74.701,73.268,71.104,78.838,104.765,115.626,-10.862
+RN–ExPol vs RN–H₂,passenger,380,Eurowings Discover,short,2026,kerosene_short,drop_in_saf_short,which option chosen,13.344,-8.205,-8.495,-8.592,-9.701,-5.95,-5.678,-4.24,-1.439
+RN–ExPol vs RN–H₂,passenger,381,Eurowings Discover,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,47.57,11.051,11.583,10.417,9.177,13.63,28.168,34.837,-6.668
+RN–ExPol vs RN–H₂,passenger,382,Eurowings Discover,short,2038,kerosene_short,drop_in_saf_short,which option chosen,-0.737,-29.341,-28.818,-29.857,-30.856,-27.275,-15.968,-10.663,-5.305
+RN–ExPol vs RN–H₂,passenger,383,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,52.029,13.713,14.138,13.071,11.804,16.362,30.722,37.619,-6.896
+RN–ExPol vs RN–H₂,passenger,384,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.373,14.471,14.903,13.819,12.533,17.161,31.847,38.849,-7.002
+RN–ExPol vs RN–H₂,passenger,385,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,52.601,14.036,14.464,13.39,12.114,16.702,31.201,38.142,-6.941
+RN–ExPol vs RN–H₂,passenger,386,Eurowings Discover,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,50.075,12.476,13.023,11.823,10.546,15.131,30.268,37.134,-6.865
+RN–ExPol vs RN–H₂,passenger,387,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.529,14.559,14.991,13.906,12.617,17.253,31.977,38.991,-7.014
+RN–ExPol vs RN–H₂,passenger,388,Eurowings Discover,short,2038,kerosene_short,drop_in_saf_short,which option chosen,2.187,-28.587,-28.024,-29.142,-30.216,-26.364,-13.858,-8.151,-5.707
+RN–ExPol vs RN–H₂,passenger,389,Eurowings Discover,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,38.781,6.054,6.53,5.485,4.374,8.365,20.802,26.778,-5.976
+RN–ExPol vs RN–H₂,passenger,390,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,727.899,348.313,348.256,341.891,326.879,379.377,534.886,588.332,-53.446
+RN–ExPol vs RN–H₂,passenger,391,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,738.034,351.883,351.826,345.35,330.079,383.484,542.556,596.904,-54.349
+RN–ExPol vs RN–H₂,passenger,392,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,688.254,322.81,322.755,316.627,302.175,352.716,508.531,560.032,-51.501
+RN–ExPol vs RN–H₂,passenger,393,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,658.386,307.27,307.218,301.329,287.444,336.004,484.044,533.575,-49.531
+RN–ExPol vs RN–H₂,passenger,394,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,691.379,303.681,304.482,297.195,282.635,333.919,493.59,552.213,-58.623
+RN–ExPol vs RN–H₂,passenger,395,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,155.028,84.79,85.082,83.628,81.123,90.012,118.214,129.583,-11.369
+RN–ExPol vs RN–H₂,passenger,396,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,51.807,13.587,14.012,12.947,11.683,16.23,30.536,37.415,-6.879
+RN–ExPol vs RN–H₂,passenger,397,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,57.682,16.901,17.354,16.218,14.869,19.721,35.45,42.79,-7.34
+RN–ExPol vs RN–H₂,passenger,398,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.263,14.409,14.84,13.758,12.473,17.095,31.754,38.748,-6.993
+RN–ExPol vs RN–H₂,passenger,399,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,60.18,18.311,18.776,17.609,16.224,21.205,37.54,45.076,-7.536
+RN–ExPol vs RN–H₂,passenger,400,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,55.566,15.708,16.151,15.04,13.722,18.464,33.681,40.855,-7.174
+RN–ExPol vs RN–H₂,passenger,401,Eurowings Discover,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,28.884,0.194,0.719,-0.324,-1.325,2.267,13.724,19.044,-5.32
+RN–ExPol vs RN–H₂,passenger,402,Eurowings Discover,short,2034,kerosene_short,drop_in_saf_short,which option chosen,51.19,-11.059,-10.679,-12.078,-14.189,-6.642,18.432,29.031,-10.599
+RN–ExPol vs RN–H₂,passenger,403,Eurowings Discover,short,2034,kerosene_short,drop_in_saf_short,which option chosen,44.678,-12.836,-12.484,-13.777,-15.727,-8.754,13.697,23.49,-9.793
+RN–ExPol vs RN–H₂,passenger,404,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,136.85,69.034,69.448,67.924,65.624,73.846,102.002,113.549,-11.547
+RN–ExPol vs RN–H₂,passenger,405,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,140.3,70.729,71.154,69.59,67.231,75.666,104.793,116.639,-11.846
+RN–ExPol vs RN–H₂,passenger,406,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,312.883,93.299,94.211,89.667,81.832,109.632,197.849,234.874,-37.025
+RN–ExPol vs RN–H₂,passenger,407,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,273.999,62.413,63.705,58.95,51.773,77.43,164.814,202.299,-37.485
+RN–ExPol vs RN–H₂,passenger,408,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,240.174,48.119,49.292,44.976,38.461,61.75,138.321,172.576,-34.255
+RN–ExPol vs RN–H₂,passenger,409,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,370.288,96.197,98.374,91.76,82.915,114.773,224.932,275.93,-50.999
+RN–ExPol vs RN–H₂,passenger,410,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,434.749,140.534,142.331,135.72,125.74,161.417,279.671,330.82,-51.149
+RN–ExPol vs RN–H₂,passenger,411,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,505.388,201.826,202.453,196.747,185.347,225.502,353.594,399.765,-46.172
+RN–ExPol vs RN–H₂,passenger,412,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,495.657,197.22,197.837,192.228,181.02,220.497,345.787,391.2,-45.413
+RN–ExPol vs RN–H₂,passenger,413,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,483.546,189.902,190.509,184.99,173.963,212.805,335.476,380.179,-44.704
+RN–ExPol vs RN–H₂,passenger,414,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,454.755,146.949,148.829,141.913,131.471,168.796,294.575,347.972,-53.396
+RN–ExPol vs RN–H₂,passenger,415,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,488.78,179.352,180.636,174.233,163.192,202.367,325.932,377.085,-51.153
+RN–ExPol vs RN–H₂,passenger,416,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,401.628,134.062,135.172,129.636,120.089,153.963,265.9,310.47,-44.57
+RN–ExPol vs RN–H₂,passenger,417,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,436.668,152.287,153.467,147.582,137.435,173.439,292.091,339.306,-47.215
+RN–ExPol vs RN–H₂,passenger,418,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,466.026,170.166,171.394,165.271,154.715,192.172,308.272,357.291,-49.02
+RN–ExPol vs RN–H₂,passenger,419,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,544.916,206.235,207.64,200.632,188.548,231.426,371.085,426.838,-55.753
+RN–ExPol vs RN–H₂,passenger,420,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,511.497,205.739,206.371,200.624,189.142,229.587,356.478,402.975,-46.496
+RN–ExPol vs RN–H₂,passenger,421,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,333.194,91.509,92.985,87.554,79.356,108.663,204.66,247.122,-42.462
+RN–ExPol vs RN–H₂,passenger,422,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,400.762,137.666,138.758,133.313,123.926,157.235,261.777,305.645,-43.868
+RN–ExPol vs RN–H₂,passenger,423,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,692.631,302.381,303.187,295.852,281.197,332.818,497.478,556.479,-59.0
+RN–ExPol vs RN–H₂,passenger,424,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,675.872,293.799,294.589,287.407,273.059,323.599,483.79,541.581,-57.79
+RN–ExPol vs RN–H₂,passenger,425,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,594.554,232.405,233.907,226.413,213.492,259.341,409.973,469.417,-59.444
+RN–ExPol vs RN–H₂,passenger,426,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,599.077,256.261,256.969,250.526,237.652,282.999,419.892,471.873,-51.981
+RN–ExPol vs RN–H₂,passenger,427,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,627.807,270.363,271.102,264.383,250.96,298.242,443.13,497.276,-54.145
+RN–ExPol vs RN–H₂,passenger,428,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,641.191,277.726,278.477,271.645,257.996,306.074,454.254,509.29,-55.037
+RN–ExPol vs RN–H₂,passenger,429,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,618.365,265.717,266.446,259.818,246.575,293.222,435.489,488.925,-53.436
+RN–ExPol vs RN–H₂,passenger,430,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,660.67,286.943,287.715,280.691,266.656,316.092,469.879,526.434,-56.555
+RN–ExPol vs RN–H₂,passenger,431,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,666.165,289.502,290.281,283.201,269.056,318.88,474.272,531.261,-56.99
+RN–ExPol vs RN–H₂,passenger,443,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,164.857,95.133,95.422,93.979,91.492,100.317,128.236,139.522,-11.286
+RN–ExPol vs RN–H₂,passenger,444,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,154.58,85.388,85.81,84.255,81.909,90.298,119.216,130.997,-11.782
+RN–ExPol vs RN–H₂,passenger,446,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,154.362,85.948,86.366,84.829,82.509,90.803,119.29,130.939,-11.649
+RN–ExPol vs RN–H₂,passenger,447,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,152.442,82.844,83.269,81.705,79.344,87.782,116.925,128.776,-11.851
+RN–ExPol vs RN–H₂,passenger,448,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,133.801,72.268,72.644,71.261,69.174,76.634,101.312,111.789,-10.477
+RN–ExPol vs RN–H₂,passenger,449,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,153.797,86.252,86.665,85.147,82.857,91.046,119.051,130.552,-11.501
+RN–ExPol vs RN–H₂,passenger,455,German Airways,short,2034,kerosene_short,drop_in_saf_short,which option chosen,9.211,-19.181,-19.008,-19.646,-20.609,-17.166,-4.541,0.293,-4.834
+RN–ExPol vs RN–H₂,passenger,456,German Airways,medium,2036,drop_in_saf_medium,drop_in_saf_long,which option chosen,80.539,58.023,57.429,57.613,53.502,59.264,55.793,320.66,-264.866
+RN–ExPol vs RN–H₂,passenger,475,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,320.66,40.524,280.135
+RN–ExPol vs RN–H₂,passenger,476,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,320.66,36.058,284.602
+RN–ExPol vs RN–H₂,passenger,477,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,320.66,29.178,291.482
+RN–ExPol vs RN–H₂,passenger,478,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,320.66,-31.403,352.063
+RN–ExPol vs RN–H₂,passenger,479,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,127.575,95.986,95.154,95.412,89.645,97.728,129.771,119.013,10.758
+RN–ExPol vs RN–H₂,passenger,480,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,122.429,91.92,91.116,91.366,85.795,93.602,129.771,119.013,10.758
+RN–ExPol vs RN–H₂,passenger,481,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,123.208,92.536,91.727,91.978,86.378,94.227,129.771,119.013,10.758
+RN–ExPol vs RN–H₂,passenger,482,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,121.996,91.578,90.776,91.025,85.471,93.255,129.771,119.013,10.758
+RN–ExPol vs RN–H₂,passenger,483,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.575,-13.285,-13.489,-13.426,-14.833,-12.86,-24.95,129.771,-154.722
+RN–ExPol vs RN–H₂,passenger,484,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.575,-13.285,-13.489,-13.426,-14.833,-12.86,-24.95,45.996,-70.947
+RN–ExPol vs RN–H₂,passenger,485,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,24.042,-17.213,-16.755,-17.904,-19.269,-14.361,-7.103,129.771,-136.874
+RN–ExPol vs RN–H₂,passenger,486,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,29.905,-15.986,-15.476,-16.755,-18.273,-12.813,-2.979,129.771,-132.75
+RN–ExPol vs RN–H₂,passenger,487,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,111.085,53.791,54.427,52.831,50.936,57.752,60.306,70.395,-10.089
+RN–ExPol vs RN–H₂,passenger,488,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,111.678,54.116,54.755,53.152,51.248,58.096,61.045,71.206,-10.162
+RN–ExPol vs RN–H₂,passenger,490,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,17.956,-19.085,-18.673,-19.705,-20.93,-16.524,-10.852,129.771,-140.623
+RN–ExPol vs RN–H₂,passenger,491,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,53.193,3.473,4.025,2.64,0.996,6.911,-7.028,0.413,-7.441
+RN–ExPol vs RN–H₂,passenger,492,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,41.052,1.331,1.772,0.665,-0.649,4.077,-20.368,-15.627,-4.741
+RN–ExPol vs RN–H₂,passenger,493,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,58.851,4.657,5.259,3.75,1.957,8.404,-1.058,7.59,-8.649
+RN–ExPol vs RN–H₂,passenger,494,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,53.773,3.595,4.152,2.754,1.094,7.064,-6.416,1.148,-7.564
+RN–ExPol vs RN–H₂,passenger,495,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,53.822,3.605,4.162,2.764,1.103,7.077,-6.364,1.211,-7.575
+RN–ExPol vs RN–H₂,passenger,496,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,58.5,4.584,5.183,3.681,1.898,8.312,-1.429,7.145,-8.574
+RN–ExPol vs RN–H₂,passenger,497,Lufthansa,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,131.859,91.501,90.438,90.767,83.399,93.726,99.816,13.23,86.586
+RN–ExPol vs RN–H₂,passenger,498,LEAV Aviation,medium,2036,drop_in_saf_medium,drop_in_saf_short,which option chosen,33.764,21.06,20.726,20.829,18.51,21.761,12.825,99.816,-86.99
+RN–ExPol vs RN–H₂,passenger,499,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,301.621,25.625,27.817,21.157,12.251,44.33,155.549,206.876,-51.327
+RN–ExPol vs RN–H₂,passenger,500,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,293.181,34.525,36.104,30.292,21.519,52.883,158.276,203.545,-45.269
+RN–ExPol vs RN–H₂,passenger,501,Condor,long,2033,kerosene_long,drop_in_saf_long,which option chosen,322.102,60.308,61.394,55.977,46.636,79.78,183.606,227.269,-43.663
+RN–ExPol vs RN–H₂,passenger,502,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,299.237,24.954,27.133,20.514,11.663,43.544,153.809,204.84,-51.032
+RN–ExPol vs RN–H₂,passenger,503,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,281.693,20.022,22.101,15.786,7.342,37.757,140.998,189.856,-48.857
+RN–ExPol vs RN–H₂,passenger,504,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,292.854,23.16,25.302,18.794,10.091,41.438,149.147,199.388,-50.24
+RN–ExPol vs RN–H₂,passenger,505,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,291.663,22.825,24.961,18.473,9.798,41.046,148.278,198.371,-50.093
+RN–ExPol vs RN–H₂,passenger,506,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,288.831,22.029,24.148,17.71,9.1,40.112,146.21,195.952,-49.742
+RN–ExPol vs RN–H₂,passenger,507,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,288.996,22.075,24.196,17.754,9.141,40.166,146.331,196.093,-49.762
+RN–ExPol vs RN–H₂,passenger,508,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,304.4,26.406,28.614,21.906,12.935,45.247,157.579,209.25,-51.671
+RN–ExPol vs RN–H₂,passenger,509,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,301.059,25.467,27.656,21.005,12.112,44.145,155.139,206.396,-51.257
+RN–ExPol vs RN–H₂,passenger,510,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,268.26,16.245,18.248,12.166,4.034,33.326,131.189,178.382,-47.192
+RN–ExPol vs RN–H₂,passenger,511,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,271.178,17.066,19.085,12.952,4.752,34.288,133.32,180.874,-47.554
+RN–ExPol vs RN–H₂,passenger,512,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,281.79,21.598,23.665,17.386,8.99,39.232,139.496,188.099,-48.602
+RN–ExPol vs RN–H₂,passenger,513,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,299.036,26.446,28.612,22.033,13.237,44.921,152.089,202.829,-50.74
+RN–ExPol vs RN–H₂,passenger,514,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,292.729,24.673,26.802,20.334,11.684,42.841,147.483,197.441,-49.958
+RN–ExPol vs RN–H₂,passenger,515,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,327.904,51.658,53.345,47.137,37.767,71.265,177.528,225.705,-48.178
+RN–ExPol vs RN–H₂,passenger,516,Condor,long,2035,kerosene_long,drop_in_saf_long,which option chosen,301.871,25.695,27.889,21.224,12.312,44.413,155.732,207.09,-51.358
+RN–ExPol vs RN–H₂,passenger,517,German Airways,short,2034,kerosene_short,drop_in_saf_short,which option chosen,6.94,-20.161,-19.995,-20.604,-21.523,-18.238,-6.327,-1.713,-4.614
+RN–ExPol vs RN–H₂,passenger,518,Condor,short,2033,kerosene_short,drop_in_saf_short,which option chosen,-0.24,-29.258,-29.138,-29.738,-30.773,-27.101,-14.228,-9.531,-4.697
+RN–ExPol vs RN–H₂,passenger,522,Condor,short,2033,kerosene_short,drop_in_saf_short,which option chosen,18.615,-21.957,-21.788,-22.628,-24.075,-18.94,-2.455,4.113,-6.567
+RN–ExPol vs RN–H₂,passenger,523,Condor,short,2033,kerosene_short,drop_in_saf_short,which option chosen,14.119,-23.229,-23.073,-23.847,-25.179,-20.452,-5.74,0.305,-6.045
+RN–ExPol vs RN–H₂,passenger,524,Condor,short,2034,kerosene_short,drop_in_saf_short,which option chosen,4.203,-28.732,-28.531,-29.271,-30.388,-26.395,-12.667,-7.059,-5.608
+RN–ExPol vs RN–H₂,passenger,525,Condor,short,2034,kerosene_short,drop_in_saf_short,which option chosen,2.464,-29.154,-28.961,-29.671,-30.744,-26.91,-13.911,-8.528,-5.384
+RN–ExPol vs RN–H₂,passenger,526,Condor,short,2034,kerosene_short,drop_in_saf_short,which option chosen,3.685,-28.858,-28.659,-29.39,-30.494,-26.548,-13.038,-7.497,-5.541
+RN–ExPol vs RN–H₂,passenger,527,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,10.213,-27.444,-26.896,-28.097,-29.376,-24.784,-9.749,-2.873,-6.876
+RN–ExPol vs RN–H₂,passenger,528,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,73.415,34.311,34.622,33.678,32.417,36.962,53.034,59.978,-6.945
+RN–ExPol vs RN–H₂,passenger,529,TUIfly,medium,2029,kerosene_medium,drop_in_saf_medium,which option chosen,90.055,57.828,57.665,57.269,55.853,60.739,74.924,78.667,-3.743
+RN–ExPol vs RN–H₂,passenger,530,TUIfly,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,78.902,55.302,54.982,54.878,53.657,57.784,61.966,63.543,-1.577
+RN–ExPol vs RN–H₂,passenger,531,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,60.885,26.215,26.49,25.654,24.535,28.565,42.168,48.325,-6.157
+RN–ExPol vs RN–H₂,passenger,532,TUIfly,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,81.373,39.887,40.217,39.216,37.877,42.699,58.872,66.24,-7.368
+RN–ExPol vs RN–H₂,passenger,533,Condor,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,23.155,-0.369,-0.989,-0.797,-5.091,0.928,-2.356,58.159,-60.515
+RN–ExPol vs RN–H₂,passenger,534,TUIfly,medium,2030,kerosene_medium,drop_in_saf_medium,which option chosen,88.445,54.646,54.561,54.067,52.659,57.549,72.726,77.104,-4.378
+RN–ExPol vs RN–H₂,passenger,535,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,83.761,43.439,43.685,42.779,41.411,46.301,62.92,69.787,-6.866
+RN–ExPol vs RN–H₂,passenger,536,Universal Sky Carrier,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,-15.998,-21.096,-21.164,-21.187,-21.45,-20.562,-20.851,-20.51,-0.34
+RN–ExPol vs RN–H₂,passenger,537,Universal Sky Carrier,short,2026,kerosene_short,drop_in_saf_short,which option chosen,-41.507,-41.592,-41.593,-41.594,-41.598,-41.583,-43.602,-43.596,-0.006
+RN–ExPol vs RN–H₂,passenger,538,German Airways,short,2033,kerosene_short,drop_in_saf_short,which option chosen,17.379,-13.091,-12.964,-13.595,-14.682,-10.825,1.433,6.365,-4.932
+RN–ExPol vs RN–H₂,passenger,539,Eurowings Discover,long,2036,kerosene_long,drop_in_saf_long,which option chosen,66.702,-50.504,-49.203,-52.467,-56.344,-42.401,2.518,26.677,-24.159
+RN–ExPol vs RN–H₂,passenger,540,Eurowings Discover,long,2035,kerosene_long,drop_in_saf_long,which option chosen,135.018,-28.317,-27.02,-30.961,-36.232,-17.247,50.136,82.039,-31.904
+RN–ExPol vs RN–H₂,passenger,541,German Airways,short,2033,kerosene_short,drop_in_saf_short,which option chosen,19.32,-12.194,-12.063,-12.715,-13.839,-9.851,2.982,8.083,-5.101
+Worst-case mean vs Worst-case ES,passenger,36,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,90.255,48.175,48.432,47.487,46.06,51.162,50.032,63.092,-13.059
+Worst-case mean vs Worst-case ES,passenger,38,TUIfly,medium,2034,kerosene_medium,drop_in_saf_medium,which option chosen,87.217,46.151,46.402,45.479,44.086,49.066,47.796,60.541,-12.745
+Worst-case mean vs Worst-case ES,passenger,40,Eurowings,short,2035,kerosene_short,drop_in_saf_short,which option chosen,68.862,20.529,20.913,19.746,18.187,23.805,22.352,38.132,-15.78
+Worst-case mean vs Worst-case ES,passenger,41,Eurowings,short,2034,kerosene_short,drop_in_saf_short,which option chosen,97.846,40.307,40.659,39.366,37.414,44.39,42.932,60.788,-17.856
+Worst-case mean vs Worst-case ES,passenger,46,Lufthansa,long,2035,kerosene_long,drop_in_saf_long,which option chosen,400.879,139.384,141.462,135.151,126.713,157.107,147.339,233.739,-86.4
+Worst-case mean vs Worst-case ES,passenger,49,Lufthansa,long,2036,kerosene_long,drop_in_saf_long,which option chosen,311.093,84.898,87.409,81.109,73.627,100.536,89.751,166.174,-76.423
+Worst-case mean vs Worst-case ES,passenger,56,Lufthansa,long,2042,kerosene_long,drop_in_saf_long,which option chosen,192.687,44.112,50.298,41.393,35.864,57.321,46.363,105.374,-59.011
+Worst-case mean vs Worst-case ES,passenger,59,Lufthansa,long,2037,kerosene_long,drop_in_saf_long,which option chosen,314.187,84.535,87.875,80.547,72.75,100.754,90.197,169.037,-78.84
+Worst-case mean vs Worst-case ES,passenger,74,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,495.778,213.512,213.47,208.737,197.574,236.612,234.548,304.812,-70.263
+Worst-case mean vs Worst-case ES,passenger,76,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,451.906,201.854,201.227,197.574,187.155,223.336,224.193,279.829,-55.636
+Worst-case mean vs Worst-case ES,passenger,79,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,392.778,143.437,143.952,139.266,129.902,162.885,160.174,227.44,-67.266
+Worst-case mean vs Worst-case ES,passenger,80,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,359.908,137.24,137.207,133.473,124.667,155.463,153.902,209.593,-55.691
+Worst-case mean vs Worst-case ES,passenger,82,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,367.186,141.489,141.455,137.67,128.745,159.959,158.782,215.214,-56.432
+Worst-case mean vs Worst-case ES,passenger,83,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,397.984,157.834,157.798,153.77,144.273,177.487,175.304,235.27,-59.966
+Worst-case mean vs Worst-case ES,passenger,85,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,399.461,158.633,158.597,154.558,145.034,178.341,176.245,236.376,-60.132
+Worst-case mean vs Worst-case ES,passenger,87,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,419.076,169.955,169.918,165.74,155.888,190.342,189.296,251.455,-62.159
+Worst-case mean vs Worst-case ES,passenger,88,Eurowings,short,2035,drop_in_saf_short,hydrogen_short,which option chosen,82.39,48.001,47.128,47.405,41.802,49.9,54.287,47.893,6.393
+Worst-case mean vs Worst-case ES,passenger,90,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,134.84,68.519,68.794,67.421,65.056,73.45,71.916,91.328,-19.412
+Worst-case mean vs Worst-case ES,passenger,92,Eurowings,short,2033,kerosene_short,drop_in_saf_short,which option chosen,136.163,68.174,68.456,67.049,64.624,73.229,71.919,91.819,-19.9
+Worst-case mean vs Worst-case ES,passenger,114,Eurowings,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,214.004,136.244,137.108,134.942,132.37,141.621,138.727,164.617,-25.89
+Worst-case mean vs Worst-case ES,passenger,115,Eurowings,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,188.419,119.783,121.039,118.545,116.149,124.742,122.102,145.966,-23.863
+Worst-case mean vs Worst-case ES,passenger,117,Eurowings,medium,2038,kerosene_medium,drop_in_saf_medium,which option chosen,180.596,114.169,115.384,112.971,110.652,118.968,116.024,139.119,-23.096
+Worst-case mean vs Worst-case ES,passenger,118,Eurowings,medium,2039,kerosene_medium,drop_in_saf_medium,which option chosen,185.854,119.01,120.508,117.756,115.352,123.957,120.982,144.784,-23.802
+Worst-case mean vs Worst-case ES,passenger,122,Eurowings,short,2026,kerosene_short,drop_in_saf_short,which option chosen,112.923,71.023,70.458,70.271,68.11,75.419,66.058,71.08,-5.023
+Worst-case mean vs Worst-case ES,passenger,125,Eurowings,short,2035,kerosene_short,hydrogen_short,which option chosen,142.391,57.426,58.101,56.05,53.309,63.184,60.268,83.752,-23.485
+Worst-case mean vs Worst-case ES,passenger,126,Eurowings,short,2036,kerosene_short,hydrogen_short,which option chosen,124.819,49.549,50.385,48.288,45.798,54.753,50.391,69.641,-19.25
+Worst-case mean vs Worst-case ES,passenger,166,TUIfly,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,82.353,48.592,48.587,48.021,46.686,51.355,51.226,59.757,-8.53
+Worst-case mean vs Worst-case ES,passenger,172,Condor,short,2026,kerosene_short,drop_in_saf_short,which option chosen,7.031,-16.256,-16.569,-16.674,-17.872,-13.819,-14.367,-11.575,-2.792
+Worst-case mean vs Worst-case ES,passenger,187,Condor,short,2037,kerosene_short,drop_in_saf_short,which option chosen,4.238,-28.748,-28.268,-29.321,-30.441,-26.419,-27.671,-16.456,-11.215
+Worst-case mean vs Worst-case ES,passenger,208,Eurowings,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,171.749,132.128,131.596,131.417,129.378,136.274,131.715,136.465,-4.75
+Worst-case mean vs Worst-case ES,passenger,210,Eurowings,medium,2031,kerosene_medium,drop_in_saf_medium,which option chosen,198.981,139.538,139.53,138.533,136.182,144.403,143.845,158.864,-15.019
+Worst-case mean vs Worst-case ES,passenger,212,Eurowings,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,121.831,78.97,77.84,78.191,70.365,81.333,70.279,152.53,-82.252
+Worst-case mean vs Worst-case ES,passenger,220,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,177.752,79.382,79.983,77.773,74.437,86.363,83.542,114.069,-30.527
+Worst-case mean vs Worst-case ES,passenger,225,Lufthansa,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,209.543,131.742,132.874,130.391,127.75,137.237,134.263,160.715,-26.452
+Worst-case mean vs Worst-case ES,passenger,226,Lufthansa,medium,2040,kerosene_medium,drop_in_saf_medium,which option chosen,165.161,103.503,105.162,102.297,100.009,108.186,105.333,127.855,-22.522
+Worst-case mean vs Worst-case ES,passenger,228,Lufthansa,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,215.332,135.061,135.953,133.717,131.062,140.611,138.07,164.796,-26.727
+Worst-case mean vs Worst-case ES,passenger,229,Lufthansa,medium,2035,kerosene_medium,drop_in_saf_medium,which option chosen,235.734,148.134,148.83,146.716,143.889,154.071,151.128,179.729,-28.601
+Worst-case mean vs Worst-case ES,passenger,232,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,353.478,186.191,183.944,183.189,174.581,203.697,212.132,228.876,-16.744
+Worst-case mean vs Worst-case ES,passenger,239,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,340.978,178.414,176.23,175.497,167.132,195.426,203.374,219.575,-16.201
+Worst-case mean vs Worst-case ES,passenger,245,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,355.383,164.184,163.221,160.872,152.465,181.458,183.788,221.777,-37.99
+Worst-case mean vs Worst-case ES,passenger,246,Lufthansa,long,2029,kerosene_long,drop_in_saf_long,which option chosen,354.034,163.376,162.416,160.074,151.691,180.602,182.867,220.749,-37.882
+Worst-case mean vs Worst-case ES,passenger,250,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,76.67,14.02,15.423,12.844,10.591,18.657,15.767,38.076,-22.309
+Worst-case mean vs Worst-case ES,passenger,251,Lufthansa CityLine,short,2038,kerosene_short,drop_in_saf_short,which option chosen,85.2,17.326,18.568,16.101,13.732,22.229,19.202,42.801,-23.599
+Worst-case mean vs Worst-case ES,passenger,254,Lufthansa,medium,2037,kerosene_short,drop_in_saf_medium,which option chosen,17.054,0.268,0.512,-0.023,-0.593,1.453,3.787,3.319,0.468
+Worst-case mean vs Worst-case ES,passenger,257,Lufthansa CityLine,short,2035,kerosene_short,drop_in_saf_short,which option chosen,115.245,28.538,29.227,27.135,24.337,34.415,31.744,60.053,-28.309
+Worst-case mean vs Worst-case ES,passenger,259,Lufthansa CityLine,short,2026,kerosene_short,drop_in_saf_short,which option chosen,70.65,32.288,31.772,31.599,29.625,36.302,32.055,36.654,-4.599
+Worst-case mean vs Worst-case ES,passenger,261,Lufthansa CityLine,short,2039,kerosene_short,drop_in_saf_short,which option chosen,95.738,23.183,24.809,21.821,19.212,28.553,25.185,51.021,-25.836
+Worst-case mean vs Worst-case ES,passenger,262,Lufthansa CityLine,short,2036,kerosene_short,drop_in_saf_short,which option chosen,121.279,32.309,33.297,30.818,27.876,38.46,35.262,64.885,-29.623
+Worst-case mean vs Worst-case ES,passenger,266,Eurowings Discover,long,2033,kerosene_long,drop_in_saf_long,which option chosen,87.143,-31.5,-31.007,-33.462,-37.696,-22.675,-26.945,9.174,-36.119
+Worst-case mean vs Worst-case ES,passenger,270,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,34.645,-58.781,-58.21,-60.31,-63.479,-52.15,-55.906,-25.338,-30.568
+Worst-case mean vs Worst-case ES,passenger,272,Lufthansa,long,2026,kerosene_long,drop_in_saf_long,which option chosen,369.643,195.294,192.952,192.166,183.194,213.539,228.541,246.097,-17.556
+Worst-case mean vs Worst-case ES,passenger,274,Eurowings Discover,long,2033,kerosene_long,drop_in_saf_long,which option chosen,101.328,-26.092,-25.564,-28.2,-32.747,-16.615,-19.706,18.9,-38.606
+Worst-case mean vs Worst-case ES,passenger,297,Lufthansa,long,2030,kerosene_long,drop_in_saf_long,which option chosen,484.341,223.536,222.883,219.072,208.206,245.943,245.28,303.308,-58.029
+Worst-case mean vs Worst-case ES,passenger,299,Lufthansa,short,2035,kerosene_short,hydrogen_short,which option chosen,147.194,71.448,72.05,70.222,67.778,76.582,72.364,96.704,-24.341
+Worst-case mean vs Worst-case ES,passenger,308,Lufthansa,short,2034,kerosene_short,drop_in_saf_short,which option chosen,193.305,98.138,98.719,96.58,93.353,104.891,102.345,131.878,-29.533
+Worst-case mean vs Worst-case ES,passenger,312,Lufthansa,short,2037,kerosene_short,hydrogen_short,which option chosen,117.511,52.841,53.782,51.718,49.523,57.409,53.129,71.435,-18.306
+Worst-case mean vs Worst-case ES,passenger,334,Lufthansa,short,2026,kerosene_short,drop_in_saf_short,which option chosen,109.664,70.095,69.563,69.385,67.349,74.236,76.989,81.733,-4.744
+Worst-case mean vs Worst-case ES,passenger,335,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,102.967,52.785,52.889,51.945,50.062,56.696,56.16,69.885,-13.724
+Worst-case mean vs Worst-case ES,passenger,361,Lufthansa,short,2032,kerosene_short,drop_in_saf_short,which option chosen,95.261,45.936,46.038,45.111,43.259,49.781,49.133,62.623,-13.49
+Worst-case mean vs Worst-case ES,passenger,376,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,158.294,91.583,91.861,90.48,88.1,96.543,95.062,114.588,-19.526
+Worst-case mean vs Worst-case ES,passenger,377,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,155.804,90.516,90.788,89.436,87.108,95.371,93.698,112.808,-19.109
+Worst-case mean vs Worst-case ES,passenger,380,Eurowings Discover,short,2026,kerosene_short,drop_in_saf_short,which option chosen,13.344,-8.205,-8.495,-8.592,-9.701,-5.95,-14.65,-12.067,-2.583
+Worst-case mean vs Worst-case ES,passenger,384,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.373,14.471,14.903,13.819,12.533,17.161,15.682,28.634,-12.953
+Worst-case mean vs Worst-case ES,passenger,385,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,52.601,14.036,14.464,13.39,12.114,16.702,15.176,28.016,-12.841
+Worst-case mean vs Worst-case ES,passenger,387,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.529,14.559,14.991,13.906,12.617,17.253,15.784,28.759,-12.975
+Worst-case mean vs Worst-case ES,passenger,389,Eurowings Discover,medium,2037,kerosene_medium,drop_in_saf_medium,which option chosen,38.781,6.054,6.53,5.485,4.374,8.365,7.21,18.337,-11.127
+Worst-case mean vs Worst-case ES,passenger,390,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,727.899,348.313,348.256,341.891,326.879,379.377,376.988,471.047,-94.059
+Worst-case mean vs Worst-case ES,passenger,391,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,738.034,351.883,351.826,345.35,330.079,383.484,381.927,477.591,-95.664
+Worst-case mean vs Worst-case ES,passenger,398,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,53.263,14.409,14.84,13.758,12.473,17.095,15.609,28.546,-12.937
+Worst-case mean vs Worst-case ES,passenger,400,Eurowings Discover,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,55.566,15.708,16.151,15.04,13.722,18.464,17.119,30.39,-13.271
+Worst-case mean vs Worst-case ES,passenger,403,Eurowings Discover,short,2034,kerosene_short,drop_in_saf_short,which option chosen,44.678,-12.836,-12.484,-13.777,-15.727,-8.754,-10.217,7.632,-17.848
+Worst-case mean vs Worst-case ES,passenger,405,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,140.468,75.076,75.348,73.994,71.662,79.938,78.279,97.419,-19.14
+Worst-case mean vs Worst-case ES,passenger,407,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,274.717,75.827,76.653,72.537,65.44,90.621,84.742,143.603,-58.86
+Worst-case mean vs Worst-case ES,passenger,409,Lufthansa,long,2034,kerosene_long,drop_in_saf_long,which option chosen,369.708,112.118,113.691,107.903,99.165,130.401,121.272,201.167,-79.894
+Worst-case mean vs Worst-case ES,passenger,414,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,453.721,164.386,165.587,159.599,149.276,185.907,178.095,262.587,-84.492
+Worst-case mean vs Worst-case ES,passenger,416,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,401.479,149.914,150.434,145.705,136.258,169.535,164.579,232.434,-67.855
+Worst-case mean vs Worst-case ES,passenger,417,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,436.209,168.834,169.387,164.361,154.32,189.688,184.398,256.439,-72.041
+Worst-case mean vs Worst-case ES,passenger,418,Lufthansa,long,2033,kerosene_long,drop_in_saf_long,which option chosen,466.026,170.166,171.394,165.271,154.715,192.172,185.237,271.579,-86.341
+Worst-case mean vs Worst-case ES,passenger,423,Lufthansa,long,2031,kerosene_long,drop_in_saf_long,which option chosen,690.488,323.49,323.436,317.281,302.768,353.524,349.541,440.521,-90.981
+Worst-case mean vs Worst-case ES,passenger,425,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,592.744,252.251,252.955,246.555,233.769,278.808,272.817,364.218,-91.401
+Worst-case mean vs Worst-case ES,passenger,426,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,599.077,256.261,256.969,250.526,237.652,282.999,277.311,369.327,-92.016
+Worst-case mean vs Worst-case ES,passenger,427,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,627.807,270.363,271.102,264.383,250.96,298.242,294.465,390.354,-95.889
+Worst-case mean vs Worst-case ES,passenger,429,Lufthansa,long,2032,kerosene_long,drop_in_saf_long,which option chosen,618.365,265.717,266.446,259.818,246.575,293.222,288.818,383.438,-94.619
+Worst-case mean vs Worst-case ES,passenger,447,Lufthansa,short,2033,kerosene_short,drop_in_saf_short,which option chosen,152.58,87.163,87.435,86.08,83.747,92.026,90.371,109.519,-19.147
+Worst-case mean vs Worst-case ES,passenger,455,German Airways,short,2044,drop_in_saf_short,drop_in_saf_long,which option chosen,23.602,12.472,12.082,12.23,6.107,13.377,-2.497,284.768,-287.264
+Worst-case mean vs Worst-case ES,passenger,456,German Airways,medium,2036,drop_in_saf_medium,drop_in_saf_long,which option chosen,80.539,58.023,57.429,57.613,53.502,59.264,46.054,242.683,-196.629
+Worst-case mean vs Worst-case ES,passenger,475,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,242.683,26.553,216.131
+Worst-case mean vs Worst-case ES,passenger,476,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,242.683,22.835,219.848
+Worst-case mean vs Worst-case ES,passenger,477,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,242.683,17.109,225.575
+Worst-case mean vs Worst-case ES,passenger,478,Lufthansa,long,2036,drop_in_saf_long,kerosene_medium,which option chosen,436.064,253.093,253.781,249.813,224.288,263.629,242.683,-33.314,275.998
+Worst-case mean vs Worst-case ES,passenger,479,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,127.575,95.986,95.154,95.412,89.645,97.728,114.078,94.177,19.901
+Worst-case mean vs Worst-case ES,passenger,480,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,122.429,91.92,91.116,91.366,85.795,93.602,114.078,94.177,19.901
+Worst-case mean vs Worst-case ES,passenger,481,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,123.208,92.536,91.727,91.978,86.378,94.227,114.078,94.177,19.901
+Worst-case mean vs Worst-case ES,passenger,482,Lufthansa,medium,2036,drop_in_saf_medium,kerosene_medium,which option chosen,121.996,91.578,90.776,91.025,85.471,93.255,114.078,94.177,19.901
+Worst-case mean vs Worst-case ES,passenger,483,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.575,-13.285,-13.489,-13.426,-14.833,-12.86,-28.285,114.078,-142.363
+Worst-case mean vs Worst-case ES,passenger,484,Arcus-Air GmbH & Co. KG,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,-5.575,-13.285,-13.489,-13.426,-14.833,-12.86,-28.285,37.225,-65.51
+Worst-case mean vs Worst-case ES,passenger,485,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,24.042,-17.213,-16.755,-17.904,-19.269,-14.361,-24.246,114.078,-138.323
+Worst-case mean vs Worst-case ES,passenger,486,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,29.905,-15.986,-15.476,-16.755,-18.273,-12.813,-22.048,114.078,-136.126
+Worst-case mean vs Worst-case ES,passenger,487,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,111.085,53.791,54.427,52.831,50.936,57.752,37.013,55.677,-18.664
+Worst-case mean vs Worst-case ES,passenger,488,Condor,medium,2036,kerosene_medium,drop_in_saf_medium,which option chosen,111.678,54.116,54.755,53.152,51.248,58.096,37.585,56.383,-18.798
+Worst-case mean vs Worst-case ES,passenger,490,Condor,short,2036,kerosene_short,drop_in_saf_medium,which option chosen,17.956,-19.085,-18.673,-19.705,-20.93,-16.524,-26.243,114.078,-140.321
+Worst-case mean vs Worst-case ES,passenger,491,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,54.04,3.961,4.517,3.122,1.465,7.423,-24.206,-10.442,-13.764
+Worst-case mean vs Worst-case ES,passenger,492,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,41.899,1.818,2.263,1.147,-0.179,4.589,-31.314,-22.543,-8.771
+Worst-case mean vs Worst-case ES,passenger,493,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,59.698,5.145,5.751,4.231,2.427,8.917,-21.025,-5.026,-15.999
+Worst-case mean vs Worst-case ES,passenger,494,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,54.62,4.082,4.643,3.236,1.564,7.576,-23.88,-9.887,-13.993
+Worst-case mean vs Worst-case ES,passenger,495,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,54.669,4.092,4.654,3.245,1.572,7.589,-23.852,-9.839,-14.013
+Worst-case mean vs Worst-case ES,passenger,496,Condor,short,2036,kerosene_short,drop_in_saf_short,which option chosen,59.347,5.072,5.674,4.162,2.367,8.824,-21.222,-5.362,-15.86
+Worst-case mean vs Worst-case ES,passenger,497,Lufthansa,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,134.444,93.432,92.35,92.686,85.198,95.693,84.408,7.695,76.713
+Worst-case mean vs Worst-case ES,passenger,498,LEAV Aviation,medium,2036,drop_in_saf_medium,drop_in_saf_short,which option chosen,33.764,21.06,20.726,20.829,18.51,21.761,7.331,84.408,-77.077
+Worst-case mean vs Worst-case ES,passenger,499,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,301.071,41.691,43.275,37.447,28.648,60.101,51.219,131.652,-80.432
+Worst-case mean vs Worst-case ES,passenger,500,Condor,long,2033,kerosene_long,drop_in_saf_long,which option chosen,293.115,49.98,50.989,45.958,37.283,68.065,60.516,131.915,-71.399
+Worst-case mean vs Worst-case ES,passenger,501,Condor,long,2033,kerosene_long,drop_in_saf_long,which option chosen,322.102,60.308,61.394,55.977,46.636,79.78,74.738,151.425,-76.687
+Worst-case mean vs Worst-case ES,passenger,502,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,298.704,40.934,42.508,36.716,27.973,59.23,50.126,130.075,-79.948
+Worst-case mean vs Worst-case ES,passenger,503,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,293.653,195.361,203.065,193.416,150.014,204.973,166.064,97.236,68.828
+Worst-case mean vs Worst-case ES,passenger,504,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,304.98,203.674,211.614,201.669,156.936,213.58,174.867,97.236,77.631
+Worst-case mean vs Worst-case ES,passenger,505,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,303.772,202.787,210.702,200.789,156.198,212.662,173.928,97.236,76.692
+Worst-case mean vs Worst-case ES,passenger,506,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,300.898,200.677,208.533,198.695,154.442,210.478,171.694,97.236,74.459
+Worst-case mean vs Worst-case ES,passenger,507,Condor,long,2045,drop_in_saf_long,drop_in_saf_short,which option chosen,301.065,200.8,208.659,198.816,154.544,210.605,171.824,97.236,74.588
+Worst-case mean vs Worst-case ES,passenger,508,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,303.831,42.573,44.168,38.298,29.436,61.116,52.494,133.49,-80.997
+Worst-case mean vs Worst-case ES,passenger,509,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,300.513,41.513,43.094,37.274,28.489,59.895,50.962,131.28,-80.318
+Worst-case mean vs Worst-case ES,passenger,515,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,327.904,51.658,53.345,47.137,37.767,71.265,62.665,148.165,-85.5
+Worst-case mean vs Worst-case ES,passenger,516,Condor,long,2034,kerosene_long,drop_in_saf_long,which option chosen,301.319,41.77,43.355,37.523,28.719,60.192,51.334,131.817,-80.483
+Worst-case mean vs Worst-case ES,passenger,523,Condor,short,2033,kerosene_short,drop_in_saf_short,which option chosen,14.119,-23.229,-23.073,-23.847,-25.179,-20.452,-21.272,-10.34,-10.931
+Worst-case mean vs Worst-case ES,passenger,529,Condor,short,2039,drop_in_saf_short,drop_in_saf_medium,which option chosen,20.963,-0.159,-0.796,-0.613,-6.106,1.0,-10.757,69.969,-80.726
+Worst-case mean vs Worst-case ES,passenger,530,TUIfly,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,78.902,55.302,54.982,54.878,53.657,57.784,52.14,54.969,-2.829
+Worst-case mean vs Worst-case ES,passenger,531,Condor,short,2045,drop_in_saf_short,drop_in_saf_medium,which option chosen,14.2,1.513,1.05,1.245,-7.259,2.703,-5.348,45.9,-51.249
+Worst-case mean vs Worst-case ES,passenger,532,Condor,short,2045,drop_in_saf_short,drop_in_saf_medium,which option chosen,14.2,1.513,1.05,1.245,-7.259,2.703,-5.348,63.339,-68.687
+Worst-case mean vs Worst-case ES,passenger,533,Condor,short,2036,drop_in_saf_short,drop_in_saf_medium,which option chosen,23.155,-0.369,-0.989,-0.797,-5.091,0.928,-12.53,48.186,-60.717
+Worst-case mean vs Worst-case ES,passenger,534,Condor,short,2040,drop_in_saf_short,drop_in_saf_medium,which option chosen,20.151,-0.055,-0.699,-0.519,-6.47,1.05,-10.081,69.331,-79.412
+Worst-case mean vs Worst-case ES,passenger,535,Condor,short,2044,drop_in_saf_short,drop_in_saf_medium,which option chosen,15.534,1.133,0.628,0.82,-7.101,2.304,-6.427,65.786,-72.213
+Worst-case mean vs Worst-case ES,passenger,536,Universal Sky Carrier,medium,2026,kerosene_medium,drop_in_saf_medium,which option chosen,-15.998,-21.096,-21.164,-21.187,-21.45,-20.562,-22.973,-22.362,-0.611
+Worst-case mean vs Worst-case ES,passenger,537,Universal Sky Carrier,short,2026,kerosene_short,drop_in_saf_short,which option chosen,-41.507,-41.592,-41.593,-41.594,-41.598,-41.583,-43.637,-43.627,-0.01
+Worst-case mean vs Worst-case ES,passenger,538,German Airways,short,2043,drop_in_saf_short,kerosene_long,which option chosen,31.014,16.893,16.413,16.58,10.069,17.91,2.469,-123.846,126.315
+Worst-case mean vs Worst-case ES,passenger,539,Eurowings Discover,long,2036,drop_in_saf_long,drop_in_saf_medium,which option chosen,54.966,-18.849,-18.571,-20.172,-30.47,-14.598,-4.781,-28.056,23.276
+Worst-case mean vs Worst-case ES,passenger,540,Eurowings Discover,long,2034,kerosene_long,drop_in_saf_long,which option chosen,136.602,-16.9,-15.963,-19.412,-24.619,-6.005,-11.603,37.016,-48.619

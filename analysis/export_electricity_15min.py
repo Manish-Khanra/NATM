@@ -184,6 +184,7 @@ def annual_electricity_by_hub(folder: str) -> pd.DataFrame:
     hub_columns = ("main_hub_base", "main_hub")
     needed = {"year", "primary_energy_carrier", "secondary_energy_carrier"}
     needed |= {"primary_energy_consumption", "secondary_energy_consumption"}
+    needed |= {"esaf_energy_consumption"}  # ReFuelEU e-SAF (e-kerosene) blend column
     needed |= set(hub_columns)
     try:
         frame = pd.read_csv(path, usecols=lambda c: c in needed)
@@ -199,12 +200,18 @@ def annual_electricity_by_hub(folder: str) -> pd.DataFrame:
     rows = []
     for source, spec in ELECTRICITY_SOURCES.items():
         carrier_column, field = spec["carrier_column"], spec["field"]
-        if carrier_column not in frame.columns or field not in frame.columns:
+        if field not in frame.columns:
             continue
-        match_value = spec.get("match_value", source)
-        matched = frame.loc[
-            frame[carrier_column].astype(str).str.strip().str.lower().eq(match_value)
-        ]
+        if carrier_column is None:
+            # Whole-column source (e-kerosene e-SAF blend): no carrier match.
+            matched = frame.loc[pd.to_numeric(frame[field], errors="coerce").fillna(0.0) > 0.0]
+        elif carrier_column not in frame.columns:
+            continue
+        else:
+            match_value = spec.get("match_value", source)
+            matched = frame.loc[
+                frame[carrier_column].astype(str).str.strip().str.lower().eq(match_value)
+            ]
         if matched.empty:
             continue
         fuel_kwh = pd.to_numeric(matched[field], errors="coerce").fillna(0.0)

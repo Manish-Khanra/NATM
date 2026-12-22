@@ -124,6 +124,20 @@ class TechnologyCatalog:
     def to_frame(self) -> pd.DataFrame:
         return self._frame.copy()
 
+    def secondary_emission_factor_for(self, carrier: str) -> float | None:
+        """Emission factor (kg CO2/kWh) of a secondary energy carrier, read from
+        the first catalog row that uses it. Used to attribute reporting emissions
+        to the ReFuelEU e-SAF (e-kerosene) blend, which is not tied to the
+        aircraft's own technology row. Cached per carrier."""
+        cache = self.__dict__.setdefault("_secondary_ef_cache", {})
+        if carrier not in cache:
+            rows = self._frame.loc[
+                self._frame["secondary_energy_carrier"] == carrier,
+                "secondary_energy_emission_factor",
+            ]
+            cache[carrier] = float(rows.iloc[0]) if len(rows) else None
+        return cache[carrier]
+
     def candidates(self) -> pd.DataFrame:
         return self._frame.copy()
 

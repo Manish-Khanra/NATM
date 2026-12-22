@@ -1,0 +1,216 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,booktabs,graphicx,subcaption,tabularx}
+\usepackage[hidelinks]{hyperref}
+\captionsetup[subfigure]{hypcap=true}
+
+\title{Transport technology choices under uncertainty:\\ aviation and maritime}
+\author{}
+\date{}
+
+% Figures are kept alongside this .tex in docs/paper/ (the notebooks save there).
+\newcommand{\transfigure}[2][.36\textheight]{%
+  \begin{minipage}{\linewidth}%
+  \centering
+  \IfFileExists{#2}{%
+    \includegraphics[width=\linewidth,height=#1,keepaspectratio]{#2}%
+  }{\fbox{Figure PDF unavailable: #2}}%
+  \par\smallskip
+  {\footnotesize PDF file \nolinkurl{#2}\par}%
+  \end{minipage}%
+}
+\begin{document}
+\maketitle
+
+\section{Transport technology choices under uncertainty}
+
+Across the eight behavioural cases, 11 passenger airlines and three
+air-cargo operators fly a German-registered fleet of 474 passenger
+aircraft and 74 freighters, and 77 shipping companies operate 131
+cargo vessels. Each operator makes annual investment decisions for its
+own assets from 2025 to 2050. The annual figures show each asset's
+active technology after that year's decision. A same-technology
+reinvestment resets the asset age and leaves the technology unchanged.
+
+Unlike the plant-level industrial decisions, transport choices are
+\emph{replacement-driven}: an airframe or hull is converted only when
+it reaches its scheduled end of life. No aircraft converts in 2025
+(the alternative-technology share is $0$ in every case), and the fleet
+transitions as incumbents retire. The service life is a single value
+per sector---25 years for passenger aircraft and vessels, 33 years for
+freighters---so the timing of the transition is set by the age
+distribution of the starting fleet rather than by any option to move
+early. This is the central structural difference from the industrial
+sectors, and it drives the contrast between the two transport sectors
+below.
+
+\subsection{How to read the annual figures}
+
+Each asset carries a fixed reference weight---seat or payload capacity
+for aircraft, reconstructed annual transport work for vessels. The
+figures report the \emph{fleet-count share}: the allocation of assets
+across the active technologies each year, analogous to a capacity
+share. Pathway-specific adoption is assessed for 2030, 2035, 2040 and
+2045; the 2030 values cover 2025--2034 and each later value its
+assessment year and the following four years. The six ambiguity-neutral
+assessment pathways are weighted equally; the two risk-averse cases,
+worst-case mean and worst-case expected shortfall (ES), apply their own
+robust criteria over the same six pathways. Each behavioural case is
+shown under its own realised world.
+
+\subsection{Aviation converges on a single alternative airframe}
+
+As passenger aircraft retire they are replaced almost exclusively by
+the drop-in alternative airframe. The alternative share rises from $0$
+in 2025 to about $0.49$ in 2030, $0.93$ in 2040 and $1.00$ by 2050,
+and the trajectory is near-identical across all eight behavioural
+cases; AN--ExPol lags marginally (0.47 in 2030, 0.83 in 2040) but still
+reaches full conversion by 2050. Hydrogen aircraft remain a $1$--$2\%$
+niche, appearing only in the hydrogen-leaning and worst-case cases, and
+hybrid-electric and efficient-turbofan airframes are never selected at
+scale. The passenger airframe decision is therefore remarkably
+insensitive to the operator's beliefs about the future: every case
+converges on the same technology.
+
+Air cargo converts more slowly and leaves more room for hydrogen. The
+alternative share reaches about $0.61$ in 2030, $0.74$ in 2040 and
+$0.81$--$0.97$ by 2050, with hydrogen freighters reaching $13$--$15\%$
+of the fleet---an order of magnitude more than in passenger
+aviation---because the 33-year freighter life and longer stage lengths
+improve hydrogen's payback. AN--ExPol again lags, ending at $0.81$
+against $0.95$--$0.97$ elsewhere.
+Figure~\ref{results_41a_alternative_share.pdf} shows the alternative share
+over time and Figure~\ref{results_41b_fleet_composition_2050.pdf} the 2050
+airframe/propulsion technology composition for all three sectors.
+
+\subsection{Maritime makes an early, static technology shift}
+
+The maritime fleet behaves in almost the opposite way. The alternative
+share jumps from $0.05$ in 2025 to about $0.47$ by 2030 and then stays
+flat through 2050. The composition is stable at roughly $52\%$ marine
+diesel, $23\%$ LNG-fuelled and $25\%$ hybrid (battery-assisted) vessels,
+and it is near-identical across all eight behavioural cases---the shares
+differ by at most one percentage point between cases and years. The lone
+exception is a single deep-sea vessel that runs methanol for about a decade
+from the mid-2030s before reverting; no ammonia, hydrogen or wind-assist
+vessel is ever selected.
+
+Two facts explain this. First, the starting vessel fleet is old---mean
+age about 22 years against a 25-year life---so almost the whole fleet
+reaches replacement by 2030, producing a single early transition rather
+than a gradual one. Second, at that replacement the LNG and hybrid
+vessels beat the marine-diesel vessel only modestly, while the
+genuinely low-carbon vessel technologies (ammonia and hydrogen, and---bar
+the single deep-sea vessel noted above---methanol) lose on cost in
+essentially every pathway and are effectively never chosen. Once the fleet has
+turned over there is no further technology change, because nothing on
+the menu improves on the incumbent.
+
+\subsection{Timing is set by fleet age, not by an option to move early}
+
+The two transport sectors bracket the industrial pattern from either
+side. The industrial plants all invest in 2025, ahead of their
+prescribed project dates, because early discretionary replacement is
+available and attractive. Aviation does the reverse: its fleet is young
+(mean age about 11 years), nothing converts in 2025, and the transition
+unfolds gradually over a quarter-century of scheduled replacements,
+reaching full airframe conversion only by 2050. Maritime sits at the
+other extreme: its fleet is already near end of life, so it converts in
+one early wave by 2030 and then holds. In all three cases the timing is
+a consequence of the asset-age distribution and the service life, not
+of a separate decision to move early or late.
+Figure~\ref{results_41c_fleet_composition.pdf} makes the contrast
+visible: the passenger and freighter fleets shift gradually across the
+horizon, whereas the maritime fleet converts in a single step by 2026
+and then holds.
+
+\subsection{What changes in total transport activity}
+
+Technology diffusion plays out against the exogenous demand
+trajectories. Passenger-aviation and maritime transport work are
+broadly flat over the horizon, whereas air-cargo transport work grows
+by about $14\%$ to 2030 and $31\%$ to 2035 before levelling off. The
+demand paths are identical across the six assessment pathways for air
+cargo and vary only modestly for passenger aviation, so the differences
+between behavioural cases above are driven by the technology decisions
+rather than by the activity they serve
+(Figure~\ref{scenario_demand_projections.pdf}).
+
+\subsection{Operator-level investment evidence}
+
+The technology choice is economically decisive but behaviourally
+uniform. Across 8{,}308 passenger replacement decisions the selected
+technology beats its runner-up in probability-weighted NPV by a median
+of $25.8$ million euros (10th--90th percentile $5.7$--$73.4$). The
+drop-in alternative airframe dominates the conventional airframe in
+\emph{every} pathway---for a Lufthansa long-haul aircraft, $0.265$
+against $0.239$ billion euros in the Mix pathway and $0.434$ against
+$0.433$ even under current policies---so the choice is robust to the
+operator's beliefs. What it is \emph{not} robust to is timing: because
+early replacement is unattractive while the incumbent retains residual
+life, conversion waits for the scheduled replacement year, which is why
+no aircraft moves in 2025 despite the favourable economics, and the
+technology chosen at each early replacement is the same in every case.
+
+Hydrogen is the only airframe choice that genuinely depends on the
+case, and only in air cargo, where the longer asset life and stage
+lengths improve its payback. Worst-case ES selects marginally more
+hydrogen than worst-case mean in passenger aviation ($2\%$ versus $1\%$
+at 2040), but by 2050 the two robust criteria are indistinguishable:
+they select identical technologies at every passenger and freighter
+asset and differ at a single vessel. This contrasts sharply with the
+industrial sectors, where worst-case mean and worst-case ES diverge at
+three clinker sites; in transport the robust frontier is flat enough
+that the choice of robustness criterion barely matters.
+
+\clearpage
+\section{Annual technology figures}
+
+\begin{figure}[!htp]
+  \centering
+  \transfigure[.30\textheight]{results_41a_alternative_share.pdf}
+  \caption{Fleet share operating an alternative (non-fossil) technology,
+    2025--2050, for passenger aviation, air cargo and maritime cargo across
+    the eight behavioural cases.}
+  \label{results_41a_alternative_share.pdf}
+\end{figure}
+
+\begin{figure}[!p]
+  \centering
+  \transfigure{results_41b_fleet_composition_2050.pdf}
+  \caption{Fleet composition by airframe/propulsion technology in 2050 (share
+    of aircraft/vessels) for all eight behavioural cases. The alternative
+    airframe dominates aviation, hydrogen takes a larger share in air cargo,
+    and maritime settles on a diesel/LNG/hybrid mix.}
+  \label{results_41b_fleet_composition_2050.pdf}
+\end{figure}
+
+\begin{figure}[!p]
+  \centering
+  \transfigure[.30\textheight]{results_41c_fleet_composition.pdf}
+  \caption{Fleet technology composition over time (share of aircraft/vessels)
+    for the representative AN--Mix case; the composition is near-identical
+    across the eight behavioural cases. The passenger and freighter fleets
+    convert gradually as aircraft retire, whereas the maritime fleet shifts
+    once, by 2026, to a diesel/LNG/hybrid mix and then holds. Hydrogen takes a
+    visible share only in air cargo.}
+  \label{results_41c_fleet_composition.pdf}
+\end{figure}
+
+\begin{figure}[!p]
+  \centering
+  \begin{subfigure}{\linewidth}
+    \transfigure{scenario_demand_projections.pdf}
+    \caption{Passenger-aviation demand by pathway.}
+  \end{subfigure}\par\medskip
+  \begin{subfigure}{\linewidth}
+    \transfigure{scenario_cargo_demand_projections.pdf}
+    \caption{Air-cargo demand (common across pathways).}
+  \end{subfigure}
+  \caption{Exogenous transport-activity trajectories by Ariadne pathway,
+    against which the technology diffusion above plays out.}
+  \label{scenario_demand_projections.pdf}
+\end{figure}
+
+\end{document}
