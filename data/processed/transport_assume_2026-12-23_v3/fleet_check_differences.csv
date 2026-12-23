@@ -1,0 +1,9 @@
+year,operator_name,segment,current_technology,aktuellepolitiken,fokusstrom,fokusH2,technologiemix,hohenachfrage,niedrigenachfrage,sector,case
+2043,Lufthansa,short,drop_in_saf_short,32,31,31,31,31,31,passenger,worstcasetailrisk
+2044,Lufthansa,short,drop_in_saf_short,33,32,32,32,32,32,passenger,worstcasetailrisk
+2045,Lufthansa,short,drop_in_saf_short,33,32,32,32,32,32,passenger,worstcasetailrisk
+2046,Lufthansa,short,drop_in_saf_short,33,32,32,32,32,32,passenger,worstcasetailrisk
+2047,Lufthansa,short,drop_in_saf_short,33,32,32,32,32,32,passenger,worstcasetailrisk
+2048,Lufthansa,short,drop_in_saf_short,37,36,36,36,36,36,passenger,worstcasetailrisk
+2049,Lufthansa,short,drop_in_saf_short,38,37,37,37,37,37,passenger,worstcasetailrisk
+2050,Lufthansa,short,drop_in_saf_short,40,39,39,39,39,39,passenger,worstcasetailrisk
