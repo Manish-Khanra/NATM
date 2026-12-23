@@ -9,7 +9,7 @@ Writes docs/paper/results_41d_<sector>_clustered.{png,pdf}.
 import pandas as pd
 import matplotlib.gridspec as gridspec
 
-from transport_energy import conventional_share, fleet_share, paper_style, save
+from transport_energy import FIRST_YEAR, conventional_share, fleet_share, paper_style, save
 
 plt = paper_style()
 
@@ -95,7 +95,7 @@ def build(sector):
                         facecolor="none", hatch="\\\\\\\\", edgecolor="#1552C0", linewidth=0.0, zorder=5)
         ax.plot(yy, ref, color="#222222", lw=1.1, ls=(0, (4, 3)), zorder=6)
         ax.set_title(lab, fontsize=11)
-        ax.set_xlim(2025, 2050); ax.set_ylim(0, 100); ax.margins(0)
+        ax.set_xlim(FIRST_YEAR, 2050); ax.set_ylim(0, 100); ax.margins(0)
         ax.grid(axis="x", visible=False)
         ax.set_xticks([2030, 2040, 2050])
         ax.set_yticks([0, 25, 50, 75, 100])
@@ -106,6 +106,8 @@ def build(sector):
             ax.set_yticklabels([])
         if r == 1:
             ax.set_xticklabels(["2030", "2040", "2050"], fontsize=8.5)
+            for label, side in zip(ax.get_xticklabels(), ("left", "center", "right")):
+                label.set_ha(side)
             ax.set_xlabel("Year", fontsize=9.5)
         else:
             ax.set_xticklabels([])

@@ -51,9 +51,11 @@ depreciation share $\delta_k$, a discount (hurdle) rate $r_k$---set to a
 uniform $7\%$ across all technologies, pathways and years---a primary and an
 optional secondary energy carrier with their specific consumption and
 emission factors, and a first year of service. A technology is
-\emph{conventional} when its carrier is the sector's fossil fuel (kerosene in
-aviation, marine diesel in maritime) with no low-carbon secondary carrier, and
-\emph{alternative} otherwise.
+\emph{conventional} when it is the sector's standard kerosene aircraft or
+marine-diesel ship, and \emph{alternative} otherwise. The distinction concerns the
+asset, not the fuel: some alternatives still burn fossil fuel (LNG ships, efficient
+turbofans), and conventional assets also burn the SAF or biofuel that the law
+requires (see below).
 
 \paragraph{Annual cycle: operation, replacement and growth.}
 Within a year, every asset not facing a decision is operated on its current
@@ -63,16 +65,19 @@ appraisal below. Finally, the fleet is sized to demand: for each segment the
 model compares the operator's allocated transport demand with the capacity
 of its current fleet and, where a shortfall remains, adds assets until the
 gap is closed, taking any exogenously planned deliveries first and choosing
-the technology of each addition through the same appraisal. Passenger
-aviation is effectively \emph{replacement-only}---demand is met by renewing a
-fleet of constant size---whereas air cargo and maritime grow modestly along
-their activity projections.
+the technology of each addition through the same appraisal. The passenger fleet
+stays at 474 aircraft and the ship fleet at 131 vessels, because demand never
+exceeds what these fleets can carry. The freighter fleet grows with demand, from
+87 aircraft in 2030 to 99--101 in 2050. Assets that demand no longer needs stay in
+the fleet; the model does not retire them early.
 
 \paragraph{Investment timing and the choice set.}
-An asset faces a decision in a given year when it is \emph{due}, that is when
-its replacement year has arrived, or---because early replacement is
-enabled---when the annual re-optimisation schedule reaches it and its minimum
-holding period has elapsed. At a decision the asset's choice set comprises
+An asset faces a decision in a given year when its replacement year has arrived,
+or when it reaches a \emph{review year}. Reviews take place every ten years,
+counted from the year the asset was commissioned or, after an investment, from the
+year of that investment. An aircraft commissioned in 2003 is thus reviewed in 2033,
+unless its life ends first. The base year 2025 only sets the starting fleet; the
+first decisions are taken in 2026. At a decision the asset's choice set comprises
 \emph{continuing} its current technology, available only while its remaining
 lifetime is positive, and \emph{investing} in any eligible technology from
 the catalogue, including reinvestment in the same technology. A technology is
@@ -81,10 +86,11 @@ asset's operating profile (for example the required stage length), has
 reached its first year of service, and passes the technology-,
 infrastructure- and fuel-availability conditions that apply in that year and
 pathway. An asset at the end of its lifetime can no longer continue and must
-therefore invest, so the end of life forces a decision; the minimum holding
-period, set to ten years, blocks only voluntary early switching within ten
-years of an investment and never defers an end-of-life replacement. The
-renewal schedule, the eligibility rules and the candidate menu are common to
+therefore invest, so the end of life forces a decision. End of life and announced
+investments take priority over the holding period, which never defers them. The ten years
+reflect how long first owners typically keep ships and aircraft (data annex,
+Section~6.2). The
+review schedule, the eligibility rules and the candidate menu are common to
 all behavioural cases; only the ranking of the choice set differs between
 them.
 
@@ -133,6 +139,20 @@ $\times$ energy, layered \emph{on top of} the carbon-excluded fuel prices
 rather than embedded within them, so that fuels and the carbon they release
 are priced from independent, pathway-specific inputs. $C^{\mathrm{oth}}$
 collects the sector-specific maintenance, crew and charge components.
+
+\paragraph{Fuel required by law.}
+Two European regulations apply in every pathway, because they are law whichever
+pathway follows. ReFuelEU Aviation (Regulation (EU) 2023/2405) sets a minimum
+share of sustainable aviation fuel, rising from $2\%$ in 2025 to $70\%$ in 2050,
+with a sub-quota for e-kerosene that reaches $35\%$ in 2050. FuelEU Maritime
+(Regulation (EU) 2023/1805) limits the greenhouse-gas intensity of the energy used
+by ships of 5,000 gross tonnes and above; the limit tightens by $2\%$ in 2025 and
+$80\%$ in 2050. Every kerosene-burning aircraft and every covered diesel or LNG
+ship blends the clean fuel needed to comply, and its cost and emissions enter
+\eqref{eq:natm-opcost} and \eqref{eq:natm-emissions}. The operator therefore does
+not choose \emph{whether} to use this fuel, but which asset uses it at the lowest
+cost. Voluntary biofuel use in ships beyond the law is not modelled. The clean-fuel
+subsidy lowers the price of clean fuels only, never that of fossil fuel.
 
 The net present value discounts the resulting cash flows over the
 technology's economic life and credits an end-of-life residual value,
@@ -243,6 +263,7 @@ The selected technology is applied to the asset: in an investment it resets
 the asset's technology, installation year and replacement year; in a continue
 decision it is retained at no new capital cost. The asset is then operated
 under the realised assessment pathway (Section~\ref{sec:behavioural-cases-assessment}),
+also in the year of the decision itself,
 and its energy by carrier, emissions and costs are recorded. Reported fleet
 outcomes---fleet composition, alternative-fuel share, and the
 electricity-equivalent demand obtained by converting each carrier's energy at

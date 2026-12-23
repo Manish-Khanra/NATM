@@ -15,7 +15,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from transport_energy import (AVIATION_CARRIERS, CARRIER_COLOR, CASES, HERE, MARITIME_CARRIERS,
+from transport_energy import (AVIATION_CARRIERS, CARRIER_COLOR, CASES, FIRST_YEAR, HERE, MARITIME_CARRIERS,
                               SECTORS, carriers_by_year, electricity, paper_style, save)
 
 plt = paper_style()
@@ -50,12 +50,12 @@ USED = [s for s in SRC_COL if max(e[s].max() for e in ELEC.values()) > 1e-6]
 def fig_42a():
     fig, axes = plt.subplots(1, 3, figsize=(15.6, 4.3))
     for ax, sector in zip(axes, SECTORS):
-        f = ENERGY[REP, sector[0]]
+        f = ENERGY[REP, sector[0]].loc[FIRST_YEAR:]
         present = [c for c in ORDER if c in f and f[c].max() > 1e-6]
         ax.stackplot(f.index, [f[c] for c in present], colors=[CARRIER_COLOR[c] for c in present],
                      labels=[LABEL.get(c, c) for c in present], edgecolor="white", linewidth=0.4)
         ax.set_title(sector[0]); ax.set_xlabel("Year")
-        ax.set_xlim(2025, 2050); ax.margins(y=0); ax.grid(axis="x", visible=False)
+        ax.set_xlim(FIRST_YEAR, 2050); ax.set_xticks(range(FIRST_YEAR, 2051, 5)); ax.margins(y=0); ax.grid(axis="x", visible=False)
         ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=4, fontsize=8.5,
                   frameon=False, handlelength=1.3, columnspacing=1.0)
     axes[0].set_ylabel("Final energy (TWh/yr)")
@@ -66,8 +66,8 @@ def fig_42a():
 
 
 def fig_42b():
-    f = ELEC[REP]
-    env = pd.DataFrame({lab: e.sum(axis=1) for lab, e in ELEC.items()})
+    f = ELEC[REP].loc[FIRST_YEAR:]
+    env = pd.DataFrame({lab: e.sum(axis=1) for lab, e in ELEC.items()}).loc[FIRST_YEAR:]
     fig, ax = plt.subplots(figsize=(8.6, 5.0))
     ax.stackplot(f.index, [f[s] for s in USED], colors=[SRC_COL[s] for s in USED], labels=USED,
                  edgecolor="white", linewidth=0.4)
@@ -75,7 +75,7 @@ def fig_42b():
                     zorder=5, label="Range of all eight cases")
     for edge in (env.min(axis=1), env.max(axis=1)):
         ax.plot(edge.index, edge, color="#555555", lw=0.8, ls="--", zorder=6)
-    ax.set_xlim(2025, 2050); ax.set_ylim(0, None); ax.grid(axis="x", visible=False)
+    ax.set_xlim(FIRST_YEAR, 2050); ax.set_xticks(range(FIRST_YEAR, 2051, 5)); ax.set_ylim(0, None); ax.grid(axis="x", visible=False)
     ax.set_xlabel("Year"); ax.set_ylabel("Electricity demand (TWh/yr)")
     ax.set_title("Electricity needed to supply the transport fuels (areas: AN–Mix)", fontsize=11)
     ax.legend(loc="upper left", fontsize=8.5, frameon=False, handlelength=1.4)

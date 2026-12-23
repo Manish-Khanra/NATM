@@ -1,1041 +1,1249 @@
 case,year,source,electricity_twh
-AN–ExPol,2025,aviation PtL (passenger),2.2093
-AN–ExPol,2025,aviation PtL (air cargo),0.6135
-AN–ExPol,2025,hydrogen (electrolysis),0.0
-AN–ExPol,2025,maritime direct charging,0.0
-AN–ExPol,2025,TOTAL,2.8228
-AN–ExPol,2026,aviation PtL (passenger),2.576
-AN–ExPol,2026,aviation PtL (air cargo),0.8978
-AN–ExPol,2026,hydrogen (electrolysis),0.0
-AN–ExPol,2026,maritime direct charging,2.2449
-AN–ExPol,2026,TOTAL,5.7187
-AN–ExPol,2027,aviation PtL (passenger),2.5569
-AN–ExPol,2027,aviation PtL (air cargo),0.8896
-AN–ExPol,2027,hydrogen (electrolysis),0.0
-AN–ExPol,2027,maritime direct charging,1.9955
-AN–ExPol,2027,TOTAL,5.442
-AN–ExPol,2028,aviation PtL (passenger),2.5569
-AN–ExPol,2028,aviation PtL (air cargo),0.8863
-AN–ExPol,2028,hydrogen (electrolysis),0.0
-AN–ExPol,2028,maritime direct charging,1.9787
-AN–ExPol,2028,TOTAL,5.4219
-AN–ExPol,2029,aviation PtL (passenger),2.5569
-AN–ExPol,2029,aviation PtL (air cargo),0.8843
-AN–ExPol,2029,hydrogen (electrolysis),0.0
-AN–ExPol,2029,maritime direct charging,1.962
-AN–ExPol,2029,TOTAL,5.4032
-AN–ExPol,2030,aviation PtL (passenger),2.5028
-AN–ExPol,2030,aviation PtL (air cargo),1.0102
-AN–ExPol,2030,hydrogen (electrolysis),0.2072
-AN–ExPol,2030,maritime direct charging,1.9452
-AN–ExPol,2030,TOTAL,5.6654
-AN–ExPol,2031,aviation PtL (passenger),2.5028
-AN–ExPol,2031,aviation PtL (air cargo),1.0046
-AN–ExPol,2031,hydrogen (electrolysis),0.2061
-AN–ExPol,2031,maritime direct charging,1.9444
-AN–ExPol,2031,TOTAL,5.6579
-AN–ExPol,2032,aviation PtL (passenger),2.5028
-AN–ExPol,2032,aviation PtL (air cargo),1.002
-AN–ExPol,2032,hydrogen (electrolysis),0.2061
-AN–ExPol,2032,maritime direct charging,1.9436
-AN–ExPol,2032,TOTAL,5.6545
-AN–ExPol,2033,aviation PtL (passenger),2.5028
-AN–ExPol,2033,aviation PtL (air cargo),1.002
-AN–ExPol,2033,hydrogen (electrolysis),0.2061
-AN–ExPol,2033,maritime direct charging,1.9429
-AN–ExPol,2033,TOTAL,5.6537
-AN–ExPol,2034,aviation PtL (passenger),2.5028
-AN–ExPol,2034,aviation PtL (air cargo),1.002
-AN–ExPol,2034,hydrogen (electrolysis),0.2061
-AN–ExPol,2034,maritime direct charging,1.9421
-AN–ExPol,2034,TOTAL,5.653
-AN–ExPol,2035,aviation PtL (passenger),5.3019
-AN–ExPol,2035,aviation PtL (air cargo),2.4504
-AN–ExPol,2035,hydrogen (electrolysis),0.4736
-AN–ExPol,2035,maritime direct charging,1.9413
-AN–ExPol,2035,TOTAL,10.1672
-AN–ExPol,2036,aviation PtL (passenger),5.3019
-AN–ExPol,2036,aviation PtL (air cargo),2.4174
-AN–ExPol,2036,hydrogen (electrolysis),0.4681
-AN–ExPol,2036,maritime direct charging,1.9374
-AN–ExPol,2036,TOTAL,10.1247
-AN–ExPol,2037,aviation PtL (passenger),5.3019
-AN–ExPol,2037,aviation PtL (air cargo),2.4174
-AN–ExPol,2037,hydrogen (electrolysis),0.4681
-AN–ExPol,2037,maritime direct charging,1.9334
-AN–ExPol,2037,TOTAL,10.1208
-AN–ExPol,2038,aviation PtL (passenger),5.3019
-AN–ExPol,2038,aviation PtL (air cargo),2.4174
-AN–ExPol,2038,hydrogen (electrolysis),0.4681
-AN–ExPol,2038,maritime direct charging,1.9294
-AN–ExPol,2038,TOTAL,10.1168
-AN–ExPol,2039,aviation PtL (passenger),5.3018
-AN–ExPol,2039,aviation PtL (air cargo),2.4174
-AN–ExPol,2039,hydrogen (electrolysis),0.4681
-AN–ExPol,2039,maritime direct charging,1.9255
-AN–ExPol,2039,TOTAL,10.1128
-AN–ExPol,2040,aviation PtL (passenger),10.603
-AN–ExPol,2040,aviation PtL (air cargo),4.8348
-AN–ExPol,2040,hydrogen (electrolysis),0.4681
-AN–ExPol,2040,maritime direct charging,1.9215
-AN–ExPol,2040,TOTAL,17.8275
-AN–ExPol,2041,aviation PtL (passenger),10.603
-AN–ExPol,2041,aviation PtL (air cargo),4.8348
-AN–ExPol,2041,hydrogen (electrolysis),0.4681
-AN–ExPol,2041,maritime direct charging,1.9271
-AN–ExPol,2041,TOTAL,17.833
-AN–ExPol,2042,aviation PtL (passenger),10.603
-AN–ExPol,2042,aviation PtL (air cargo),4.8348
-AN–ExPol,2042,hydrogen (electrolysis),0.4681
-AN–ExPol,2042,maritime direct charging,1.9326
-AN–ExPol,2042,TOTAL,17.8386
-AN–ExPol,2043,aviation PtL (passenger),10.603
-AN–ExPol,2043,aviation PtL (air cargo),4.8551
-AN–ExPol,2043,hydrogen (electrolysis),0.4681
-AN–ExPol,2043,maritime direct charging,1.9382
-AN–ExPol,2043,TOTAL,17.8644
-AN–ExPol,2044,aviation PtL (passenger),10.603
-AN–ExPol,2044,aviation PtL (air cargo),4.8259
-AN–ExPol,2044,hydrogen (electrolysis),0.4681
-AN–ExPol,2044,maritime direct charging,1.9437
-AN–ExPol,2044,TOTAL,17.8408
-AN–ExPol,2045,aviation PtL (passenger),15.9046
-AN–ExPol,2045,aviation PtL (air cargo),7.2158
-AN–ExPol,2045,hydrogen (electrolysis),0.5363
-AN–ExPol,2045,maritime direct charging,1.9493
-AN–ExPol,2045,TOTAL,25.606
-AN–ExPol,2046,aviation PtL (passenger),15.9046
-AN–ExPol,2046,aviation PtL (air cargo),7.1857
-AN–ExPol,2046,hydrogen (electrolysis),0.6682
-AN–ExPol,2046,maritime direct charging,1.9513
-AN–ExPol,2046,TOTAL,25.7097
-AN–ExPol,2047,aviation PtL (passenger),15.9046
-AN–ExPol,2047,aviation PtL (air cargo),7.1844
-AN–ExPol,2047,hydrogen (electrolysis),0.6658
-AN–ExPol,2047,maritime direct charging,1.9534
-AN–ExPol,2047,TOTAL,25.7081
-AN–ExPol,2048,aviation PtL (passenger),15.9046
-AN–ExPol,2048,aviation PtL (air cargo),7.1844
-AN–ExPol,2048,hydrogen (electrolysis),0.6658
-AN–ExPol,2048,maritime direct charging,1.9554
-AN–ExPol,2048,TOTAL,25.7102
-AN–ExPol,2049,aviation PtL (passenger),15.9046
-AN–ExPol,2049,aviation PtL (air cargo),7.1844
-AN–ExPol,2049,hydrogen (electrolysis),0.6658
-AN–ExPol,2049,maritime direct charging,1.9574
-AN–ExPol,2049,TOTAL,25.7122
-AN–ExPol,2050,aviation PtL (passenger),37.1107
-AN–ExPol,2050,aviation PtL (air cargo),16.7635
-AN–ExPol,2050,hydrogen (electrolysis),0.6658
-AN–ExPol,2050,maritime direct charging,1.9595
-AN–ExPol,2050,TOTAL,56.4995
-AN–Elec,2025,aviation PtL (passenger),1.0545
-AN–Elec,2025,aviation PtL (air cargo),0.2928
-AN–Elec,2025,hydrogen (electrolysis),0.0
-AN–Elec,2025,maritime direct charging,0.0
-AN–Elec,2025,TOTAL,1.3473
-AN–Elec,2026,aviation PtL (passenger),1.2295
-AN–Elec,2026,aviation PtL (air cargo),0.4285
-AN–Elec,2026,hydrogen (electrolysis),0.0
-AN–Elec,2026,maritime direct charging,2.2449
-AN–Elec,2026,TOTAL,3.9029
-AN–Elec,2027,aviation PtL (passenger),1.2204
-AN–Elec,2027,aviation PtL (air cargo),0.4246
-AN–Elec,2027,hydrogen (electrolysis),0.0
-AN–Elec,2027,maritime direct charging,1.9572
-AN–Elec,2027,TOTAL,3.6022
-AN–Elec,2028,aviation PtL (passenger),1.2204
-AN–Elec,2028,aviation PtL (air cargo),0.423
-AN–Elec,2028,hydrogen (electrolysis),0.0
-AN–Elec,2028,maritime direct charging,1.9213
-AN–Elec,2028,TOTAL,3.5648
-AN–Elec,2029,aviation PtL (passenger),1.2204
-AN–Elec,2029,aviation PtL (air cargo),0.4221
-AN–Elec,2029,hydrogen (electrolysis),0.0
-AN–Elec,2029,maritime direct charging,1.8855
-AN–Elec,2029,TOTAL,3.5279
-AN–Elec,2030,aviation PtL (passenger),1.2287
-AN–Elec,2030,aviation PtL (air cargo),0.5158
-AN–Elec,2030,hydrogen (electrolysis),0.2072
-AN–Elec,2030,maritime direct charging,1.8496
-AN–Elec,2030,TOTAL,3.8013
-AN–Elec,2031,aviation PtL (passenger),1.2287
-AN–Elec,2031,aviation PtL (air cargo),0.513
-AN–Elec,2031,hydrogen (electrolysis),0.2061
-AN–Elec,2031,maritime direct charging,1.8111
-AN–Elec,2031,TOTAL,3.7588
-AN–Elec,2032,aviation PtL (passenger),2.0478
-AN–Elec,2032,aviation PtL (air cargo),0.8527
-AN–Elec,2032,hydrogen (electrolysis),0.2061
-AN–Elec,2032,maritime direct charging,1.7726
-AN–Elec,2032,TOTAL,4.8792
-AN–Elec,2033,aviation PtL (passenger),2.0478
-AN–Elec,2033,aviation PtL (air cargo),0.8527
-AN–Elec,2033,hydrogen (electrolysis),0.2061
-AN–Elec,2033,maritime direct charging,1.7341
-AN–Elec,2033,TOTAL,4.8407
-AN–Elec,2034,aviation PtL (passenger),2.0388
-AN–Elec,2034,aviation PtL (air cargo),0.8496
-AN–Elec,2034,hydrogen (electrolysis),0.3042
-AN–Elec,2034,maritime direct charging,1.6956
-AN–Elec,2034,TOTAL,4.8883
-AN–Elec,2035,aviation PtL (passenger),4.593
-AN–Elec,2035,aviation PtL (air cargo),2.4352
-AN–Elec,2035,hydrogen (electrolysis),0.8134
-AN–Elec,2035,maritime direct charging,1.6571
-AN–Elec,2035,TOTAL,9.4986
-AN–Elec,2036,aviation PtL (passenger),4.5997
-AN–Elec,2036,aviation PtL (air cargo),2.3955
-AN–Elec,2036,hydrogen (electrolysis),0.8688
-AN–Elec,2036,maritime direct charging,1.9374
-AN–Elec,2036,TOTAL,9.8014
-AN–Elec,2037,aviation PtL (passenger),4.5945
-AN–Elec,2037,aviation PtL (air cargo),2.3963
-AN–Elec,2037,hydrogen (electrolysis),0.8736
-AN–Elec,2037,maritime direct charging,1.6802
-AN–Elec,2037,TOTAL,9.5447
-AN–Elec,2038,aviation PtL (passenger),4.5943
-AN–Elec,2038,aviation PtL (air cargo),2.3963
-AN–Elec,2038,hydrogen (electrolysis),0.8736
-AN–Elec,2038,maritime direct charging,1.6522
-AN–Elec,2038,TOTAL,9.5165
-AN–Elec,2039,aviation PtL (passenger),4.5944
-AN–Elec,2039,aviation PtL (air cargo),2.3963
-AN–Elec,2039,hydrogen (electrolysis),0.8736
-AN–Elec,2039,maritime direct charging,1.6243
-AN–Elec,2039,TOTAL,9.4887
-AN–Elec,2040,aviation PtL (passenger),9.1889
-AN–Elec,2040,aviation PtL (air cargo),4.7926
-AN–Elec,2040,hydrogen (electrolysis),0.8736
-AN–Elec,2040,maritime direct charging,1.5963
-AN–Elec,2040,TOTAL,16.4515
-AN–Elec,2041,aviation PtL (passenger),9.1842
-AN–Elec,2041,aviation PtL (air cargo),4.7926
-AN–Elec,2041,hydrogen (electrolysis),0.8736
-AN–Elec,2041,maritime direct charging,1.5895
-AN–Elec,2041,TOTAL,16.44
-AN–Elec,2042,aviation PtL (passenger),9.1842
-AN–Elec,2042,aviation PtL (air cargo),4.7926
-AN–Elec,2042,hydrogen (electrolysis),0.8736
-AN–Elec,2042,maritime direct charging,1.5827
-AN–Elec,2042,TOTAL,16.4332
-AN–Elec,2043,aviation PtL (passenger),9.1842
-AN–Elec,2043,aviation PtL (air cargo),4.8129
-AN–Elec,2043,hydrogen (electrolysis),0.8736
-AN–Elec,2043,maritime direct charging,1.5759
-AN–Elec,2043,TOTAL,16.4466
-AN–Elec,2044,aviation PtL (passenger),9.1842
-AN–Elec,2044,aviation PtL (air cargo),4.7838
-AN–Elec,2044,hydrogen (electrolysis),0.8736
-AN–Elec,2044,maritime direct charging,1.5691
-AN–Elec,2044,TOTAL,16.4107
-AN–Elec,2045,aviation PtL (passenger),19.2198
-AN–Elec,2045,aviation PtL (air cargo),9.9016
-AN–Elec,2045,hydrogen (electrolysis),0.8736
-AN–Elec,2045,maritime direct charging,1.5623
-AN–Elec,2045,TOTAL,31.5573
-AN–Elec,2046,aviation PtL (passenger),19.2998
-AN–Elec,2046,aviation PtL (air cargo),9.9016
-AN–Elec,2046,hydrogen (electrolysis),0.8736
-AN–Elec,2046,maritime direct charging,1.9513
-AN–Elec,2046,TOTAL,32.0263
-AN–Elec,2047,aviation PtL (passenger),19.2999
-AN–Elec,2047,aviation PtL (air cargo),9.9016
-AN–Elec,2047,hydrogen (electrolysis),0.8736
-AN–Elec,2047,maritime direct charging,1.5856
-AN–Elec,2047,TOTAL,31.6607
-AN–Elec,2048,aviation PtL (passenger),19.387
-AN–Elec,2048,aviation PtL (air cargo),9.9016
-AN–Elec,2048,hydrogen (electrolysis),0.8736
-AN–Elec,2048,maritime direct charging,1.5973
-AN–Elec,2048,TOTAL,31.7595
-AN–Elec,2049,aviation PtL (passenger),19.7093
-AN–Elec,2049,aviation PtL (air cargo),9.9016
-AN–Elec,2049,hydrogen (electrolysis),0.8736
-AN–Elec,2049,maritime direct charging,1.609
-AN–Elec,2049,TOTAL,32.0935
-AN–Elec,2050,aviation PtL (passenger),33.3474
-AN–Elec,2050,aviation PtL (air cargo),16.7432
-AN–Elec,2050,hydrogen (electrolysis),0.8736
-AN–Elec,2050,maritime direct charging,1.6206
-AN–Elec,2050,TOTAL,52.5848
-AN–H₂,2025,aviation PtL (passenger),1.0806
-AN–H₂,2025,aviation PtL (air cargo),0.3001
-AN–H₂,2025,hydrogen (electrolysis),0.0
-AN–H₂,2025,maritime direct charging,0.0
-AN–H₂,2025,TOTAL,1.3807
-AN–H₂,2026,aviation PtL (passenger),1.26
-AN–H₂,2026,aviation PtL (air cargo),0.4392
-AN–H₂,2026,hydrogen (electrolysis),0.0
-AN–H₂,2026,maritime direct charging,2.2449
-AN–H₂,2026,TOTAL,3.944
-AN–H₂,2027,aviation PtL (passenger),1.2507
-AN–H₂,2027,aviation PtL (air cargo),0.4351
-AN–H₂,2027,hydrogen (electrolysis),0.0
-AN–H₂,2027,maritime direct charging,1.9739
-AN–H₂,2027,TOTAL,3.6597
-AN–H₂,2028,aviation PtL (passenger),1.2507
-AN–H₂,2028,aviation PtL (air cargo),0.4335
-AN–H₂,2028,hydrogen (electrolysis),0.0
-AN–H₂,2028,maritime direct charging,1.9464
-AN–H₂,2028,TOTAL,3.6306
-AN–H₂,2029,aviation PtL (passenger),1.2507
-AN–H₂,2029,aviation PtL (air cargo),0.4325
-AN–H₂,2029,hydrogen (electrolysis),0.0
-AN–H₂,2029,maritime direct charging,1.9188
-AN–H₂,2029,TOTAL,3.602
-AN–H₂,2030,aviation PtL (passenger),1.2466
-AN–H₂,2030,aviation PtL (air cargo),0.5158
-AN–H₂,2030,hydrogen (electrolysis),0.2072
-AN–H₂,2030,maritime direct charging,1.8913
-AN–H₂,2030,TOTAL,3.861
-AN–H₂,2031,aviation PtL (passenger),1.2466
-AN–H₂,2031,aviation PtL (air cargo),0.513
-AN–H₂,2031,hydrogen (electrolysis),0.2061
-AN–H₂,2031,maritime direct charging,1.8402
-AN–H₂,2031,TOTAL,3.8058
-AN–H₂,2032,aviation PtL (passenger),2.0777
-AN–H₂,2032,aviation PtL (air cargo),0.8527
-AN–H₂,2032,hydrogen (electrolysis),0.2061
-AN–H₂,2032,maritime direct charging,1.7891
-AN–H₂,2032,TOTAL,4.9256
-AN–H₂,2033,aviation PtL (passenger),2.0777
-AN–H₂,2033,aviation PtL (air cargo),0.8527
-AN–H₂,2033,hydrogen (electrolysis),0.2061
-AN–H₂,2033,maritime direct charging,1.738
-AN–H₂,2033,TOTAL,4.8745
-AN–H₂,2034,aviation PtL (passenger),2.0724
-AN–H₂,2034,aviation PtL (air cargo),0.8496
-AN–H₂,2034,hydrogen (electrolysis),0.3042
-AN–H₂,2034,maritime direct charging,1.6868
-AN–H₂,2034,TOTAL,4.913
-AN–H₂,2035,aviation PtL (passenger),4.5216
-AN–H₂,2035,aviation PtL (air cargo),2.4352
-AN–H₂,2035,hydrogen (electrolysis),0.8996
-AN–H₂,2035,maritime direct charging,1.6357
-AN–H₂,2035,TOTAL,9.4921
-AN–H₂,2036,aviation PtL (passenger),4.5243
-AN–H₂,2036,aviation PtL (air cargo),2.3955
-AN–H₂,2036,hydrogen (electrolysis),1.0306
-AN–H₂,2036,maritime direct charging,1.9374
-AN–H₂,2036,TOTAL,9.8878
-AN–H₂,2037,aviation PtL (passenger),4.5194
-AN–H₂,2037,aviation PtL (air cargo),2.3963
-AN–H₂,2037,hydrogen (electrolysis),1.0362
-AN–H₂,2037,maritime direct charging,1.6548
-AN–H₂,2037,TOTAL,9.6067
-AN–H₂,2038,aviation PtL (passenger),4.5193
-AN–H₂,2038,aviation PtL (air cargo),2.3963
-AN–H₂,2038,hydrogen (electrolysis),1.0362
-AN–H₂,2038,maritime direct charging,1.6219
-AN–H₂,2038,TOTAL,9.5737
-AN–H₂,2039,aviation PtL (passenger),4.5192
-AN–H₂,2039,aviation PtL (air cargo),2.3963
-AN–H₂,2039,hydrogen (electrolysis),1.0362
-AN–H₂,2039,maritime direct charging,1.5889
-AN–H₂,2039,TOTAL,9.5407
-AN–H₂,2040,aviation PtL (passenger),9.0385
-AN–H₂,2040,aviation PtL (air cargo),4.7926
-AN–H₂,2040,hydrogen (electrolysis),1.0362
-AN–H₂,2040,maritime direct charging,1.556
-AN–H₂,2040,TOTAL,16.4233
-AN–H₂,2041,aviation PtL (passenger),9.0395
-AN–H₂,2041,aviation PtL (air cargo),4.7926
-AN–H₂,2041,hydrogen (electrolysis),1.0362
-AN–H₂,2041,maritime direct charging,1.5457
-AN–H₂,2041,TOTAL,16.4139
-AN–H₂,2042,aviation PtL (passenger),9.0333
-AN–H₂,2042,aviation PtL (air cargo),4.7926
-AN–H₂,2042,hydrogen (electrolysis),1.0362
-AN–H₂,2042,maritime direct charging,1.5354
-AN–H₂,2042,TOTAL,16.3975
-AN–H₂,2043,aviation PtL (passenger),9.0333
-AN–H₂,2043,aviation PtL (air cargo),4.8129
-AN–H₂,2043,hydrogen (electrolysis),1.0362
-AN–H₂,2043,maritime direct charging,1.525
-AN–H₂,2043,TOTAL,16.4075
-AN–H₂,2044,aviation PtL (passenger),9.0333
-AN–H₂,2044,aviation PtL (air cargo),4.7838
-AN–H₂,2044,hydrogen (electrolysis),1.0362
-AN–H₂,2044,maritime direct charging,1.5147
-AN–H₂,2044,TOTAL,16.368
-AN–H₂,2045,aviation PtL (passenger),35.369
-AN–H₂,2045,aviation PtL (air cargo),18.5024
-AN–H₂,2045,hydrogen (electrolysis),1.0362
-AN–H₂,2045,maritime direct charging,1.5044
-AN–H₂,2045,TOTAL,56.412
-AN–H₂,2046,aviation PtL (passenger),35.533
-AN–H₂,2046,aviation PtL (air cargo),18.5024
-AN–H₂,2046,hydrogen (electrolysis),1.0362
-AN–H₂,2046,maritime direct charging,1.9513
-AN–H₂,2046,TOTAL,57.0228
-AN–H₂,2047,aviation PtL (passenger),35.5331
-AN–H₂,2047,aviation PtL (air cargo),18.5024
-AN–H₂,2047,hydrogen (electrolysis),1.0362
-AN–H₂,2047,maritime direct charging,1.5152
-AN–H₂,2047,TOTAL,56.5868
-AN–H₂,2048,aviation PtL (passenger),35.6052
-AN–H₂,2048,aviation PtL (air cargo),18.5024
-AN–H₂,2048,hydrogen (electrolysis),1.0362
-AN–H₂,2048,maritime direct charging,1.5205
-AN–H₂,2048,TOTAL,56.6643
-AN–H₂,2049,aviation PtL (passenger),35.7112
-AN–H₂,2049,aviation PtL (air cargo),18.5024
-AN–H₂,2049,hydrogen (electrolysis),1.0362
-AN–H₂,2049,maritime direct charging,1.5259
-AN–H₂,2049,TOTAL,56.7756
-AN–H₂,2050,aviation PtL (passenger),36.3709
-AN–H₂,2050,aviation PtL (air cargo),18.5024
-AN–H₂,2050,hydrogen (electrolysis),1.0362
-AN–H₂,2050,maritime direct charging,1.5313
-AN–H₂,2050,TOTAL,57.4407
-AN–Mix,2025,aviation PtL (passenger),1.0034
-AN–Mix,2025,aviation PtL (air cargo),0.2786
-AN–Mix,2025,hydrogen (electrolysis),0.0
-AN–Mix,2025,maritime direct charging,0.0
-AN–Mix,2025,TOTAL,1.282
-AN–Mix,2026,aviation PtL (passenger),1.1699
-AN–Mix,2026,aviation PtL (air cargo),0.4078
-AN–Mix,2026,hydrogen (electrolysis),0.0
-AN–Mix,2026,maritime direct charging,2.2449
-AN–Mix,2026,TOTAL,3.8225
-AN–Mix,2027,aviation PtL (passenger),1.1612
-AN–Mix,2027,aviation PtL (air cargo),0.404
-AN–Mix,2027,hydrogen (electrolysis),0.0
-AN–Mix,2027,maritime direct charging,1.9695
-AN–Mix,2027,TOTAL,3.5348
-AN–Mix,2028,aviation PtL (passenger),1.1612
-AN–Mix,2028,aviation PtL (air cargo),0.4025
-AN–Mix,2028,hydrogen (electrolysis),0.0
-AN–Mix,2028,maritime direct charging,1.9398
-AN–Mix,2028,TOTAL,3.5036
-AN–Mix,2029,aviation PtL (passenger),1.1612
-AN–Mix,2029,aviation PtL (air cargo),0.4016
-AN–Mix,2029,hydrogen (electrolysis),0.0
-AN–Mix,2029,maritime direct charging,1.9101
-AN–Mix,2029,TOTAL,3.473
-AN–Mix,2030,aviation PtL (passenger),1.2424
-AN–Mix,2030,aviation PtL (air cargo),0.5158
-AN–Mix,2030,hydrogen (electrolysis),0.2072
-AN–Mix,2030,maritime direct charging,1.8804
-AN–Mix,2030,TOTAL,3.8459
-AN–Mix,2031,aviation PtL (passenger),1.2424
-AN–Mix,2031,aviation PtL (air cargo),0.513
-AN–Mix,2031,hydrogen (electrolysis),0.2061
-AN–Mix,2031,maritime direct charging,1.8467
-AN–Mix,2031,TOTAL,3.8081
-AN–Mix,2032,aviation PtL (passenger),2.0707
-AN–Mix,2032,aviation PtL (air cargo),0.8527
-AN–Mix,2032,hydrogen (electrolysis),0.2061
-AN–Mix,2032,maritime direct charging,1.8129
-AN–Mix,2032,TOTAL,4.9424
-AN–Mix,2033,aviation PtL (passenger),2.0707
-AN–Mix,2033,aviation PtL (air cargo),0.8527
-AN–Mix,2033,hydrogen (electrolysis),0.2061
-AN–Mix,2033,maritime direct charging,1.7792
-AN–Mix,2033,TOTAL,4.9087
-AN–Mix,2034,aviation PtL (passenger),2.0643
-AN–Mix,2034,aviation PtL (air cargo),0.8496
-AN–Mix,2034,hydrogen (electrolysis),0.3042
-AN–Mix,2034,maritime direct charging,1.7455
-AN–Mix,2034,TOTAL,4.9636
-AN–Mix,2035,aviation PtL (passenger),4.7142
-AN–Mix,2035,aviation PtL (air cargo),2.4352
-AN–Mix,2035,hydrogen (electrolysis),0.8189
-AN–Mix,2035,maritime direct charging,1.7117
-AN–Mix,2035,TOTAL,9.6799
-AN–Mix,2036,aviation PtL (passenger),4.7201
-AN–Mix,2036,aviation PtL (air cargo),2.3955
-AN–Mix,2036,hydrogen (electrolysis),0.8744
-AN–Mix,2036,maritime direct charging,1.9374
-AN–Mix,2036,TOTAL,9.9273
-AN–Mix,2037,aviation PtL (passenger),4.7158
-AN–Mix,2037,aviation PtL (air cargo),2.3963
-AN–Mix,2037,hydrogen (electrolysis),0.8792
-AN–Mix,2037,maritime direct charging,1.72
-AN–Mix,2037,TOTAL,9.7113
-AN–Mix,2038,aviation PtL (passenger),4.7156
-AN–Mix,2038,aviation PtL (air cargo),2.3963
-AN–Mix,2038,hydrogen (electrolysis),0.8792
-AN–Mix,2038,maritime direct charging,1.6922
-AN–Mix,2038,TOTAL,9.6833
-AN–Mix,2039,aviation PtL (passenger),4.7157
-AN–Mix,2039,aviation PtL (air cargo),2.3963
-AN–Mix,2039,hydrogen (electrolysis),0.8792
-AN–Mix,2039,maritime direct charging,1.6644
-AN–Mix,2039,TOTAL,9.6556
-AN–Mix,2040,aviation PtL (passenger),9.4313
-AN–Mix,2040,aviation PtL (air cargo),4.7926
-AN–Mix,2040,hydrogen (electrolysis),0.8792
-AN–Mix,2040,maritime direct charging,1.6367
-AN–Mix,2040,TOTAL,16.7398
-AN–Mix,2041,aviation PtL (passenger),9.4275
-AN–Mix,2041,aviation PtL (air cargo),4.7926
-AN–Mix,2041,hydrogen (electrolysis),0.8792
-AN–Mix,2041,maritime direct charging,1.628
-AN–Mix,2041,TOTAL,16.7272
-AN–Mix,2042,aviation PtL (passenger),9.4275
-AN–Mix,2042,aviation PtL (air cargo),4.7926
-AN–Mix,2042,hydrogen (electrolysis),0.8792
-AN–Mix,2042,maritime direct charging,1.6193
-AN–Mix,2042,TOTAL,16.7186
-AN–Mix,2043,aviation PtL (passenger),9.4275
-AN–Mix,2043,aviation PtL (air cargo),4.8129
-AN–Mix,2043,hydrogen (electrolysis),0.8792
-AN–Mix,2043,maritime direct charging,1.6106
-AN–Mix,2043,TOTAL,16.7301
-AN–Mix,2044,aviation PtL (passenger),9.4275
-AN–Mix,2044,aviation PtL (air cargo),4.7838
-AN–Mix,2044,hydrogen (electrolysis),0.8792
-AN–Mix,2044,maritime direct charging,1.6019
-AN–Mix,2044,TOTAL,16.6923
-AN–Mix,2045,aviation PtL (passenger),26.7328
-AN–Mix,2045,aviation PtL (air cargo),13.4461
-AN–Mix,2045,hydrogen (electrolysis),0.8792
-AN–Mix,2045,maritime direct charging,1.5932
-AN–Mix,2045,TOTAL,42.6512
-AN–Mix,2046,aviation PtL (passenger),26.8219
-AN–Mix,2046,aviation PtL (air cargo),13.4461
-AN–Mix,2046,hydrogen (electrolysis),0.8792
-AN–Mix,2046,maritime direct charging,1.9513
-AN–Mix,2046,TOTAL,43.0984
-AN–Mix,2047,aviation PtL (passenger),26.8219
-AN–Mix,2047,aviation PtL (air cargo),13.4461
-AN–Mix,2047,hydrogen (electrolysis),0.8792
-AN–Mix,2047,maritime direct charging,1.6177
-AN–Mix,2047,TOTAL,42.7649
-AN–Mix,2048,aviation PtL (passenger),26.9197
-AN–Mix,2048,aviation PtL (air cargo),13.4461
-AN–Mix,2048,hydrogen (electrolysis),0.8792
-AN–Mix,2048,maritime direct charging,1.6299
-AN–Mix,2048,TOTAL,42.8749
-AN–Mix,2049,aviation PtL (passenger),27.2798
-AN–Mix,2049,aviation PtL (air cargo),13.4461
-AN–Mix,2049,hydrogen (electrolysis),0.8792
-AN–Mix,2049,maritime direct charging,1.6422
-AN–Mix,2049,TOTAL,43.2472
-AN–Mix,2050,aviation PtL (passenger),33.9851
-AN–Mix,2050,aviation PtL (air cargo),16.7432
-AN–Mix,2050,hydrogen (electrolysis),0.8792
-AN–Mix,2050,maritime direct charging,1.6544
-AN–Mix,2050,TOTAL,53.2618
-AN–HighDem,2025,aviation PtL (passenger),1.0592
-AN–HighDem,2025,aviation PtL (air cargo),0.2941
-AN–HighDem,2025,hydrogen (electrolysis),0.0
-AN–HighDem,2025,maritime direct charging,0.0
-AN–HighDem,2025,TOTAL,1.3534
-AN–HighDem,2026,aviation PtL (passenger),1.2351
-AN–HighDem,2026,aviation PtL (air cargo),0.4305
-AN–HighDem,2026,hydrogen (electrolysis),0.0
-AN–HighDem,2026,maritime direct charging,2.2449
-AN–HighDem,2026,TOTAL,3.9104
-AN–HighDem,2027,aviation PtL (passenger),1.2259
-AN–HighDem,2027,aviation PtL (air cargo),0.4265
-AN–HighDem,2027,hydrogen (electrolysis),0.0
-AN–HighDem,2027,maritime direct charging,1.9613
-AN–HighDem,2027,TOTAL,3.6137
-AN–HighDem,2028,aviation PtL (passenger),1.2259
-AN–HighDem,2028,aviation PtL (air cargo),0.425
-AN–HighDem,2028,hydrogen (electrolysis),0.0
-AN–HighDem,2028,maritime direct charging,1.9274
-AN–HighDem,2028,TOTAL,3.5783
-AN–HighDem,2029,aviation PtL (passenger),1.2259
-AN–HighDem,2029,aviation PtL (air cargo),0.424
-AN–HighDem,2029,hydrogen (electrolysis),0.0
-AN–HighDem,2029,maritime direct charging,1.8936
-AN–HighDem,2029,TOTAL,3.5435
-AN–HighDem,2030,aviation PtL (passenger),1.234
-AN–HighDem,2030,aviation PtL (air cargo),0.5158
-AN–HighDem,2030,hydrogen (electrolysis),0.2072
-AN–HighDem,2030,maritime direct charging,1.8598
-AN–HighDem,2030,TOTAL,3.8168
-AN–HighDem,2031,aviation PtL (passenger),1.234
-AN–HighDem,2031,aviation PtL (air cargo),0.513
-AN–HighDem,2031,hydrogen (electrolysis),0.2061
-AN–HighDem,2031,maritime direct charging,1.8112
-AN–HighDem,2031,TOTAL,3.7642
-AN–HighDem,2032,aviation PtL (passenger),2.0566
-AN–HighDem,2032,aviation PtL (air cargo),0.8527
-AN–HighDem,2032,hydrogen (electrolysis),0.2061
-AN–HighDem,2032,maritime direct charging,1.7626
-AN–HighDem,2032,TOTAL,4.878
-AN–HighDem,2033,aviation PtL (passenger),2.0566
-AN–HighDem,2033,aviation PtL (air cargo),0.8527
-AN–HighDem,2033,hydrogen (electrolysis),0.2061
-AN–HighDem,2033,maritime direct charging,1.714
-AN–HighDem,2033,TOTAL,4.8294
-AN–HighDem,2034,aviation PtL (passenger),2.0542
-AN–HighDem,2034,aviation PtL (air cargo),0.8496
-AN–HighDem,2034,hydrogen (electrolysis),0.3042
-AN–HighDem,2034,maritime direct charging,1.6654
-AN–HighDem,2034,TOTAL,4.8735
-AN–HighDem,2035,aviation PtL (passenger),4.5274
-AN–HighDem,2035,aviation PtL (air cargo),2.4281
-AN–HighDem,2035,hydrogen (electrolysis),1.2886
-AN–HighDem,2035,maritime direct charging,1.6168
-AN–HighDem,2035,TOTAL,9.8609
-AN–HighDem,2036,aviation PtL (passenger),4.5587
-AN–HighDem,2036,aviation PtL (air cargo),2.3963
-AN–HighDem,2036,hydrogen (electrolysis),1.2962
-AN–HighDem,2036,maritime direct charging,1.9374
-AN–HighDem,2036,TOTAL,10.1885
-AN–HighDem,2037,aviation PtL (passenger),4.5274
-AN–HighDem,2037,aviation PtL (air cargo),2.3963
-AN–HighDem,2037,hydrogen (electrolysis),1.3683
-AN–HighDem,2037,maritime direct charging,1.649
-AN–HighDem,2037,TOTAL,9.941
-AN–HighDem,2038,aviation PtL (passenger),4.5279
-AN–HighDem,2038,aviation PtL (air cargo),2.3963
-AN–HighDem,2038,hydrogen (electrolysis),1.3698
-AN–HighDem,2038,maritime direct charging,1.6199
-AN–HighDem,2038,TOTAL,9.9139
-AN–HighDem,2039,aviation PtL (passenger),4.5278
-AN–HighDem,2039,aviation PtL (air cargo),2.3963
-AN–HighDem,2039,hydrogen (electrolysis),1.3698
-AN–HighDem,2039,maritime direct charging,1.5908
-AN–HighDem,2039,TOTAL,9.8848
-AN–HighDem,2040,aviation PtL (passenger),9.0557
-AN–HighDem,2040,aviation PtL (air cargo),4.7926
-AN–HighDem,2040,hydrogen (electrolysis),1.3698
-AN–HighDem,2040,maritime direct charging,1.5618
-AN–HighDem,2040,TOTAL,16.7799
-AN–HighDem,2041,aviation PtL (passenger),9.0566
-AN–HighDem,2041,aviation PtL (air cargo),4.7926
-AN–HighDem,2041,hydrogen (electrolysis),1.3698
-AN–HighDem,2041,maritime direct charging,1.5524
-AN–HighDem,2041,TOTAL,16.7715
-AN–HighDem,2042,aviation PtL (passenger),9.0566
-AN–HighDem,2042,aviation PtL (air cargo),4.7926
-AN–HighDem,2042,hydrogen (electrolysis),1.3698
-AN–HighDem,2042,maritime direct charging,1.5431
-AN–HighDem,2042,TOTAL,16.7621
-AN–HighDem,2043,aviation PtL (passenger),9.0507
-AN–HighDem,2043,aviation PtL (air cargo),4.8129
-AN–HighDem,2043,hydrogen (electrolysis),1.3698
-AN–HighDem,2043,maritime direct charging,1.5338
-AN–HighDem,2043,TOTAL,16.7672
-AN–HighDem,2044,aviation PtL (passenger),9.0507
-AN–HighDem,2044,aviation PtL (air cargo),4.7838
-AN–HighDem,2044,hydrogen (electrolysis),1.3698
-AN–HighDem,2044,maritime direct charging,1.5244
-AN–HighDem,2044,TOTAL,16.7287
-AN–HighDem,2045,aviation PtL (passenger),49.9078
-AN–HighDem,2045,aviation PtL (air cargo),26.3668
-AN–HighDem,2045,hydrogen (electrolysis),1.3698
-AN–HighDem,2045,maritime direct charging,1.5151
-AN–HighDem,2045,TOTAL,79.1594
-AN–HighDem,2046,aviation PtL (passenger),50.6962
-AN–HighDem,2046,aviation PtL (air cargo),26.3668
-AN–HighDem,2046,hydrogen (electrolysis),1.3698
-AN–HighDem,2046,maritime direct charging,1.9513
-AN–HighDem,2046,TOTAL,80.384
-AN–HighDem,2047,aviation PtL (passenger),50.6964
-AN–HighDem,2047,aviation PtL (air cargo),26.3668
-AN–HighDem,2047,hydrogen (electrolysis),1.3698
-AN–HighDem,2047,maritime direct charging,1.5234
-AN–HighDem,2047,TOTAL,79.9563
-AN–HighDem,2048,aviation PtL (passenger),50.7957
-AN–HighDem,2048,aviation PtL (air cargo),26.3029
-AN–HighDem,2048,hydrogen (electrolysis),1.4506
-AN–HighDem,2048,maritime direct charging,1.5276
-AN–HighDem,2048,TOTAL,80.0768
-AN–HighDem,2049,aviation PtL (passenger),50.7957
-AN–HighDem,2049,aviation PtL (air cargo),26.2917
-AN–HighDem,2049,hydrogen (electrolysis),1.4438
-AN–HighDem,2049,maritime direct charging,1.5318
-AN–HighDem,2049,TOTAL,80.063
-AN–HighDem,2050,aviation PtL (passenger),50.9406
-AN–HighDem,2050,aviation PtL (air cargo),26.2917
-AN–HighDem,2050,hydrogen (electrolysis),1.4438
-AN–HighDem,2050,maritime direct charging,1.5359
-AN–HighDem,2050,TOTAL,80.2121
-AN–LowDem,2025,aviation PtL (passenger),1.1013
-AN–LowDem,2025,aviation PtL (air cargo),0.3058
-AN–LowDem,2025,hydrogen (electrolysis),0.0
-AN–LowDem,2025,maritime direct charging,0.0
-AN–LowDem,2025,TOTAL,1.4071
-AN–LowDem,2026,aviation PtL (passenger),1.2841
-AN–LowDem,2026,aviation PtL (air cargo),0.4475
-AN–LowDem,2026,hydrogen (electrolysis),0.0
-AN–LowDem,2026,maritime direct charging,2.2449
-AN–LowDem,2026,TOTAL,3.9765
-AN–LowDem,2027,aviation PtL (passenger),1.2745
-AN–LowDem,2027,aviation PtL (air cargo),0.4435
-AN–LowDem,2027,hydrogen (electrolysis),0.0
-AN–LowDem,2027,maritime direct charging,2.0034
-AN–LowDem,2027,TOTAL,3.7214
-AN–LowDem,2028,aviation PtL (passenger),1.2745
-AN–LowDem,2028,aviation PtL (air cargo),0.4418
-AN–LowDem,2028,hydrogen (electrolysis),0.0
-AN–LowDem,2028,maritime direct charging,1.9906
-AN–LowDem,2028,TOTAL,3.7069
-AN–LowDem,2029,aviation PtL (passenger),1.2745
-AN–LowDem,2029,aviation PtL (air cargo),0.4408
-AN–LowDem,2029,hydrogen (electrolysis),0.0
-AN–LowDem,2029,maritime direct charging,1.9778
-AN–LowDem,2029,TOTAL,3.6931
-AN–LowDem,2030,aviation PtL (passenger),1.2359
-AN–LowDem,2030,aviation PtL (air cargo),0.5158
-AN–LowDem,2030,hydrogen (electrolysis),0.2072
-AN–LowDem,2030,maritime direct charging,1.965
-AN–LowDem,2030,TOTAL,3.9239
-AN–LowDem,2031,aviation PtL (passenger),1.2359
-AN–LowDem,2031,aviation PtL (air cargo),0.513
-AN–LowDem,2031,hydrogen (electrolysis),0.2061
-AN–LowDem,2031,maritime direct charging,1.9069
-AN–LowDem,2031,TOTAL,3.8618
-AN–LowDem,2032,aviation PtL (passenger),2.0598
-AN–LowDem,2032,aviation PtL (air cargo),0.8527
-AN–LowDem,2032,hydrogen (electrolysis),0.2061
-AN–LowDem,2032,maritime direct charging,1.8488
-AN–LowDem,2032,TOTAL,4.9674
-AN–LowDem,2033,aviation PtL (passenger),2.0598
-AN–LowDem,2033,aviation PtL (air cargo),0.8527
-AN–LowDem,2033,hydrogen (electrolysis),0.2061
-AN–LowDem,2033,maritime direct charging,1.7907
-AN–LowDem,2033,TOTAL,4.9093
-AN–LowDem,2034,aviation PtL (passenger),2.0517
-AN–LowDem,2034,aviation PtL (air cargo),0.8527
-AN–LowDem,2034,hydrogen (electrolysis),0.2061
-AN–LowDem,2034,maritime direct charging,1.7326
-AN–LowDem,2034,TOTAL,4.8432
-AN–LowDem,2035,aviation PtL (passenger),4.3742
-AN–LowDem,2035,aviation PtL (air cargo),2.4352
-AN–LowDem,2035,hydrogen (electrolysis),0.995
-AN–LowDem,2035,maritime direct charging,1.6745
-AN–LowDem,2035,TOTAL,9.4788
-AN–LowDem,2036,aviation PtL (passenger),4.3841
-AN–LowDem,2036,aviation PtL (air cargo),2.4024
-AN–LowDem,2036,hydrogen (electrolysis),0.9918
-AN–LowDem,2036,maritime direct charging,1.9374
-AN–LowDem,2036,TOTAL,9.7157
-AN–LowDem,2037,aviation PtL (passenger),4.3773
-AN–LowDem,2037,aviation PtL (air cargo),2.3955
-AN–LowDem,2037,hydrogen (electrolysis),1.0535
-AN–LowDem,2037,maritime direct charging,1.6898
-AN–LowDem,2037,TOTAL,9.5161
-AN–LowDem,2038,aviation PtL (passenger),4.3772
-AN–LowDem,2038,aviation PtL (air cargo),2.3963
-AN–LowDem,2038,hydrogen (electrolysis),1.0583
-AN–LowDem,2038,maritime direct charging,1.6603
-AN–LowDem,2038,TOTAL,9.4921
-AN–LowDem,2039,aviation PtL (passenger),4.3772
-AN–LowDem,2039,aviation PtL (air cargo),2.3963
-AN–LowDem,2039,hydrogen (electrolysis),1.0583
-AN–LowDem,2039,maritime direct charging,1.6308
-AN–LowDem,2039,TOTAL,9.4626
-AN–LowDem,2040,aviation PtL (passenger),8.7544
-AN–LowDem,2040,aviation PtL (air cargo),4.7926
-AN–LowDem,2040,hydrogen (electrolysis),1.0583
-AN–LowDem,2040,maritime direct charging,1.6013
-AN–LowDem,2040,TOTAL,16.2066
-AN–LowDem,2041,aviation PtL (passenger),8.7556
-AN–LowDem,2041,aviation PtL (air cargo),4.7926
-AN–LowDem,2041,hydrogen (electrolysis),1.0583
-AN–LowDem,2041,maritime direct charging,1.5896
-AN–LowDem,2041,TOTAL,16.1961
-AN–LowDem,2042,aviation PtL (passenger),8.7482
-AN–LowDem,2042,aviation PtL (air cargo),4.7926
-AN–LowDem,2042,hydrogen (electrolysis),1.0583
-AN–LowDem,2042,maritime direct charging,1.5778
-AN–LowDem,2042,TOTAL,16.1769
-AN–LowDem,2043,aviation PtL (passenger),8.7482
-AN–LowDem,2043,aviation PtL (air cargo),4.8129
-AN–LowDem,2043,hydrogen (electrolysis),1.0583
-AN–LowDem,2043,maritime direct charging,1.566
-AN–LowDem,2043,TOTAL,16.1854
-AN–LowDem,2044,aviation PtL (passenger),8.7482
-AN–LowDem,2044,aviation PtL (air cargo),4.7838
-AN–LowDem,2044,hydrogen (electrolysis),1.0583
-AN–LowDem,2044,maritime direct charging,1.5542
-AN–LowDem,2044,TOTAL,16.1445
-AN–LowDem,2045,aviation PtL (passenger),28.6493
-AN–LowDem,2045,aviation PtL (air cargo),15.4255
-AN–LowDem,2045,hydrogen (electrolysis),1.0583
-AN–LowDem,2045,maritime direct charging,1.5425
-AN–LowDem,2045,TOTAL,46.6755
-AN–LowDem,2046,aviation PtL (passenger),28.8181
-AN–LowDem,2046,aviation PtL (air cargo),15.4255
-AN–LowDem,2046,hydrogen (electrolysis),1.0583
-AN–LowDem,2046,maritime direct charging,1.9513
-AN–LowDem,2046,TOTAL,47.2532
-AN–LowDem,2047,aviation PtL (passenger),28.8183
-AN–LowDem,2047,aviation PtL (air cargo),15.4255
-AN–LowDem,2047,hydrogen (electrolysis),1.0583
-AN–LowDem,2047,maritime direct charging,1.5531
-AN–LowDem,2047,TOTAL,46.8551
-AN–LowDem,2048,aviation PtL (passenger),28.8866
-AN–LowDem,2048,aviation PtL (air cargo),15.4255
-AN–LowDem,2048,hydrogen (electrolysis),1.0583
-AN–LowDem,2048,maritime direct charging,1.5584
-AN–LowDem,2048,TOTAL,46.9287
-AN–LowDem,2049,aviation PtL (passenger),28.9935
-AN–LowDem,2049,aviation PtL (air cargo),15.4255
-AN–LowDem,2049,hydrogen (electrolysis),1.0583
-AN–LowDem,2049,maritime direct charging,1.5637
-AN–LowDem,2049,TOTAL,47.0409
-AN–LowDem,2050,aviation PtL (passenger),32.1927
-AN–LowDem,2050,aviation PtL (air cargo),16.7432
-AN–LowDem,2050,hydrogen (electrolysis),1.0583
-AN–LowDem,2050,maritime direct charging,1.569
-AN–LowDem,2050,TOTAL,51.5631
-WC-mean,2025,aviation PtL (passenger),2.2093
-WC-mean,2025,aviation PtL (air cargo),0.6135
-WC-mean,2025,hydrogen (electrolysis),0.0
-WC-mean,2025,maritime direct charging,0.0
-WC-mean,2025,TOTAL,2.8228
-WC-mean,2026,aviation PtL (passenger),2.576
-WC-mean,2026,aviation PtL (air cargo),0.8978
-WC-mean,2026,hydrogen (electrolysis),0.0
-WC-mean,2026,maritime direct charging,2.2449
-WC-mean,2026,TOTAL,5.7187
-WC-mean,2027,aviation PtL (passenger),2.5569
-WC-mean,2027,aviation PtL (air cargo),0.8896
-WC-mean,2027,hydrogen (electrolysis),0.0
-WC-mean,2027,maritime direct charging,1.9955
-WC-mean,2027,TOTAL,5.442
-WC-mean,2028,aviation PtL (passenger),2.5569
-WC-mean,2028,aviation PtL (air cargo),0.8863
-WC-mean,2028,hydrogen (electrolysis),0.0
-WC-mean,2028,maritime direct charging,1.9787
-WC-mean,2028,TOTAL,5.4219
-WC-mean,2029,aviation PtL (passenger),2.5569
-WC-mean,2029,aviation PtL (air cargo),0.8843
-WC-mean,2029,hydrogen (electrolysis),0.0
-WC-mean,2029,maritime direct charging,1.962
-WC-mean,2029,TOTAL,5.4032
-WC-mean,2030,aviation PtL (passenger),2.5028
-WC-mean,2030,aviation PtL (air cargo),1.0102
-WC-mean,2030,hydrogen (electrolysis),0.2072
-WC-mean,2030,maritime direct charging,1.9452
-WC-mean,2030,TOTAL,5.6654
-WC-mean,2031,aviation PtL (passenger),2.5028
-WC-mean,2031,aviation PtL (air cargo),1.0046
-WC-mean,2031,hydrogen (electrolysis),0.2061
-WC-mean,2031,maritime direct charging,1.9444
-WC-mean,2031,TOTAL,5.6579
-WC-mean,2032,aviation PtL (passenger),2.5028
-WC-mean,2032,aviation PtL (air cargo),1.002
-WC-mean,2032,hydrogen (electrolysis),0.2061
-WC-mean,2032,maritime direct charging,1.9436
-WC-mean,2032,TOTAL,5.6545
-WC-mean,2033,aviation PtL (passenger),2.5028
-WC-mean,2033,aviation PtL (air cargo),1.002
-WC-mean,2033,hydrogen (electrolysis),0.2061
-WC-mean,2033,maritime direct charging,1.9429
-WC-mean,2033,TOTAL,5.6537
-WC-mean,2034,aviation PtL (passenger),2.5028
-WC-mean,2034,aviation PtL (air cargo),0.9983
-WC-mean,2034,hydrogen (electrolysis),0.3042
-WC-mean,2034,maritime direct charging,1.9421
-WC-mean,2034,TOTAL,5.7474
-WC-mean,2035,aviation PtL (passenger),5.2564
-WC-mean,2035,aviation PtL (air cargo),2.4281
-WC-mean,2035,hydrogen (electrolysis),1.343
-WC-mean,2035,maritime direct charging,1.9413
-WC-mean,2035,TOTAL,10.9688
-WC-mean,2036,aviation PtL (passenger),5.2559
-WC-mean,2036,aviation PtL (air cargo),2.3963
-WC-mean,2036,hydrogen (electrolysis),1.4378
-WC-mean,2036,maritime direct charging,1.9374
-WC-mean,2036,TOTAL,11.0274
-WC-mean,2037,aviation PtL (passenger),5.2567
-WC-mean,2037,aviation PtL (air cargo),2.3963
-WC-mean,2037,hydrogen (electrolysis),1.4394
-WC-mean,2037,maritime direct charging,1.9334
-WC-mean,2037,TOTAL,11.0258
-WC-mean,2038,aviation PtL (passenger),5.2566
-WC-mean,2038,aviation PtL (air cargo),2.3963
-WC-mean,2038,hydrogen (electrolysis),1.4394
-WC-mean,2038,maritime direct charging,1.9294
-WC-mean,2038,TOTAL,11.0217
-WC-mean,2039,aviation PtL (passenger),5.2563
-WC-mean,2039,aviation PtL (air cargo),2.3963
-WC-mean,2039,hydrogen (electrolysis),1.4394
-WC-mean,2039,maritime direct charging,1.9255
-WC-mean,2039,TOTAL,11.0175
-WC-mean,2040,aviation PtL (passenger),10.5126
-WC-mean,2040,aviation PtL (air cargo),4.7926
-WC-mean,2040,hydrogen (electrolysis),1.4394
-WC-mean,2040,maritime direct charging,1.9215
-WC-mean,2040,TOTAL,18.6662
-WC-mean,2041,aviation PtL (passenger),10.5126
-WC-mean,2041,aviation PtL (air cargo),4.7926
-WC-mean,2041,hydrogen (electrolysis),1.4394
-WC-mean,2041,maritime direct charging,1.9271
-WC-mean,2041,TOTAL,18.6717
-WC-mean,2042,aviation PtL (passenger),10.5126
-WC-mean,2042,aviation PtL (air cargo),4.7926
-WC-mean,2042,hydrogen (electrolysis),1.4394
-WC-mean,2042,maritime direct charging,1.9326
-WC-mean,2042,TOTAL,18.6773
-WC-mean,2043,aviation PtL (passenger),10.5126
-WC-mean,2043,aviation PtL (air cargo),4.8129
-WC-mean,2043,hydrogen (electrolysis),1.4394
-WC-mean,2043,maritime direct charging,1.9382
-WC-mean,2043,TOTAL,18.7031
-WC-mean,2044,aviation PtL (passenger),10.5126
-WC-mean,2044,aviation PtL (air cargo),4.7838
-WC-mean,2044,hydrogen (electrolysis),1.4394
-WC-mean,2044,maritime direct charging,1.9437
-WC-mean,2044,TOTAL,18.6795
-WC-mean,2045,aviation PtL (passenger),15.7689
-WC-mean,2045,aviation PtL (air cargo),7.1756
-WC-mean,2045,hydrogen (electrolysis),1.4394
-WC-mean,2045,maritime direct charging,1.9493
-WC-mean,2045,TOTAL,26.3332
-WC-mean,2046,aviation PtL (passenger),15.7689
-WC-mean,2046,aviation PtL (air cargo),7.1756
-WC-mean,2046,hydrogen (electrolysis),1.4394
-WC-mean,2046,maritime direct charging,1.9513
-WC-mean,2046,TOTAL,26.3353
-WC-mean,2047,aviation PtL (passenger),15.7689
-WC-mean,2047,aviation PtL (air cargo),7.1756
-WC-mean,2047,hydrogen (electrolysis),1.4394
-WC-mean,2047,maritime direct charging,1.9534
-WC-mean,2047,TOTAL,26.3373
-WC-mean,2048,aviation PtL (passenger),15.7689
-WC-mean,2048,aviation PtL (air cargo),7.1583
-WC-mean,2048,hydrogen (electrolysis),1.5202
-WC-mean,2048,maritime direct charging,1.9554
-WC-mean,2048,TOTAL,26.4028
-WC-mean,2049,aviation PtL (passenger),15.7689
-WC-mean,2049,aviation PtL (air cargo),7.1552
-WC-mean,2049,hydrogen (electrolysis),1.5135
-WC-mean,2049,maritime direct charging,1.9574
-WC-mean,2049,TOTAL,26.395
-WC-mean,2050,aviation PtL (passenger),36.7941
-WC-mean,2050,aviation PtL (air cargo),16.6955
-WC-mean,2050,hydrogen (electrolysis),1.5135
-WC-mean,2050,maritime direct charging,1.9595
-WC-mean,2050,TOTAL,56.9626
-WC-ES,2025,aviation PtL (passenger),2.2093
-WC-ES,2025,aviation PtL (air cargo),0.6135
-WC-ES,2025,hydrogen (electrolysis),0.0
-WC-ES,2025,maritime direct charging,0.0
-WC-ES,2025,TOTAL,2.8228
-WC-ES,2026,aviation PtL (passenger),2.576
-WC-ES,2026,aviation PtL (air cargo),0.8978
-WC-ES,2026,hydrogen (electrolysis),0.0
-WC-ES,2026,maritime direct charging,2.2449
-WC-ES,2026,TOTAL,5.7187
-WC-ES,2027,aviation PtL (passenger),2.5569
-WC-ES,2027,aviation PtL (air cargo),0.8896
-WC-ES,2027,hydrogen (electrolysis),0.0
-WC-ES,2027,maritime direct charging,1.9955
-WC-ES,2027,TOTAL,5.442
-WC-ES,2028,aviation PtL (passenger),2.5569
-WC-ES,2028,aviation PtL (air cargo),0.8863
-WC-ES,2028,hydrogen (electrolysis),0.0
-WC-ES,2028,maritime direct charging,1.9787
-WC-ES,2028,TOTAL,5.4219
-WC-ES,2029,aviation PtL (passenger),2.5569
-WC-ES,2029,aviation PtL (air cargo),0.8843
-WC-ES,2029,hydrogen (electrolysis),0.0
-WC-ES,2029,maritime direct charging,1.962
-WC-ES,2029,TOTAL,5.4032
-WC-ES,2030,aviation PtL (passenger),2.5028
-WC-ES,2030,aviation PtL (air cargo),1.0102
-WC-ES,2030,hydrogen (electrolysis),0.2072
-WC-ES,2030,maritime direct charging,1.9452
-WC-ES,2030,TOTAL,5.6654
-WC-ES,2031,aviation PtL (passenger),2.5028
-WC-ES,2031,aviation PtL (air cargo),1.0046
-WC-ES,2031,hydrogen (electrolysis),0.2061
-WC-ES,2031,maritime direct charging,1.9444
-WC-ES,2031,TOTAL,5.6579
-WC-ES,2032,aviation PtL (passenger),2.5028
-WC-ES,2032,aviation PtL (air cargo),1.002
-WC-ES,2032,hydrogen (electrolysis),0.2061
-WC-ES,2032,maritime direct charging,1.9436
-WC-ES,2032,TOTAL,5.6545
-WC-ES,2033,aviation PtL (passenger),2.5028
-WC-ES,2033,aviation PtL (air cargo),0.9949
-WC-ES,2033,hydrogen (electrolysis),0.3697
-WC-ES,2033,maritime direct charging,1.9429
-WC-ES,2033,TOTAL,5.8103
-WC-ES,2034,aviation PtL (passenger),2.5028
-WC-ES,2034,aviation PtL (air cargo),0.9916
-WC-ES,2034,hydrogen (electrolysis),0.4615
-WC-ES,2034,maritime direct charging,1.9421
-WC-ES,2034,TOTAL,5.898
-WC-ES,2035,aviation PtL (passenger),5.2556
-WC-ES,2035,aviation PtL (air cargo),2.4281
-WC-ES,2035,hydrogen (electrolysis),1.3547
-WC-ES,2035,maritime direct charging,1.9413
-WC-ES,2035,TOTAL,10.9797
-WC-ES,2036,aviation PtL (passenger),5.2496
-WC-ES,2036,aviation PtL (air cargo),2.3963
-WC-ES,2036,hydrogen (electrolysis),1.5264
-WC-ES,2036,maritime direct charging,1.9374
-WC-ES,2036,TOTAL,11.1096
-WC-ES,2037,aviation PtL (passenger),5.2456
-WC-ES,2037,aviation PtL (air cargo),2.3963
-WC-ES,2037,hydrogen (electrolysis),1.6023
-WC-ES,2037,maritime direct charging,1.9334
-WC-ES,2037,TOTAL,11.1777
-WC-ES,2038,aviation PtL (passenger),5.246
-WC-ES,2038,aviation PtL (air cargo),2.3963
-WC-ES,2038,hydrogen (electrolysis),1.6034
-WC-ES,2038,maritime direct charging,1.9294
-WC-ES,2038,TOTAL,11.1752
-WC-ES,2039,aviation PtL (passenger),5.246
-WC-ES,2039,aviation PtL (air cargo),2.3963
-WC-ES,2039,hydrogen (electrolysis),1.6034
-WC-ES,2039,maritime direct charging,1.9255
-WC-ES,2039,TOTAL,11.1712
-WC-ES,2040,aviation PtL (passenger),10.492
-WC-ES,2040,aviation PtL (air cargo),4.7926
-WC-ES,2040,hydrogen (electrolysis),1.6034
-WC-ES,2040,maritime direct charging,1.9215
-WC-ES,2040,TOTAL,18.8096
-WC-ES,2041,aviation PtL (passenger),10.492
-WC-ES,2041,aviation PtL (air cargo),4.7926
-WC-ES,2041,hydrogen (electrolysis),1.6034
-WC-ES,2041,maritime direct charging,1.9271
-WC-ES,2041,TOTAL,18.8152
-WC-ES,2042,aviation PtL (passenger),10.492
-WC-ES,2042,aviation PtL (air cargo),4.7926
-WC-ES,2042,hydrogen (electrolysis),1.6034
-WC-ES,2042,maritime direct charging,1.9326
-WC-ES,2042,TOTAL,18.8207
-WC-ES,2043,aviation PtL (passenger),10.492
-WC-ES,2043,aviation PtL (air cargo),4.8129
-WC-ES,2043,hydrogen (electrolysis),1.6034
-WC-ES,2043,maritime direct charging,1.9382
-WC-ES,2043,TOTAL,18.8465
-WC-ES,2044,aviation PtL (passenger),10.492
-WC-ES,2044,aviation PtL (air cargo),4.7838
-WC-ES,2044,hydrogen (electrolysis),1.6034
-WC-ES,2044,maritime direct charging,1.9437
-WC-ES,2044,TOTAL,18.8229
-WC-ES,2045,aviation PtL (passenger),15.738
-WC-ES,2045,aviation PtL (air cargo),7.1756
-WC-ES,2045,hydrogen (electrolysis),1.6034
-WC-ES,2045,maritime direct charging,1.9493
-WC-ES,2045,TOTAL,26.4664
-WC-ES,2046,aviation PtL (passenger),15.738
-WC-ES,2046,aviation PtL (air cargo),7.1756
-WC-ES,2046,hydrogen (electrolysis),1.6034
-WC-ES,2046,maritime direct charging,1.9513
-WC-ES,2046,TOTAL,26.4684
-WC-ES,2047,aviation PtL (passenger),15.738
-WC-ES,2047,aviation PtL (air cargo),7.1667
-WC-ES,2047,hydrogen (electrolysis),1.6298
-WC-ES,2047,maritime direct charging,1.9534
-WC-ES,2047,TOTAL,26.4879
-WC-ES,2048,aviation PtL (passenger),15.738
-WC-ES,2048,aviation PtL (air cargo),7.1593
-WC-ES,2048,hydrogen (electrolysis),1.6865
-WC-ES,2048,maritime direct charging,1.9554
-WC-ES,2048,TOTAL,26.5393
-WC-ES,2049,aviation PtL (passenger),15.738
-WC-ES,2049,aviation PtL (air cargo),7.1552
-WC-ES,2049,hydrogen (electrolysis),1.6775
-WC-ES,2049,maritime direct charging,1.9574
-WC-ES,2049,TOTAL,26.5282
-WC-ES,2050,aviation PtL (passenger),36.7221
-WC-ES,2050,aviation PtL (air cargo),16.6955
-WC-ES,2050,hydrogen (electrolysis),1.6775
-WC-ES,2050,maritime direct charging,1.9595
-WC-ES,2050,TOTAL,57.0545
+AN–Mix,2025,"E-kerosene, passenger aviation",1.0428
+AN–Mix,2025,"E-kerosene, air cargo",0.2786
+AN–Mix,2025,"Hydrogen, aviation",0.0
+AN–Mix,2025,"Hydrogen, shipping",0.0
+AN–Mix,2025,Direct charging,0.0
+AN–Mix,2025,TOTAL,1.3214
+AN–Mix,2026,"E-kerosene, passenger aviation",1.0305
+AN–Mix,2026,"E-kerosene, air cargo",0.2916
+AN–Mix,2026,"Hydrogen, aviation",0.0
+AN–Mix,2026,"Hydrogen, shipping",0.0
+AN–Mix,2026,Direct charging,0.0
+AN–Mix,2026,TOTAL,1.3221
+AN–Mix,2027,"E-kerosene, passenger aviation",1.0153
+AN–Mix,2027,"E-kerosene, air cargo",0.2985
+AN–Mix,2027,"Hydrogen, aviation",0.0
+AN–Mix,2027,"Hydrogen, shipping",0.0
+AN–Mix,2027,Direct charging,0.0
+AN–Mix,2027,TOTAL,1.3138
+AN–Mix,2028,"E-kerosene, passenger aviation",1.0023
+AN–Mix,2028,"E-kerosene, air cargo",0.3098
+AN–Mix,2028,"Hydrogen, aviation",0.0
+AN–Mix,2028,"Hydrogen, shipping",0.0
+AN–Mix,2028,Direct charging,0.0
+AN–Mix,2028,TOTAL,1.3121
+AN–Mix,2029,"E-kerosene, passenger aviation",0.9884
+AN–Mix,2029,"E-kerosene, air cargo",0.315
+AN–Mix,2029,"Hydrogen, aviation",0.0
+AN–Mix,2029,"Hydrogen, shipping",0.0
+AN–Mix,2029,Direct charging,0.0
+AN–Mix,2029,TOTAL,1.3034
+AN–Mix,2030,"E-kerosene, passenger aviation",1.0948
+AN–Mix,2030,"E-kerosene, air cargo",0.364
+AN–Mix,2030,"Hydrogen, aviation",0.0296
+AN–Mix,2030,"Hydrogen, shipping",0.0
+AN–Mix,2030,Direct charging,0.0
+AN–Mix,2030,TOTAL,1.4883
+AN–Mix,2031,"E-kerosene, passenger aviation",1.0697
+AN–Mix,2031,"E-kerosene, air cargo",0.3781
+AN–Mix,2031,"Hydrogen, aviation",0.0592
+AN–Mix,2031,"Hydrogen, shipping",0.0
+AN–Mix,2031,Direct charging,0.0
+AN–Mix,2031,TOTAL,1.507
+AN–Mix,2032,"E-kerosene, passenger aviation",1.7447
+AN–Mix,2032,"E-kerosene, air cargo",0.6254
+AN–Mix,2032,"Hydrogen, aviation",0.0888
+AN–Mix,2032,"Hydrogen, shipping",0.0478
+AN–Mix,2032,Direct charging,0.0
+AN–Mix,2032,TOTAL,2.5067
+AN–Mix,2033,"E-kerosene, passenger aviation",1.7105
+AN–Mix,2033,"E-kerosene, air cargo",0.6429
+AN–Mix,2033,"Hydrogen, aviation",0.1184
+AN–Mix,2033,"Hydrogen, shipping",0.0469
+AN–Mix,2033,Direct charging,0.0
+AN–Mix,2033,TOTAL,2.5187
+AN–Mix,2034,"E-kerosene, passenger aviation",1.6774
+AN–Mix,2034,"E-kerosene, air cargo",0.6639
+AN–Mix,2034,"Hydrogen, aviation",0.148
+AN–Mix,2034,"Hydrogen, shipping",0.0653
+AN–Mix,2034,Direct charging,0.0
+AN–Mix,2034,TOTAL,2.5547
+AN–Mix,2035,"E-kerosene, passenger aviation",4.1042
+AN–Mix,2035,"E-kerosene, air cargo",1.691
+AN–Mix,2035,"Hydrogen, aviation",0.2072
+AN–Mix,2035,"Hydrogen, shipping",0.064
+AN–Mix,2035,Direct charging,0.0
+AN–Mix,2035,TOTAL,6.0665
+AN–Mix,2036,"E-kerosene, passenger aviation",4.0151
+AN–Mix,2036,"E-kerosene, air cargo",1.6802
+AN–Mix,2036,"Hydrogen, aviation",0.2033
+AN–Mix,2036,"Hydrogen, shipping",0.2896
+AN–Mix,2036,Direct charging,0.0
+AN–Mix,2036,TOTAL,6.1882
+AN–Mix,2037,"E-kerosene, passenger aviation",3.9179
+AN–Mix,2037,"E-kerosene, air cargo",1.6802
+AN–Mix,2037,"Hydrogen, aviation",0.2033
+AN–Mix,2037,"Hydrogen, shipping",0.2832
+AN–Mix,2037,Direct charging,0.0
+AN–Mix,2037,TOTAL,6.0847
+AN–Mix,2038,"E-kerosene, passenger aviation",3.8355
+AN–Mix,2038,"E-kerosene, air cargo",1.6802
+AN–Mix,2038,"Hydrogen, aviation",0.2033
+AN–Mix,2038,"Hydrogen, shipping",0.2768
+AN–Mix,2038,Direct charging,0.0
+AN–Mix,2038,TOTAL,5.9959
+AN–Mix,2039,"E-kerosene, passenger aviation",3.7532
+AN–Mix,2039,"E-kerosene, air cargo",1.6802
+AN–Mix,2039,"Hydrogen, aviation",0.2033
+AN–Mix,2039,"Hydrogen, shipping",0.3231
+AN–Mix,2039,Direct charging,0.0
+AN–Mix,2039,TOTAL,5.9599
+AN–Mix,2040,"E-kerosene, passenger aviation",7.3416
+AN–Mix,2040,"E-kerosene, air cargo",3.3605
+AN–Mix,2040,"Hydrogen, aviation",0.2033
+AN–Mix,2040,"Hydrogen, shipping",0.4143
+AN–Mix,2040,Direct charging,0.0
+AN–Mix,2040,TOTAL,11.3197
+AN–Mix,2041,"E-kerosene, passenger aviation",7.2791
+AN–Mix,2041,"E-kerosene, air cargo",3.3605
+AN–Mix,2041,"Hydrogen, aviation",0.2033
+AN–Mix,2041,"Hydrogen, shipping",0.493
+AN–Mix,2041,Direct charging,0.0
+AN–Mix,2041,TOTAL,11.3359
+AN–Mix,2042,"E-kerosene, passenger aviation",7.2166
+AN–Mix,2042,"E-kerosene, air cargo",3.3605
+AN–Mix,2042,"Hydrogen, aviation",0.2033
+AN–Mix,2042,"Hydrogen, shipping",0.4884
+AN–Mix,2042,Direct charging,0.0
+AN–Mix,2042,TOTAL,11.2688
+AN–Mix,2043,"E-kerosene, passenger aviation",7.154
+AN–Mix,2043,"E-kerosene, air cargo",3.38
+AN–Mix,2043,"Hydrogen, aviation",0.2033
+AN–Mix,2043,"Hydrogen, shipping",0.4838
+AN–Mix,2043,Direct charging,0.0
+AN–Mix,2043,TOTAL,11.2212
+AN–Mix,2044,"E-kerosene, passenger aviation",7.0915
+AN–Mix,2044,"E-kerosene, air cargo",3.3519
+AN–Mix,2044,"Hydrogen, aviation",0.2033
+AN–Mix,2044,"Hydrogen, shipping",0.4792
+AN–Mix,2044,Direct charging,0.0
+AN–Mix,2044,TOTAL,11.1259
+AN–Mix,2045,"E-kerosene, passenger aviation",19.7569
+AN–Mix,2045,"E-kerosene, air cargo",9.4214
+AN–Mix,2045,"Hydrogen, aviation",0.2033
+AN–Mix,2045,"Hydrogen, shipping",0.4746
+AN–Mix,2045,Direct charging,0.0
+AN–Mix,2045,TOTAL,29.8562
+AN–Mix,2046,"E-kerosene, passenger aviation",19.9521
+AN–Mix,2046,"E-kerosene, air cargo",9.4214
+AN–Mix,2046,"Hydrogen, aviation",0.2033
+AN–Mix,2046,"Hydrogen, shipping",0.4798
+AN–Mix,2046,Direct charging,0.0
+AN–Mix,2046,TOTAL,30.0567
+AN–Mix,2047,"E-kerosene, passenger aviation",20.1469
+AN–Mix,2047,"E-kerosene, air cargo",9.3171
+AN–Mix,2047,"Hydrogen, aviation",0.3969
+AN–Mix,2047,"Hydrogen, shipping",0.4851
+AN–Mix,2047,Direct charging,0.0
+AN–Mix,2047,TOTAL,30.346
+AN–Mix,2048,"E-kerosene, passenger aviation",20.3425
+AN–Mix,2048,"E-kerosene, air cargo",9.3202
+AN–Mix,2048,"Hydrogen, aviation",0.3993
+AN–Mix,2048,"Hydrogen, shipping",0.4904
+AN–Mix,2048,Direct charging,0.0
+AN–Mix,2048,TOTAL,30.5523
+AN–Mix,2049,"E-kerosene, passenger aviation",20.5381
+AN–Mix,2049,"E-kerosene, air cargo",9.3202
+AN–Mix,2049,"Hydrogen, aviation",0.3993
+AN–Mix,2049,"Hydrogen, shipping",0.4956
+AN–Mix,2049,Direct charging,0.0
+AN–Mix,2049,TOTAL,30.7532
+AN–Mix,2050,"E-kerosene, passenger aviation",25.8177
+AN–Mix,2050,"E-kerosene, air cargo",11.6055
+AN–Mix,2050,"Hydrogen, aviation",0.3993
+AN–Mix,2050,"Hydrogen, shipping",0.5009
+AN–Mix,2050,Direct charging,0.0
+AN–Mix,2050,TOTAL,38.3234
+AN–Elec,2025,"E-kerosene, passenger aviation",1.0959
+AN–Elec,2025,"E-kerosene, air cargo",0.2928
+AN–Elec,2025,"Hydrogen, aviation",0.0
+AN–Elec,2025,"Hydrogen, shipping",0.0
+AN–Elec,2025,Direct charging,0.0
+AN–Elec,2025,TOTAL,1.3887
+AN–Elec,2026,"E-kerosene, passenger aviation",1.0804
+AN–Elec,2026,"E-kerosene, air cargo",0.3064
+AN–Elec,2026,"Hydrogen, aviation",0.0
+AN–Elec,2026,"Hydrogen, shipping",0.0
+AN–Elec,2026,Direct charging,0.0
+AN–Elec,2026,TOTAL,1.3868
+AN–Elec,2027,"E-kerosene, passenger aviation",1.0619
+AN–Elec,2027,"E-kerosene, air cargo",0.3137
+AN–Elec,2027,"Hydrogen, aviation",0.0
+AN–Elec,2027,"Hydrogen, shipping",0.0
+AN–Elec,2027,Direct charging,0.0
+AN–Elec,2027,TOTAL,1.3756
+AN–Elec,2028,"E-kerosene, passenger aviation",1.0457
+AN–Elec,2028,"E-kerosene, air cargo",0.3255
+AN–Elec,2028,"Hydrogen, aviation",0.0
+AN–Elec,2028,"Hydrogen, shipping",0.0
+AN–Elec,2028,Direct charging,0.0
+AN–Elec,2028,TOTAL,1.3712
+AN–Elec,2029,"E-kerosene, passenger aviation",1.0285
+AN–Elec,2029,"E-kerosene, air cargo",0.331
+AN–Elec,2029,"Hydrogen, aviation",0.0
+AN–Elec,2029,"Hydrogen, shipping",0.0
+AN–Elec,2029,Direct charging,0.0
+AN–Elec,2029,TOTAL,1.3596
+AN–Elec,2030,"E-kerosene, passenger aviation",1.0812
+AN–Elec,2030,"E-kerosene, air cargo",0.364
+AN–Elec,2030,"Hydrogen, aviation",0.0296
+AN–Elec,2030,"Hydrogen, shipping",0.0
+AN–Elec,2030,Direct charging,0.0
+AN–Elec,2030,TOTAL,1.4748
+AN–Elec,2031,"E-kerosene, passenger aviation",1.0537
+AN–Elec,2031,"E-kerosene, air cargo",0.3781
+AN–Elec,2031,"Hydrogen, aviation",0.0592
+AN–Elec,2031,"Hydrogen, shipping",0.0
+AN–Elec,2031,Direct charging,0.0
+AN–Elec,2031,TOTAL,1.4911
+AN–Elec,2032,"E-kerosene, passenger aviation",1.7141
+AN–Elec,2032,"E-kerosene, air cargo",0.6254
+AN–Elec,2032,"Hydrogen, aviation",0.0888
+AN–Elec,2032,"Hydrogen, shipping",0.0467
+AN–Elec,2032,Direct charging,0.0
+AN–Elec,2032,TOTAL,2.475
+AN–Elec,2033,"E-kerosene, passenger aviation",1.6759
+AN–Elec,2033,"E-kerosene, air cargo",0.6429
+AN–Elec,2033,"Hydrogen, aviation",0.1184
+AN–Elec,2033,"Hydrogen, shipping",0.0457
+AN–Elec,2033,Direct charging,0.0
+AN–Elec,2033,TOTAL,2.4829
+AN–Elec,2034,"E-kerosene, passenger aviation",1.6388
+AN–Elec,2034,"E-kerosene, air cargo",0.6639
+AN–Elec,2034,"Hydrogen, aviation",0.148
+AN–Elec,2034,"Hydrogen, shipping",0.0634
+AN–Elec,2034,Direct charging,0.0
+AN–Elec,2034,TOTAL,2.5142
+AN–Elec,2035,"E-kerosene, passenger aviation",3.9971
+AN–Elec,2035,"E-kerosene, air cargo",1.691
+AN–Elec,2035,"Hydrogen, aviation",0.2072
+AN–Elec,2035,"Hydrogen, shipping",0.062
+AN–Elec,2035,Direct charging,0.0
+AN–Elec,2035,TOTAL,5.9573
+AN–Elec,2036,"E-kerosene, passenger aviation",3.9077
+AN–Elec,2036,"E-kerosene, air cargo",1.6802
+AN–Elec,2036,"Hydrogen, aviation",0.2033
+AN–Elec,2036,"Hydrogen, shipping",0.2801
+AN–Elec,2036,Direct charging,0.0
+AN–Elec,2036,TOTAL,6.0714
+AN–Elec,2037,"E-kerosene, passenger aviation",3.8098
+AN–Elec,2037,"E-kerosene, air cargo",1.6802
+AN–Elec,2037,"Hydrogen, aviation",0.2033
+AN–Elec,2037,"Hydrogen, shipping",0.2736
+AN–Elec,2037,Direct charging,0.0
+AN–Elec,2037,TOTAL,5.967
+AN–Elec,2038,"E-kerosene, passenger aviation",3.7279
+AN–Elec,2038,"E-kerosene, air cargo",1.6802
+AN–Elec,2038,"Hydrogen, aviation",0.2033
+AN–Elec,2038,"Hydrogen, shipping",0.2672
+AN–Elec,2038,Direct charging,0.0
+AN–Elec,2038,TOTAL,5.8786
+AN–Elec,2039,"E-kerosene, passenger aviation",3.6459
+AN–Elec,2039,"E-kerosene, air cargo",1.6802
+AN–Elec,2039,"Hydrogen, aviation",0.2033
+AN–Elec,2039,"Hydrogen, shipping",0.3116
+AN–Elec,2039,Direct charging,0.0
+AN–Elec,2039,TOTAL,5.8411
+AN–Elec,2040,"E-kerosene, passenger aviation",7.1279
+AN–Elec,2040,"E-kerosene, air cargo",3.3605
+AN–Elec,2040,"Hydrogen, aviation",0.2033
+AN–Elec,2040,"Hydrogen, shipping",0.3991
+AN–Elec,2040,Direct charging,0.0
+AN–Elec,2040,TOTAL,11.0908
+AN–Elec,2041,"E-kerosene, passenger aviation",7.0679
+AN–Elec,2041,"E-kerosene, air cargo",3.3605
+AN–Elec,2041,"Hydrogen, aviation",0.2033
+AN–Elec,2041,"Hydrogen, shipping",0.4757
+AN–Elec,2041,Direct charging,0.0
+AN–Elec,2041,TOTAL,11.1074
+AN–Elec,2042,"E-kerosene, passenger aviation",7.0157
+AN–Elec,2042,"E-kerosene, air cargo",3.3605
+AN–Elec,2042,"Hydrogen, aviation",0.2033
+AN–Elec,2042,"Hydrogen, shipping",0.4719
+AN–Elec,2042,Direct charging,0.0
+AN–Elec,2042,TOTAL,11.0514
+AN–Elec,2043,"E-kerosene, passenger aviation",6.9635
+AN–Elec,2043,"E-kerosene, air cargo",3.38
+AN–Elec,2043,"Hydrogen, aviation",0.2033
+AN–Elec,2043,"Hydrogen, shipping",0.4681
+AN–Elec,2043,Direct charging,0.0
+AN–Elec,2043,TOTAL,11.015
+AN–Elec,2044,"E-kerosene, passenger aviation",6.9114
+AN–Elec,2044,"E-kerosene, air cargo",3.3519
+AN–Elec,2044,"Hydrogen, aviation",0.2033
+AN–Elec,2044,"Hydrogen, shipping",0.4644
+AN–Elec,2044,Direct charging,0.0
+AN–Elec,2044,TOTAL,10.9309
+AN–Elec,2045,"E-kerosene, passenger aviation",14.1973
+AN–Elec,2045,"E-kerosene, air cargo",6.9378
+AN–Elec,2045,"Hydrogen, aviation",0.2033
+AN–Elec,2045,"Hydrogen, shipping",0.4606
+AN–Elec,2045,Direct charging,0.0
+AN–Elec,2045,TOTAL,21.799
+AN–Elec,2046,"E-kerosene, passenger aviation",14.3403
+AN–Elec,2046,"E-kerosene, air cargo",6.9378
+AN–Elec,2046,"Hydrogen, aviation",0.2033
+AN–Elec,2046,"Hydrogen, shipping",0.4656
+AN–Elec,2046,Direct charging,0.0
+AN–Elec,2046,TOTAL,21.9471
+AN–Elec,2047,"E-kerosene, passenger aviation",14.483
+AN–Elec,2047,"E-kerosene, air cargo",6.861
+AN–Elec,2047,"Hydrogen, aviation",0.3969
+AN–Elec,2047,"Hydrogen, shipping",0.4706
+AN–Elec,2047,Direct charging,0.0
+AN–Elec,2047,TOTAL,22.2116
+AN–Elec,2048,"E-kerosene, passenger aviation",14.6263
+AN–Elec,2048,"E-kerosene, air cargo",6.8633
+AN–Elec,2048,"Hydrogen, aviation",0.3993
+AN–Elec,2048,"Hydrogen, shipping",0.4756
+AN–Elec,2048,Direct charging,0.0
+AN–Elec,2048,TOTAL,22.3645
+AN–Elec,2049,"E-kerosene, passenger aviation",14.7696
+AN–Elec,2049,"E-kerosene, air cargo",6.8633
+AN–Elec,2049,"Hydrogen, aviation",0.3993
+AN–Elec,2049,"Hydrogen, shipping",0.4806
+AN–Elec,2049,Direct charging,0.0
+AN–Elec,2049,TOTAL,22.5128
+AN–Elec,2050,"E-kerosene, passenger aviation",25.2172
+AN–Elec,2050,"E-kerosene, air cargo",11.6055
+AN–Elec,2050,"Hydrogen, aviation",0.3993
+AN–Elec,2050,"Hydrogen, shipping",0.4856
+AN–Elec,2050,Direct charging,0.0
+AN–Elec,2050,TOTAL,37.7076
+AN–H₂,2025,"E-kerosene, passenger aviation",1.1231
+AN–H₂,2025,"E-kerosene, air cargo",0.3001
+AN–H₂,2025,"Hydrogen, aviation",0.0
+AN–H₂,2025,"Hydrogen, shipping",0.0
+AN–H₂,2025,Direct charging,0.0
+AN–H₂,2025,TOTAL,1.4232
+AN–H₂,2026,"E-kerosene, passenger aviation",1.1107
+AN–H₂,2026,"E-kerosene, air cargo",0.314
+AN–H₂,2026,"Hydrogen, aviation",0.0
+AN–H₂,2026,"Hydrogen, shipping",0.0
+AN–H₂,2026,Direct charging,0.0
+AN–H₂,2026,TOTAL,1.4247
+AN–H₂,2027,"E-kerosene, passenger aviation",1.0952
+AN–H₂,2027,"E-kerosene, air cargo",0.3215
+AN–H₂,2027,"Hydrogen, aviation",0.0
+AN–H₂,2027,"Hydrogen, shipping",0.0
+AN–H₂,2027,Direct charging,0.0
+AN–H₂,2027,TOTAL,1.4167
+AN–H₂,2028,"E-kerosene, passenger aviation",1.082
+AN–H₂,2028,"E-kerosene, air cargo",0.3336
+AN–H₂,2028,"Hydrogen, aviation",0.0
+AN–H₂,2028,"Hydrogen, shipping",0.0
+AN–H₂,2028,Direct charging,0.0
+AN–H₂,2028,TOTAL,1.4156
+AN–H₂,2029,"E-kerosene, passenger aviation",1.0678
+AN–H₂,2029,"E-kerosene, air cargo",0.3393
+AN–H₂,2029,"Hydrogen, aviation",0.0
+AN–H₂,2029,"Hydrogen, shipping",0.0
+AN–H₂,2029,Direct charging,0.0
+AN–H₂,2029,TOTAL,1.4071
+AN–H₂,2030,"E-kerosene, passenger aviation",1.0991
+AN–H₂,2030,"E-kerosene, air cargo",0.364
+AN–H₂,2030,"Hydrogen, aviation",0.0296
+AN–H₂,2030,"Hydrogen, shipping",0.0
+AN–H₂,2030,Direct charging,0.0
+AN–H₂,2030,TOTAL,1.4927
+AN–H₂,2031,"E-kerosene, passenger aviation",1.0652
+AN–H₂,2031,"E-kerosene, air cargo",0.3781
+AN–H₂,2031,"Hydrogen, aviation",0.0592
+AN–H₂,2031,"Hydrogen, shipping",0.0
+AN–H₂,2031,Direct charging,0.0
+AN–H₂,2031,TOTAL,1.5025
+AN–H₂,2032,"E-kerosene, passenger aviation",1.7226
+AN–H₂,2032,"E-kerosene, air cargo",0.6254
+AN–H₂,2032,"Hydrogen, aviation",0.0888
+AN–H₂,2032,"Hydrogen, shipping",0.0472
+AN–H₂,2032,Direct charging,0.0
+AN–H₂,2032,TOTAL,2.484
+AN–H₂,2033,"E-kerosene, passenger aviation",1.6739
+AN–H₂,2033,"E-kerosene, air cargo",0.6429
+AN–H₂,2033,"Hydrogen, aviation",0.1184
+AN–H₂,2033,"Hydrogen, shipping",0.0458
+AN–H₂,2033,Direct charging,0.0
+AN–H₂,2033,TOTAL,2.481
+AN–H₂,2034,"E-kerosene, passenger aviation",1.6264
+AN–H₂,2034,"E-kerosene, air cargo",0.6639
+AN–H₂,2034,"Hydrogen, aviation",0.148
+AN–H₂,2034,"Hydrogen, shipping",0.0631
+AN–H₂,2034,Direct charging,0.0
+AN–H₂,2034,TOTAL,2.5014
+AN–H₂,2035,"E-kerosene, passenger aviation",3.9421
+AN–H₂,2035,"E-kerosene, air cargo",1.691
+AN–H₂,2035,"Hydrogen, aviation",0.2072
+AN–H₂,2035,"Hydrogen, shipping",0.0612
+AN–H₂,2035,Direct charging,0.0
+AN–H₂,2035,TOTAL,5.9015
+AN–H₂,2036,"E-kerosene, passenger aviation",3.8381
+AN–H₂,2036,"E-kerosene, air cargo",1.6802
+AN–H₂,2036,"Hydrogen, aviation",0.2033
+AN–H₂,2036,"Hydrogen, shipping",0.2752
+AN–H₂,2036,Direct charging,0.0
+AN–H₂,2036,TOTAL,5.9969
+AN–H₂,2037,"E-kerosene, passenger aviation",3.7276
+AN–H₂,2037,"E-kerosene, air cargo",1.6802
+AN–H₂,2037,"Hydrogen, aviation",0.2033
+AN–H₂,2037,"Hydrogen, shipping",0.2676
+AN–H₂,2037,Direct charging,0.0
+AN–H₂,2037,TOTAL,5.8787
+AN–H₂,2038,"E-kerosene, passenger aviation",3.6303
+AN–H₂,2038,"E-kerosene, air cargo",1.6802
+AN–H₂,2038,"Hydrogen, aviation",0.2033
+AN–H₂,2038,"Hydrogen, shipping",0.2599
+AN–H₂,2038,Direct charging,0.0
+AN–H₂,2038,TOTAL,5.7738
+AN–H₂,2039,"E-kerosene, passenger aviation",3.533
+AN–H₂,2039,"E-kerosene, air cargo",1.6802
+AN–H₂,2039,"Hydrogen, aviation",0.2033
+AN–H₂,2039,"Hydrogen, shipping",0.3015
+AN–H₂,2039,Direct charging,0.0
+AN–H₂,2039,TOTAL,5.718
+AN–H₂,2040,"E-kerosene, passenger aviation",6.8713
+AN–H₂,2040,"E-kerosene, air cargo",3.3605
+AN–H₂,2040,"Hydrogen, aviation",0.2033
+AN–H₂,2040,"Hydrogen, shipping",0.384
+AN–H₂,2040,Direct charging,0.0
+AN–H₂,2040,TOTAL,10.8191
+AN–H₂,2041,"E-kerosene, passenger aviation",6.8041
+AN–H₂,2041,"E-kerosene, air cargo",3.3605
+AN–H₂,2041,"Hydrogen, aviation",0.2033
+AN–H₂,2041,"Hydrogen, shipping",0.4559
+AN–H₂,2041,Direct charging,0.0
+AN–H₂,2041,TOTAL,10.8237
+AN–H₂,2042,"E-kerosene, passenger aviation",6.7368
+AN–H₂,2042,"E-kerosene, air cargo",3.3605
+AN–H₂,2042,"Hydrogen, aviation",0.2033
+AN–H₂,2042,"Hydrogen, shipping",0.4505
+AN–H₂,2042,Direct charging,0.0
+AN–H₂,2042,TOTAL,10.7511
+AN–H₂,2043,"E-kerosene, passenger aviation",6.6696
+AN–H₂,2043,"E-kerosene, air cargo",3.38
+AN–H₂,2043,"Hydrogen, aviation",0.2033
+AN–H₂,2043,"Hydrogen, shipping",0.4452
+AN–H₂,2043,Direct charging,0.0
+AN–H₂,2043,TOTAL,10.6981
+AN–H₂,2044,"E-kerosene, passenger aviation",6.6024
+AN–H₂,2044,"E-kerosene, air cargo",3.3519
+AN–H₂,2044,"Hydrogen, aviation",0.2033
+AN–H₂,2044,"Hydrogen, shipping",0.4398
+AN–H₂,2044,Direct charging,0.0
+AN–H₂,2044,TOTAL,10.5974
+AN–H₂,2045,"E-kerosene, passenger aviation",25.2762
+AN–H₂,2045,"E-kerosene, air cargo",12.9643
+AN–H₂,2045,"Hydrogen, aviation",0.2033
+AN–H₂,2045,"Hydrogen, shipping",0.4345
+AN–H₂,2045,Direct charging,0.0
+AN–H₂,2045,TOTAL,38.8783
+AN–H₂,2046,"E-kerosene, passenger aviation",25.3755
+AN–H₂,2046,"E-kerosene, air cargo",12.9643
+AN–H₂,2046,"Hydrogen, aviation",0.2033
+AN–H₂,2046,"Hydrogen, shipping",0.4366
+AN–H₂,2046,Direct charging,0.0
+AN–H₂,2046,TOTAL,38.9797
+AN–H₂,2047,"E-kerosene, passenger aviation",25.4743
+AN–H₂,2047,"E-kerosene, air cargo",12.8207
+AN–H₂,2047,"Hydrogen, aviation",0.3969
+AN–H₂,2047,"Hydrogen, shipping",0.4388
+AN–H₂,2047,Direct charging,0.0
+AN–H₂,2047,TOTAL,39.1307
+AN–H₂,2048,"E-kerosene, passenger aviation",25.5741
+AN–H₂,2048,"E-kerosene, air cargo",12.8249
+AN–H₂,2048,"Hydrogen, aviation",0.3993
+AN–H₂,2048,"Hydrogen, shipping",0.441
+AN–H₂,2048,Direct charging,0.0
+AN–H₂,2048,TOTAL,39.2393
+AN–H₂,2049,"E-kerosene, passenger aviation",25.6739
+AN–H₂,2049,"E-kerosene, air cargo",12.8249
+AN–H₂,2049,"Hydrogen, aviation",0.3993
+AN–H₂,2049,"Hydrogen, shipping",0.4431
+AN–H₂,2049,Direct charging,0.0
+AN–H₂,2049,TOTAL,39.3413
+AN–H₂,2050,"E-kerosene, passenger aviation",25.7659
+AN–H₂,2050,"E-kerosene, air cargo",12.8249
+AN–H₂,2050,"Hydrogen, aviation",0.3993
+AN–H₂,2050,"Hydrogen, shipping",0.4453
+AN–H₂,2050,Direct charging,0.0
+AN–H₂,2050,TOTAL,39.4354
+AN–LowDem,2025,"E-kerosene, passenger aviation",1.1446
+AN–LowDem,2025,"E-kerosene, air cargo",0.3058
+AN–LowDem,2025,"Hydrogen, aviation",0.0
+AN–LowDem,2025,"Hydrogen, shipping",0.0
+AN–LowDem,2025,Direct charging,0.0
+AN–LowDem,2025,TOTAL,1.4504
+AN–LowDem,2026,"E-kerosene, passenger aviation",1.1297
+AN–LowDem,2026,"E-kerosene, air cargo",0.32
+AN–LowDem,2026,"Hydrogen, aviation",0.0
+AN–LowDem,2026,"Hydrogen, shipping",0.0
+AN–LowDem,2026,Direct charging,0.0
+AN–LowDem,2026,TOTAL,1.4497
+AN–LowDem,2027,"E-kerosene, passenger aviation",1.1118
+AN–LowDem,2027,"E-kerosene, air cargo",0.3276
+AN–LowDem,2027,"Hydrogen, aviation",0.0
+AN–LowDem,2027,"Hydrogen, shipping",0.0
+AN–LowDem,2027,Direct charging,0.0
+AN–LowDem,2027,TOTAL,1.4394
+AN–LowDem,2028,"E-kerosene, passenger aviation",1.0961
+AN–LowDem,2028,"E-kerosene, air cargo",0.34
+AN–LowDem,2028,"Hydrogen, aviation",0.0
+AN–LowDem,2028,"Hydrogen, shipping",0.0
+AN–LowDem,2028,Direct charging,0.0
+AN–LowDem,2028,TOTAL,1.4361
+AN–LowDem,2029,"E-kerosene, passenger aviation",1.0795
+AN–LowDem,2029,"E-kerosene, air cargo",0.3457
+AN–LowDem,2029,"Hydrogen, aviation",0.0
+AN–LowDem,2029,"Hydrogen, shipping",0.0
+AN–LowDem,2029,Direct charging,0.0
+AN–LowDem,2029,TOTAL,1.4253
+AN–LowDem,2030,"E-kerosene, passenger aviation",1.088
+AN–LowDem,2030,"E-kerosene, air cargo",0.364
+AN–LowDem,2030,"Hydrogen, aviation",0.0296
+AN–LowDem,2030,"Hydrogen, shipping",0.0
+AN–LowDem,2030,Direct charging,0.0
+AN–LowDem,2030,TOTAL,1.4816
+AN–LowDem,2031,"E-kerosene, passenger aviation",1.0504
+AN–LowDem,2031,"E-kerosene, air cargo",0.3781
+AN–LowDem,2031,"Hydrogen, aviation",0.0592
+AN–LowDem,2031,"Hydrogen, shipping",0.0
+AN–LowDem,2031,Direct charging,0.0
+AN–LowDem,2031,TOTAL,1.4877
+AN–LowDem,2032,"E-kerosene, passenger aviation",1.6918
+AN–LowDem,2032,"E-kerosene, air cargo",0.6254
+AN–LowDem,2032,"Hydrogen, aviation",0.0888
+AN–LowDem,2032,"Hydrogen, shipping",0.0487
+AN–LowDem,2032,Direct charging,0.0
+AN–LowDem,2032,TOTAL,2.4547
+AN–LowDem,2033,"E-kerosene, passenger aviation",1.6369
+AN–LowDem,2033,"E-kerosene, air cargo",0.6429
+AN–LowDem,2033,"Hydrogen, aviation",0.1184
+AN–LowDem,2033,"Hydrogen, shipping",0.0472
+AN–LowDem,2033,Direct charging,0.0
+AN–LowDem,2033,TOTAL,2.4454
+AN–LowDem,2034,"E-kerosene, passenger aviation",1.5831
+AN–LowDem,2034,"E-kerosene, air cargo",0.6639
+AN–LowDem,2034,"Hydrogen, aviation",0.148
+AN–LowDem,2034,"Hydrogen, shipping",0.0648
+AN–LowDem,2034,Direct charging,0.0
+AN–LowDem,2034,TOTAL,2.4599
+AN–LowDem,2035,"E-kerosene, passenger aviation",3.8187
+AN–LowDem,2035,"E-kerosene, air cargo",1.691
+AN–LowDem,2035,"Hydrogen, aviation",0.2072
+AN–LowDem,2035,"Hydrogen, shipping",0.0627
+AN–LowDem,2035,Direct charging,0.0
+AN–LowDem,2035,TOTAL,5.7796
+AN–LowDem,2036,"E-kerosene, passenger aviation",3.7121
+AN–LowDem,2036,"E-kerosene, air cargo",1.6802
+AN–LowDem,2036,"Hydrogen, aviation",0.2033
+AN–LowDem,2036,"Hydrogen, shipping",0.2827
+AN–LowDem,2036,Direct charging,0.0
+AN–LowDem,2036,TOTAL,5.8784
+AN–LowDem,2037,"E-kerosene, passenger aviation",3.5989
+AN–LowDem,2037,"E-kerosene, air cargo",1.6802
+AN–LowDem,2037,"Hydrogen, aviation",0.2033
+AN–LowDem,2037,"Hydrogen, shipping",0.2759
+AN–LowDem,2037,Direct charging,0.0
+AN–LowDem,2037,TOTAL,5.7584
+AN–LowDem,2038,"E-kerosene, passenger aviation",3.4987
+AN–LowDem,2038,"E-kerosene, air cargo",1.6802
+AN–LowDem,2038,"Hydrogen, aviation",0.2033
+AN–LowDem,2038,"Hydrogen, shipping",0.2691
+AN–LowDem,2038,Direct charging,0.0
+AN–LowDem,2038,TOTAL,5.6514
+AN–LowDem,2039,"E-kerosene, passenger aviation",3.3986
+AN–LowDem,2039,"E-kerosene, air cargo",1.6802
+AN–LowDem,2039,"Hydrogen, aviation",0.2033
+AN–LowDem,2039,"Hydrogen, shipping",0.3135
+AN–LowDem,2039,Direct charging,0.0
+AN–LowDem,2039,TOTAL,5.5956
+AN–LowDem,2040,"E-kerosene, passenger aviation",6.5968
+AN–LowDem,2040,"E-kerosene, air cargo",3.3605
+AN–LowDem,2040,"Hydrogen, aviation",0.2033
+AN–LowDem,2040,"Hydrogen, shipping",0.401
+AN–LowDem,2040,Direct charging,0.0
+AN–LowDem,2040,TOTAL,10.5616
+AN–LowDem,2041,"E-kerosene, passenger aviation",6.4739
+AN–LowDem,2041,"E-kerosene, air cargo",3.3605
+AN–LowDem,2041,"Hydrogen, aviation",0.2033
+AN–LowDem,2041,"Hydrogen, shipping",0.4757
+AN–LowDem,2041,Direct charging,0.0
+AN–LowDem,2041,TOTAL,10.5134
+AN–LowDem,2042,"E-kerosene, passenger aviation",6.351
+AN–LowDem,2042,"E-kerosene, air cargo",3.3605
+AN–LowDem,2042,"Hydrogen, aviation",0.2033
+AN–LowDem,2042,"Hydrogen, shipping",0.4697
+AN–LowDem,2042,Direct charging,0.0
+AN–LowDem,2042,TOTAL,10.3844
+AN–LowDem,2043,"E-kerosene, passenger aviation",6.2281
+AN–LowDem,2043,"E-kerosene, air cargo",3.38
+AN–LowDem,2043,"Hydrogen, aviation",0.2033
+AN–LowDem,2043,"Hydrogen, shipping",0.4637
+AN–LowDem,2043,Direct charging,0.0
+AN–LowDem,2043,TOTAL,10.2751
+AN–LowDem,2044,"E-kerosene, passenger aviation",6.1052
+AN–LowDem,2044,"E-kerosene, air cargo",3.3519
+AN–LowDem,2044,"Hydrogen, aviation",0.2033
+AN–LowDem,2044,"Hydrogen, shipping",0.4577
+AN–LowDem,2044,Direct charging,0.0
+AN–LowDem,2044,TOTAL,10.118
+AN–LowDem,2045,"E-kerosene, passenger aviation",19.29
+AN–LowDem,2045,"E-kerosene, air cargo",10.8083
+AN–LowDem,2045,"Hydrogen, aviation",0.2033
+AN–LowDem,2045,"Hydrogen, shipping",0.4516
+AN–LowDem,2045,Direct charging,0.0
+AN–LowDem,2045,TOTAL,30.7533
+AN–LowDem,2046,"E-kerosene, passenger aviation",19.205
+AN–LowDem,2046,"E-kerosene, air cargo",10.8083
+AN–LowDem,2046,"Hydrogen, aviation",0.2033
+AN–LowDem,2046,"Hydrogen, shipping",0.4538
+AN–LowDem,2046,Direct charging,0.0
+AN–LowDem,2046,TOTAL,30.6705
+AN–LowDem,2047,"E-kerosene, passenger aviation",19.1196
+AN–LowDem,2047,"E-kerosene, air cargo",10.6886
+AN–LowDem,2047,"Hydrogen, aviation",0.3969
+AN–LowDem,2047,"Hydrogen, shipping",0.4559
+AN–LowDem,2047,Direct charging,0.0
+AN–LowDem,2047,TOTAL,30.6611
+AN–LowDem,2048,"E-kerosene, passenger aviation",19.035
+AN–LowDem,2048,"E-kerosene, air cargo",10.6922
+AN–LowDem,2048,"Hydrogen, aviation",0.3993
+AN–LowDem,2048,"Hydrogen, shipping",0.4581
+AN–LowDem,2048,Direct charging,0.0
+AN–LowDem,2048,TOTAL,30.5846
+AN–LowDem,2049,"E-kerosene, passenger aviation",18.9504
+AN–LowDem,2049,"E-kerosene, air cargo",10.6922
+AN–LowDem,2049,"Hydrogen, aviation",0.3993
+AN–LowDem,2049,"Hydrogen, shipping",0.4602
+AN–LowDem,2049,Direct charging,0.0
+AN–LowDem,2049,TOTAL,30.5021
+AN–LowDem,2050,"E-kerosene, passenger aviation",20.4774
+AN–LowDem,2050,"E-kerosene, air cargo",11.6055
+AN–LowDem,2050,"Hydrogen, aviation",0.3993
+AN–LowDem,2050,"Hydrogen, shipping",0.4623
+AN–LowDem,2050,Direct charging,0.0
+AN–LowDem,2050,TOTAL,32.9445
+AN–HighDem,2025,"E-kerosene, passenger aviation",1.1009
+AN–HighDem,2025,"E-kerosene, air cargo",0.2941
+AN–HighDem,2025,"Hydrogen, aviation",0.0
+AN–HighDem,2025,"Hydrogen, shipping",0.0
+AN–HighDem,2025,Direct charging,0.0
+AN–HighDem,2025,TOTAL,1.395
+AN–HighDem,2026,"E-kerosene, passenger aviation",1.0863
+AN–HighDem,2026,"E-kerosene, air cargo",0.3078
+AN–HighDem,2026,"Hydrogen, aviation",0.0
+AN–HighDem,2026,"Hydrogen, shipping",0.0
+AN–HighDem,2026,Direct charging,0.0
+AN–HighDem,2026,TOTAL,1.3941
+AN–HighDem,2027,"E-kerosene, passenger aviation",1.0688
+AN–HighDem,2027,"E-kerosene, air cargo",0.3151
+AN–HighDem,2027,"Hydrogen, aviation",0.0
+AN–HighDem,2027,"Hydrogen, shipping",0.0
+AN–HighDem,2027,Direct charging,0.0
+AN–HighDem,2027,TOTAL,1.3839
+AN–HighDem,2028,"E-kerosene, passenger aviation",1.0535
+AN–HighDem,2028,"E-kerosene, air cargo",0.327
+AN–HighDem,2028,"Hydrogen, aviation",0.0
+AN–HighDem,2028,"Hydrogen, shipping",0.0
+AN–HighDem,2028,Direct charging,0.0
+AN–HighDem,2028,TOTAL,1.3805
+AN–HighDem,2029,"E-kerosene, passenger aviation",1.0372
+AN–HighDem,2029,"E-kerosene, air cargo",0.3325
+AN–HighDem,2029,"Hydrogen, aviation",0.0
+AN–HighDem,2029,"Hydrogen, shipping",0.0
+AN–HighDem,2029,Direct charging,0.0
+AN–HighDem,2029,TOTAL,1.3698
+AN–HighDem,2030,"E-kerosene, passenger aviation",1.0866
+AN–HighDem,2030,"E-kerosene, air cargo",0.364
+AN–HighDem,2030,"Hydrogen, aviation",0.0296
+AN–HighDem,2030,"Hydrogen, shipping",0.0
+AN–HighDem,2030,Direct charging,0.0
+AN–HighDem,2030,TOTAL,1.4802
+AN–HighDem,2031,"E-kerosene, passenger aviation",1.0565
+AN–HighDem,2031,"E-kerosene, air cargo",0.3781
+AN–HighDem,2031,"Hydrogen, aviation",0.0592
+AN–HighDem,2031,"Hydrogen, shipping",0.0
+AN–HighDem,2031,Direct charging,0.0
+AN–HighDem,2031,TOTAL,1.4938
+AN–HighDem,2032,"E-kerosene, passenger aviation",1.7143
+AN–HighDem,2032,"E-kerosene, air cargo",0.6254
+AN–HighDem,2032,"Hydrogen, aviation",0.0888
+AN–HighDem,2032,"Hydrogen, shipping",0.0465
+AN–HighDem,2032,Direct charging,0.0
+AN–HighDem,2032,TOTAL,2.475
+AN–HighDem,2033,"E-kerosene, passenger aviation",1.6717
+AN–HighDem,2033,"E-kerosene, air cargo",0.6429
+AN–HighDem,2033,"Hydrogen, aviation",0.1184
+AN–HighDem,2033,"Hydrogen, shipping",0.0452
+AN–HighDem,2033,Direct charging,0.0
+AN–HighDem,2033,TOTAL,2.4782
+AN–HighDem,2034,"E-kerosene, passenger aviation",1.6304
+AN–HighDem,2034,"E-kerosene, air cargo",0.6639
+AN–HighDem,2034,"Hydrogen, aviation",0.148
+AN–HighDem,2034,"Hydrogen, shipping",0.0623
+AN–HighDem,2034,Direct charging,0.0
+AN–HighDem,2034,TOTAL,2.5046
+AN–HighDem,2035,"E-kerosene, passenger aviation",3.9639
+AN–HighDem,2035,"E-kerosene, air cargo",1.691
+AN–HighDem,2035,"Hydrogen, aviation",0.2072
+AN–HighDem,2035,"Hydrogen, shipping",0.0605
+AN–HighDem,2035,Direct charging,0.0
+AN–HighDem,2035,TOTAL,5.9226
+AN–HighDem,2036,"E-kerosene, passenger aviation",3.8688
+AN–HighDem,2036,"E-kerosene, air cargo",1.6802
+AN–HighDem,2036,"Hydrogen, aviation",0.2033
+AN–HighDem,2036,"Hydrogen, shipping",0.2729
+AN–HighDem,2036,Direct charging,0.0
+AN–HighDem,2036,TOTAL,6.0252
+AN–HighDem,2037,"E-kerosene, passenger aviation",3.766
+AN–HighDem,2037,"E-kerosene, air cargo",1.6802
+AN–HighDem,2037,"Hydrogen, aviation",0.2033
+AN–HighDem,2037,"Hydrogen, shipping",0.2662
+AN–HighDem,2037,Direct charging,0.0
+AN–HighDem,2037,TOTAL,5.9157
+AN–HighDem,2038,"E-kerosene, passenger aviation",3.679
+AN–HighDem,2038,"E-kerosene, air cargo",1.6802
+AN–HighDem,2038,"Hydrogen, aviation",0.2033
+AN–HighDem,2038,"Hydrogen, shipping",0.2595
+AN–HighDem,2038,Direct charging,0.0
+AN–HighDem,2038,TOTAL,5.822
+AN–HighDem,2039,"E-kerosene, passenger aviation",3.5919
+AN–HighDem,2039,"E-kerosene, air cargo",1.6802
+AN–HighDem,2039,"Hydrogen, aviation",0.2033
+AN–HighDem,2039,"Hydrogen, shipping",0.3021
+AN–HighDem,2039,Direct charging,0.0
+AN–HighDem,2039,TOTAL,5.7776
+AN–HighDem,2040,"E-kerosene, passenger aviation",7.0098
+AN–HighDem,2040,"E-kerosene, air cargo",3.3605
+AN–HighDem,2040,"Hydrogen, aviation",0.2033
+AN–HighDem,2040,"Hydrogen, shipping",0.3862
+AN–HighDem,2040,Direct charging,0.0
+AN–HighDem,2040,TOTAL,10.9597
+AN–HighDem,2041,"E-kerosene, passenger aviation",6.9104
+AN–HighDem,2041,"E-kerosene, air cargo",3.3605
+AN–HighDem,2041,"Hydrogen, aviation",0.2033
+AN–HighDem,2041,"Hydrogen, shipping",0.4589
+AN–HighDem,2041,Direct charging,0.0
+AN–HighDem,2041,TOTAL,10.9331
+AN–HighDem,2042,"E-kerosene, passenger aviation",6.8426
+AN–HighDem,2042,"E-kerosene, air cargo",3.3605
+AN–HighDem,2042,"Hydrogen, aviation",0.2033
+AN–HighDem,2042,"Hydrogen, shipping",0.454
+AN–HighDem,2042,Direct charging,0.0
+AN–HighDem,2042,TOTAL,10.8604
+AN–HighDem,2043,"E-kerosene, passenger aviation",6.7749
+AN–HighDem,2043,"E-kerosene, air cargo",3.38
+AN–HighDem,2043,"Hydrogen, aviation",0.2033
+AN–HighDem,2043,"Hydrogen, shipping",0.4491
+AN–HighDem,2043,Direct charging,0.0
+AN–HighDem,2043,TOTAL,10.8073
+AN–HighDem,2044,"E-kerosene, passenger aviation",6.7071
+AN–HighDem,2044,"E-kerosene, air cargo",3.3519
+AN–HighDem,2044,"Hydrogen, aviation",0.2033
+AN–HighDem,2044,"Hydrogen, shipping",0.4442
+AN–HighDem,2044,Direct charging,0.0
+AN–HighDem,2044,TOTAL,10.7065
+AN–HighDem,2045,"E-kerosene, passenger aviation",36.5945
+AN–HighDem,2045,"E-kerosene, air cargo",18.4747
+AN–HighDem,2045,"Hydrogen, aviation",0.2033
+AN–HighDem,2045,"Hydrogen, shipping",0.4393
+AN–HighDem,2045,Direct charging,0.0
+AN–HighDem,2045,TOTAL,55.7118
+AN–HighDem,2046,"E-kerosene, passenger aviation",36.7633
+AN–HighDem,2046,"E-kerosene, air cargo",18.4747
+AN–HighDem,2046,"Hydrogen, aviation",0.2033
+AN–HighDem,2046,"Hydrogen, shipping",0.4409
+AN–HighDem,2046,Direct charging,0.0
+AN–HighDem,2046,TOTAL,55.8822
+AN–HighDem,2047,"E-kerosene, passenger aviation",36.9313
+AN–HighDem,2047,"E-kerosene, air cargo",18.2339
+AN–HighDem,2047,"Hydrogen, aviation",0.426
+AN–HighDem,2047,"Hydrogen, shipping",0.4425
+AN–HighDem,2047,Direct charging,0.0
+AN–HighDem,2047,TOTAL,56.0338
+AN–HighDem,2048,"E-kerosene, passenger aviation",37.1008
+AN–HighDem,2048,"E-kerosene, air cargo",18.2444
+AN–HighDem,2048,"Hydrogen, aviation",0.4306
+AN–HighDem,2048,"Hydrogen, shipping",0.4442
+AN–HighDem,2048,Direct charging,0.0
+AN–HighDem,2048,TOTAL,56.22
+AN–HighDem,2049,"E-kerosene, passenger aviation",37.2574
+AN–HighDem,2049,"E-kerosene, air cargo",18.2444
+AN–HighDem,2049,"Hydrogen, aviation",0.4306
+AN–HighDem,2049,"Hydrogen, shipping",0.4458
+AN–HighDem,2049,Direct charging,0.0
+AN–HighDem,2049,TOTAL,56.3781
+AN–HighDem,2050,"E-kerosene, passenger aviation",37.4153
+AN–HighDem,2050,"E-kerosene, air cargo",18.1808
+AN–HighDem,2050,"Hydrogen, aviation",0.5111
+AN–HighDem,2050,"Hydrogen, shipping",0.4474
+AN–HighDem,2050,Direct charging,0.0
+AN–HighDem,2050,TOTAL,56.5546
+AN–ExPol,2025,"E-kerosene, passenger aviation",2.2961
+AN–ExPol,2025,"E-kerosene, air cargo",0.6135
+AN–ExPol,2025,"Hydrogen, aviation",0.0
+AN–ExPol,2025,"Hydrogen, shipping",0.0
+AN–ExPol,2025,Direct charging,0.0
+AN–ExPol,2025,TOTAL,2.9097
+AN–ExPol,2026,"E-kerosene, passenger aviation",2.2829
+AN–ExPol,2026,"E-kerosene, air cargo",0.642
+AN–ExPol,2026,"Hydrogen, aviation",0.0
+AN–ExPol,2026,"Hydrogen, shipping",0.0
+AN–ExPol,2026,Direct charging,0.0
+AN–ExPol,2026,TOTAL,2.925
+AN–ExPol,2027,"E-kerosene, passenger aviation",2.2634
+AN–ExPol,2027,"E-kerosene, air cargo",0.6573
+AN–ExPol,2027,"Hydrogen, aviation",0.0
+AN–ExPol,2027,"Hydrogen, shipping",0.0
+AN–ExPol,2027,Direct charging,0.0
+AN–ExPol,2027,TOTAL,2.9207
+AN–ExPol,2028,"E-kerosene, passenger aviation",2.2485
+AN–ExPol,2028,"E-kerosene, air cargo",0.6821
+AN–ExPol,2028,"Hydrogen, aviation",0.0
+AN–ExPol,2028,"Hydrogen, shipping",0.0
+AN–ExPol,2028,Direct charging,0.0
+AN–ExPol,2028,TOTAL,2.9306
+AN–ExPol,2029,"E-kerosene, passenger aviation",2.2315
+AN–ExPol,2029,"E-kerosene, air cargo",0.6936
+AN–ExPol,2029,"Hydrogen, aviation",0.0
+AN–ExPol,2029,"Hydrogen, shipping",0.0
+AN–ExPol,2029,Direct charging,0.0
+AN–ExPol,2029,TOTAL,2.9251
+AN–ExPol,2030,"E-kerosene, passenger aviation",2.2127
+AN–ExPol,2030,"E-kerosene, air cargo",0.7143
+AN–ExPol,2030,"Hydrogen, aviation",0.0
+AN–ExPol,2030,"Hydrogen, shipping",0.0
+AN–ExPol,2030,Direct charging,0.0
+AN–ExPol,2030,TOTAL,2.927
+AN–ExPol,2031,"E-kerosene, passenger aviation",2.1973
+AN–ExPol,2031,"E-kerosene, air cargo",0.7437
+AN–ExPol,2031,"Hydrogen, aviation",0.0
+AN–ExPol,2031,"Hydrogen, shipping",0.0
+AN–ExPol,2031,Direct charging,0.0
+AN–ExPol,2031,TOTAL,2.9409
+AN–ExPol,2032,"E-kerosene, passenger aviation",2.1861
+AN–ExPol,2032,"E-kerosene, air cargo",0.7395
+AN–ExPol,2032,"Hydrogen, aviation",0.0
+AN–ExPol,2032,"Hydrogen, shipping",0.0512
+AN–ExPol,2032,Direct charging,0.0
+AN–ExPol,2032,TOTAL,2.9769
+AN–ExPol,2033,"E-kerosene, passenger aviation",2.1795
+AN–ExPol,2033,"E-kerosene, air cargo",0.7617
+AN–ExPol,2033,"Hydrogen, aviation",0.0
+AN–ExPol,2033,"Hydrogen, shipping",0.0512
+AN–ExPol,2033,Direct charging,0.0
+AN–ExPol,2033,TOTAL,2.9925
+AN–ExPol,2034,"E-kerosene, passenger aviation",2.1744
+AN–ExPol,2034,"E-kerosene, air cargo",0.788
+AN–ExPol,2034,"Hydrogen, aviation",0.0
+AN–ExPol,2034,"Hydrogen, shipping",0.0727
+AN–ExPol,2034,Direct charging,0.0
+AN–ExPol,2034,TOTAL,3.035
+AN–ExPol,2035,"E-kerosene, passenger aviation",4.6051
+AN–ExPol,2035,"E-kerosene, air cargo",1.7076
+AN–ExPol,2035,"Hydrogen, aviation",0.0
+AN–ExPol,2035,"Hydrogen, shipping",0.1292
+AN–ExPol,2035,Direct charging,0.0
+AN–ExPol,2035,TOTAL,6.4419
+AN–ExPol,2036,"E-kerosene, passenger aviation",4.5814
+AN–ExPol,2036,"E-kerosene, air cargo",1.6989
+AN–ExPol,2036,"Hydrogen, aviation",0.0
+AN–ExPol,2036,"Hydrogen, shipping",0.4398
+AN–ExPol,2036,Direct charging,0.0
+AN–ExPol,2036,TOTAL,6.7201
+AN–ExPol,2037,"E-kerosene, passenger aviation",4.545
+AN–ExPol,2037,"E-kerosene, air cargo",1.6989
+AN–ExPol,2037,"Hydrogen, aviation",0.0
+AN–ExPol,2037,"Hydrogen, shipping",0.4724
+AN–ExPol,2037,Direct charging,0.0
+AN–ExPol,2037,TOTAL,6.7163
+AN–ExPol,2038,"E-kerosene, passenger aviation",4.5304
+AN–ExPol,2038,"E-kerosene, air cargo",1.6989
+AN–ExPol,2038,"Hydrogen, aviation",0.0
+AN–ExPol,2038,"Hydrogen, shipping",0.4714
+AN–ExPol,2038,Direct charging,0.0
+AN–ExPol,2038,TOTAL,6.7007
+AN–ExPol,2039,"E-kerosene, passenger aviation",4.5157
+AN–ExPol,2039,"E-kerosene, air cargo",1.6989
+AN–ExPol,2039,"Hydrogen, aviation",0.0
+AN–ExPol,2039,"Hydrogen, shipping",0.5354
+AN–ExPol,2039,Direct charging,0.0
+AN–ExPol,2039,TOTAL,6.75
+AN–ExPol,2040,"E-kerosene, passenger aviation",9.0022
+AN–ExPol,2040,"E-kerosene, air cargo",3.3978
+AN–ExPol,2040,"Hydrogen, aviation",0.0
+AN–ExPol,2040,"Hydrogen, shipping",0.6026
+AN–ExPol,2040,Direct charging,0.0
+AN–ExPol,2040,TOTAL,13.0026
+AN–ExPol,2041,"E-kerosene, passenger aviation",8.9235
+AN–ExPol,2041,"E-kerosene, air cargo",3.3978
+AN–ExPol,2041,"Hydrogen, aviation",0.0
+AN–ExPol,2041,"Hydrogen, shipping",0.6614
+AN–ExPol,2041,Direct charging,0.0
+AN–ExPol,2041,TOTAL,12.9827
+AN–ExPol,2042,"E-kerosene, passenger aviation",8.9354
+AN–ExPol,2042,"E-kerosene, air cargo",3.3978
+AN–ExPol,2042,"Hydrogen, aviation",0.0
+AN–ExPol,2042,"Hydrogen, shipping",0.6633
+AN–ExPol,2042,Direct charging,0.0
+AN–ExPol,2042,TOTAL,12.9966
+AN–ExPol,2043,"E-kerosene, passenger aviation",8.9474
+AN–ExPol,2043,"E-kerosene, air cargo",3.4174
+AN–ExPol,2043,"Hydrogen, aviation",0.0
+AN–ExPol,2043,"Hydrogen, shipping",0.6652
+AN–ExPol,2043,Direct charging,0.0
+AN–ExPol,2043,TOTAL,13.03
+AN–ExPol,2044,"E-kerosene, passenger aviation",8.9573
+AN–ExPol,2044,"E-kerosene, air cargo",3.3893
+AN–ExPol,2044,"Hydrogen, aviation",0.0
+AN–ExPol,2044,"Hydrogen, shipping",0.6671
+AN–ExPol,2044,Direct charging,0.0
+AN–ExPol,2044,TOTAL,13.0137
+AN–ExPol,2045,"E-kerosene, passenger aviation",13.454
+AN–ExPol,2045,"E-kerosene, air cargo",5.0839
+AN–ExPol,2045,"Hydrogen, aviation",0.0
+AN–ExPol,2045,"Hydrogen, shipping",0.669
+AN–ExPol,2045,Direct charging,0.0
+AN–ExPol,2045,TOTAL,19.2069
+AN–ExPol,2046,"E-kerosene, passenger aviation",13.4488
+AN–ExPol,2046,"E-kerosene, air cargo",5.0839
+AN–ExPol,2046,"Hydrogen, aviation",0.0
+AN–ExPol,2046,"Hydrogen, shipping",0.6989
+AN–ExPol,2046,Direct charging,0.0
+AN–ExPol,2046,TOTAL,19.2316
+AN–ExPol,2047,"E-kerosene, passenger aviation",13.4433
+AN–ExPol,2047,"E-kerosene, air cargo",5.0839
+AN–ExPol,2047,"Hydrogen, aviation",0.0
+AN–ExPol,2047,"Hydrogen, shipping",0.6997
+AN–ExPol,2047,Direct charging,0.0
+AN–ExPol,2047,TOTAL,19.2269
+AN–ExPol,2048,"E-kerosene, passenger aviation",13.3619
+AN–ExPol,2048,"E-kerosene, air cargo",5.0839
+AN–ExPol,2048,"Hydrogen, aviation",0.0
+AN–ExPol,2048,"Hydrogen, shipping",0.7004
+AN–ExPol,2048,Direct charging,0.0
+AN–ExPol,2048,TOTAL,19.1462
+AN–ExPol,2049,"E-kerosene, passenger aviation",13.3306
+AN–ExPol,2049,"E-kerosene, air cargo",5.0839
+AN–ExPol,2049,"Hydrogen, aviation",0.0
+AN–ExPol,2049,"Hydrogen, shipping",0.7011
+AN–ExPol,2049,Direct charging,0.0
+AN–ExPol,2049,TOTAL,19.1157
+AN–ExPol,2050,"E-kerosene, passenger aviation",31.0438
+AN–ExPol,2050,"E-kerosene, air cargo",11.7535
+AN–ExPol,2050,"Hydrogen, aviation",0.1971
+AN–ExPol,2050,"Hydrogen, shipping",0.7019
+AN–ExPol,2050,Direct charging,0.0
+AN–ExPol,2050,TOTAL,43.6963
+WC-mean,2025,"E-kerosene, passenger aviation",2.2961
+WC-mean,2025,"E-kerosene, air cargo",0.6135
+WC-mean,2025,"Hydrogen, aviation",0.0
+WC-mean,2025,"Hydrogen, shipping",0.0
+WC-mean,2025,Direct charging,0.0
+WC-mean,2025,TOTAL,2.9097
+WC-mean,2026,"E-kerosene, passenger aviation",2.2829
+WC-mean,2026,"E-kerosene, air cargo",0.642
+WC-mean,2026,"Hydrogen, aviation",0.0
+WC-mean,2026,"Hydrogen, shipping",0.0
+WC-mean,2026,Direct charging,0.0
+WC-mean,2026,TOTAL,2.925
+WC-mean,2027,"E-kerosene, passenger aviation",2.2634
+WC-mean,2027,"E-kerosene, air cargo",0.6573
+WC-mean,2027,"Hydrogen, aviation",0.0
+WC-mean,2027,"Hydrogen, shipping",0.0
+WC-mean,2027,Direct charging,0.0
+WC-mean,2027,TOTAL,2.9207
+WC-mean,2028,"E-kerosene, passenger aviation",2.2485
+WC-mean,2028,"E-kerosene, air cargo",0.6821
+WC-mean,2028,"Hydrogen, aviation",0.0
+WC-mean,2028,"Hydrogen, shipping",0.0
+WC-mean,2028,Direct charging,0.0
+WC-mean,2028,TOTAL,2.9306
+WC-mean,2029,"E-kerosene, passenger aviation",2.2315
+WC-mean,2029,"E-kerosene, air cargo",0.6936
+WC-mean,2029,"Hydrogen, aviation",0.0
+WC-mean,2029,"Hydrogen, shipping",0.0
+WC-mean,2029,Direct charging,0.0
+WC-mean,2029,TOTAL,2.9251
+WC-mean,2030,"E-kerosene, passenger aviation",2.2127
+WC-mean,2030,"E-kerosene, air cargo",0.7128
+WC-mean,2030,"Hydrogen, aviation",0.0296
+WC-mean,2030,"Hydrogen, shipping",0.0
+WC-mean,2030,Direct charging,0.0
+WC-mean,2030,TOTAL,2.955
+WC-mean,2031,"E-kerosene, passenger aviation",2.1973
+WC-mean,2031,"E-kerosene, air cargo",0.7405
+WC-mean,2031,"Hydrogen, aviation",0.0592
+WC-mean,2031,"Hydrogen, shipping",0.0
+WC-mean,2031,Direct charging,0.0
+WC-mean,2031,TOTAL,2.997
+WC-mean,2032,"E-kerosene, passenger aviation",2.1861
+WC-mean,2032,"E-kerosene, air cargo",0.7348
+WC-mean,2032,"Hydrogen, aviation",0.0888
+WC-mean,2032,"Hydrogen, shipping",0.0512
+WC-mean,2032,Direct charging,0.0
+WC-mean,2032,TOTAL,3.061
+WC-mean,2033,"E-kerosene, passenger aviation",2.1795
+WC-mean,2033,"E-kerosene, air cargo",0.7554
+WC-mean,2033,"Hydrogen, aviation",0.1184
+WC-mean,2033,"Hydrogen, shipping",0.0512
+WC-mean,2033,Direct charging,0.0
+WC-mean,2033,TOTAL,3.1046
+WC-mean,2034,"E-kerosene, passenger aviation",2.1744
+WC-mean,2034,"E-kerosene, air cargo",0.7801
+WC-mean,2034,"Hydrogen, aviation",0.148
+WC-mean,2034,"Hydrogen, shipping",0.0727
+WC-mean,2034,Direct charging,0.0
+WC-mean,2034,TOTAL,3.1752
+WC-mean,2035,"E-kerosene, passenger aviation",4.6091
+WC-mean,2035,"E-kerosene, air cargo",1.691
+WC-mean,2035,"Hydrogen, aviation",0.2072
+WC-mean,2035,"Hydrogen, shipping",0.0726
+WC-mean,2035,Direct charging,0.0
+WC-mean,2035,TOTAL,6.5799
+WC-mean,2036,"E-kerosene, passenger aviation",4.5853
+WC-mean,2036,"E-kerosene, air cargo",1.6802
+WC-mean,2036,"Hydrogen, aviation",0.2033
+WC-mean,2036,"Hydrogen, shipping",0.335
+WC-mean,2036,Direct charging,0.0
+WC-mean,2036,TOTAL,6.8039
+WC-mean,2037,"E-kerosene, passenger aviation",4.5544
+WC-mean,2037,"E-kerosene, air cargo",1.6802
+WC-mean,2037,"Hydrogen, aviation",0.2033
+WC-mean,2037,"Hydrogen, shipping",0.3343
+WC-mean,2037,Direct charging,0.0
+WC-mean,2037,TOTAL,6.7722
+WC-mean,2038,"E-kerosene, passenger aviation",4.5397
+WC-mean,2038,"E-kerosene, air cargo",1.6802
+WC-mean,2038,"Hydrogen, aviation",0.2033
+WC-mean,2038,"Hydrogen, shipping",0.3336
+WC-mean,2038,Direct charging,0.0
+WC-mean,2038,TOTAL,6.7569
+WC-mean,2039,"E-kerosene, passenger aviation",4.525
+WC-mean,2039,"E-kerosene, air cargo",1.6802
+WC-mean,2039,"Hydrogen, aviation",0.2033
+WC-mean,2039,"Hydrogen, shipping",0.3979
+WC-mean,2039,Direct charging,0.0
+WC-mean,2039,TOTAL,6.8064
+WC-mean,2040,"E-kerosene, passenger aviation",9.0207
+WC-mean,2040,"E-kerosene, air cargo",3.3605
+WC-mean,2040,"Hydrogen, aviation",0.2033
+WC-mean,2040,"Hydrogen, shipping",0.5214
+WC-mean,2040,Direct charging,0.0
+WC-mean,2040,TOTAL,13.1059
+WC-mean,2041,"E-kerosene, passenger aviation",9.0326
+WC-mean,2041,"E-kerosene, air cargo",3.3605
+WC-mean,2041,"Hydrogen, aviation",0.2033
+WC-mean,2041,"Hydrogen, shipping",0.6281
+WC-mean,2041,Direct charging,0.0
+WC-mean,2041,TOTAL,13.2245
+WC-mean,2042,"E-kerosene, passenger aviation",9.0445
+WC-mean,2042,"E-kerosene, air cargo",3.3605
+WC-mean,2042,"Hydrogen, aviation",0.2033
+WC-mean,2042,"Hydrogen, shipping",0.6299
+WC-mean,2042,Direct charging,0.0
+WC-mean,2042,TOTAL,13.2382
+WC-mean,2043,"E-kerosene, passenger aviation",9.0565
+WC-mean,2043,"E-kerosene, air cargo",3.38
+WC-mean,2043,"Hydrogen, aviation",0.2033
+WC-mean,2043,"Hydrogen, shipping",0.6317
+WC-mean,2043,Direct charging,0.0
+WC-mean,2043,TOTAL,13.2716
+WC-mean,2044,"E-kerosene, passenger aviation",9.0684
+WC-mean,2044,"E-kerosene, air cargo",3.3519
+WC-mean,2044,"Hydrogen, aviation",0.2033
+WC-mean,2044,"Hydrogen, shipping",0.6335
+WC-mean,2044,Direct charging,0.0
+WC-mean,2044,TOTAL,13.2572
+WC-mean,2045,"E-kerosene, passenger aviation",13.6205
+WC-mean,2045,"E-kerosene, air cargo",5.0278
+WC-mean,2045,"Hydrogen, aviation",0.2033
+WC-mean,2045,"Hydrogen, shipping",0.6353
+WC-mean,2045,Direct charging,0.0
+WC-mean,2045,TOTAL,19.487
+WC-mean,2046,"E-kerosene, passenger aviation",13.6152
+WC-mean,2046,"E-kerosene, air cargo",5.0278
+WC-mean,2046,"Hydrogen, aviation",0.2033
+WC-mean,2046,"Hydrogen, shipping",0.636
+WC-mean,2046,Direct charging,0.0
+WC-mean,2046,TOTAL,19.4824
+WC-mean,2047,"E-kerosene, passenger aviation",13.6097
+WC-mean,2047,"E-kerosene, air cargo",4.9623
+WC-mean,2047,"Hydrogen, aviation",0.426
+WC-mean,2047,"Hydrogen, shipping",0.6367
+WC-mean,2047,Direct charging,0.0
+WC-mean,2047,TOTAL,19.6347
+WC-mean,2048,"E-kerosene, passenger aviation",13.6047
+WC-mean,2048,"E-kerosene, air cargo",4.9652
+WC-mean,2048,"Hydrogen, aviation",0.4306
+WC-mean,2048,"Hydrogen, shipping",0.6373
+WC-mean,2048,Direct charging,0.0
+WC-mean,2048,TOTAL,19.6378
+WC-mean,2049,"E-kerosene, passenger aviation",13.5997
+WC-mean,2049,"E-kerosene, air cargo",4.9652
+WC-mean,2049,"Hydrogen, aviation",0.4306
+WC-mean,2049,"Hydrogen, shipping",0.638
+WC-mean,2049,Direct charging,0.0
+WC-mean,2049,TOTAL,19.6335
+WC-mean,2050,"E-kerosene, passenger aviation",31.7109
+WC-mean,2050,"E-kerosene, air cargo",11.545
+WC-mean,2050,"Hydrogen, aviation",0.5111
+WC-mean,2050,"Hydrogen, shipping",0.6387
+WC-mean,2050,Direct charging,0.0
+WC-mean,2050,TOTAL,44.4056
+WC-ES,2025,"E-kerosene, passenger aviation",2.2961
+WC-ES,2025,"E-kerosene, air cargo",0.6135
+WC-ES,2025,"Hydrogen, aviation",0.0
+WC-ES,2025,"Hydrogen, shipping",0.0
+WC-ES,2025,Direct charging,0.0
+WC-ES,2025,TOTAL,2.9097
+WC-ES,2026,"E-kerosene, passenger aviation",2.2829
+WC-ES,2026,"E-kerosene, air cargo",0.642
+WC-ES,2026,"Hydrogen, aviation",0.0
+WC-ES,2026,"Hydrogen, shipping",0.0
+WC-ES,2026,Direct charging,0.0
+WC-ES,2026,TOTAL,2.925
+WC-ES,2027,"E-kerosene, passenger aviation",2.2634
+WC-ES,2027,"E-kerosene, air cargo",0.6573
+WC-ES,2027,"Hydrogen, aviation",0.0
+WC-ES,2027,"Hydrogen, shipping",0.0
+WC-ES,2027,Direct charging,0.0
+WC-ES,2027,TOTAL,2.9207
+WC-ES,2028,"E-kerosene, passenger aviation",2.2485
+WC-ES,2028,"E-kerosene, air cargo",0.6821
+WC-ES,2028,"Hydrogen, aviation",0.0
+WC-ES,2028,"Hydrogen, shipping",0.0
+WC-ES,2028,Direct charging,0.0
+WC-ES,2028,TOTAL,2.9306
+WC-ES,2029,"E-kerosene, passenger aviation",2.2315
+WC-ES,2029,"E-kerosene, air cargo",0.6936
+WC-ES,2029,"Hydrogen, aviation",0.0
+WC-ES,2029,"Hydrogen, shipping",0.0
+WC-ES,2029,Direct charging,0.0
+WC-ES,2029,TOTAL,2.9251
+WC-ES,2030,"E-kerosene, passenger aviation",2.2127
+WC-ES,2030,"E-kerosene, air cargo",0.7128
+WC-ES,2030,"Hydrogen, aviation",0.0296
+WC-ES,2030,"Hydrogen, shipping",0.0
+WC-ES,2030,Direct charging,0.0
+WC-ES,2030,TOTAL,2.955
+WC-ES,2031,"E-kerosene, passenger aviation",2.1973
+WC-ES,2031,"E-kerosene, air cargo",0.7405
+WC-ES,2031,"Hydrogen, aviation",0.0592
+WC-ES,2031,"Hydrogen, shipping",0.0
+WC-ES,2031,Direct charging,0.0
+WC-ES,2031,TOTAL,2.997
+WC-ES,2032,"E-kerosene, passenger aviation",2.1861
+WC-ES,2032,"E-kerosene, air cargo",0.7348
+WC-ES,2032,"Hydrogen, aviation",0.0888
+WC-ES,2032,"Hydrogen, shipping",0.0512
+WC-ES,2032,Direct charging,0.0
+WC-ES,2032,TOTAL,3.061
+WC-ES,2033,"E-kerosene, passenger aviation",2.1795
+WC-ES,2033,"E-kerosene, air cargo",0.7554
+WC-ES,2033,"Hydrogen, aviation",0.1184
+WC-ES,2033,"Hydrogen, shipping",0.0512
+WC-ES,2033,Direct charging,0.0
+WC-ES,2033,TOTAL,3.1046
+WC-ES,2034,"E-kerosene, passenger aviation",2.1744
+WC-ES,2034,"E-kerosene, air cargo",0.7801
+WC-ES,2034,"Hydrogen, aviation",0.148
+WC-ES,2034,"Hydrogen, shipping",0.0727
+WC-ES,2034,Direct charging,0.0
+WC-ES,2034,TOTAL,3.1752
+WC-ES,2035,"E-kerosene, passenger aviation",4.6118
+WC-ES,2035,"E-kerosene, air cargo",1.691
+WC-ES,2035,"Hydrogen, aviation",0.2072
+WC-ES,2035,"Hydrogen, shipping",0.0726
+WC-ES,2035,Direct charging,0.0
+WC-ES,2035,TOTAL,6.5826
+WC-ES,2036,"E-kerosene, passenger aviation",4.588
+WC-ES,2036,"E-kerosene, air cargo",1.6802
+WC-ES,2036,"Hydrogen, aviation",0.2033
+WC-ES,2036,"Hydrogen, shipping",0.2908
+WC-ES,2036,Direct charging,0.0
+WC-ES,2036,TOTAL,6.7623
+WC-ES,2037,"E-kerosene, passenger aviation",4.5645
+WC-ES,2037,"E-kerosene, air cargo",1.6726
+WC-ES,2037,"Hydrogen, aviation",0.2711
+WC-ES,2037,"Hydrogen, shipping",0.2902
+WC-ES,2037,Direct charging,0.0
+WC-ES,2037,TOTAL,6.7984
+WC-ES,2038,"E-kerosene, passenger aviation",4.5498
+WC-ES,2038,"E-kerosene, air cargo",1.6737
+WC-ES,2038,"Hydrogen, aviation",0.2741
+WC-ES,2038,"Hydrogen, shipping",0.2896
+WC-ES,2038,Direct charging,0.0
+WC-ES,2038,TOTAL,6.7872
+WC-ES,2039,"E-kerosene, passenger aviation",4.5351
+WC-ES,2039,"E-kerosene, air cargo",1.6737
+WC-ES,2039,"Hydrogen, aviation",0.2741
+WC-ES,2039,"Hydrogen, shipping",0.3539
+WC-ES,2039,Direct charging,0.0
+WC-ES,2039,TOTAL,6.8368
+WC-ES,2040,"E-kerosene, passenger aviation",9.0407
+WC-ES,2040,"E-kerosene, air cargo",3.3474
+WC-ES,2040,"Hydrogen, aviation",0.2741
+WC-ES,2040,"Hydrogen, shipping",0.4776
+WC-ES,2040,Direct charging,0.0
+WC-ES,2040,TOTAL,13.1399
+WC-ES,2041,"E-kerosene, passenger aviation",9.0505
+WC-ES,2041,"E-kerosene, air cargo",3.3474
+WC-ES,2041,"Hydrogen, aviation",0.2741
+WC-ES,2041,"Hydrogen, shipping",0.5841
+WC-ES,2041,Direct charging,0.0
+WC-ES,2041,TOTAL,13.2562
+WC-ES,2042,"E-kerosene, passenger aviation",9.0624
+WC-ES,2042,"E-kerosene, air cargo",3.3474
+WC-ES,2042,"Hydrogen, aviation",0.2741
+WC-ES,2042,"Hydrogen, shipping",0.5858
+WC-ES,2042,Direct charging,0.0
+WC-ES,2042,TOTAL,13.2698
+WC-ES,2043,"E-kerosene, passenger aviation",9.0744
+WC-ES,2043,"E-kerosene, air cargo",3.367
+WC-ES,2043,"Hydrogen, aviation",0.2741
+WC-ES,2043,"Hydrogen, shipping",0.5875
+WC-ES,2043,Direct charging,0.0
+WC-ES,2043,TOTAL,13.303
+WC-ES,2044,"E-kerosene, passenger aviation",9.0863
+WC-ES,2044,"E-kerosene, air cargo",3.3389
+WC-ES,2044,"Hydrogen, aviation",0.2741
+WC-ES,2044,"Hydrogen, shipping",0.5892
+WC-ES,2044,Direct charging,0.0
+WC-ES,2044,TOTAL,13.2885
+WC-ES,2045,"E-kerosene, passenger aviation",13.6474
+WC-ES,2045,"E-kerosene, air cargo",5.0083
+WC-ES,2045,"Hydrogen, aviation",0.2741
+WC-ES,2045,"Hydrogen, shipping",0.5909
+WC-ES,2045,Direct charging,0.0
+WC-ES,2045,TOTAL,19.5207
+WC-ES,2046,"E-kerosene, passenger aviation",13.6421
+WC-ES,2046,"E-kerosene, air cargo",5.0083
+WC-ES,2046,"Hydrogen, aviation",0.2741
+WC-ES,2046,"Hydrogen, shipping",0.5915
+WC-ES,2046,Direct charging,0.0
+WC-ES,2046,TOTAL,19.5161
+WC-ES,2047,"E-kerosene, passenger aviation",13.6366
+WC-ES,2047,"E-kerosene, air cargo",4.9653
+WC-ES,2047,"Hydrogen, aviation",0.4307
+WC-ES,2047,"Hydrogen, shipping",0.5921
+WC-ES,2047,Direct charging,0.0
+WC-ES,2047,TOTAL,19.6247
+WC-ES,2048,"E-kerosene, passenger aviation",13.6316
+WC-ES,2048,"E-kerosene, air cargo",4.9652
+WC-ES,2048,"Hydrogen, aviation",0.4306
+WC-ES,2048,"Hydrogen, shipping",0.5927
+WC-ES,2048,Direct charging,0.0
+WC-ES,2048,TOTAL,19.6201
+WC-ES,2049,"E-kerosene, passenger aviation",13.6266
+WC-ES,2049,"E-kerosene, air cargo",4.9652
+WC-ES,2049,"Hydrogen, aviation",0.4306
+WC-ES,2049,"Hydrogen, shipping",0.5934
+WC-ES,2049,Direct charging,0.0
+WC-ES,2049,TOTAL,19.6157
+WC-ES,2050,"E-kerosene, passenger aviation",31.7837
+WC-ES,2050,"E-kerosene, air cargo",11.545
+WC-ES,2050,"Hydrogen, aviation",0.5111
+WC-ES,2050,"Hydrogen, shipping",0.594
+WC-ES,2050,Direct charging,0.0
+WC-ES,2050,TOTAL,44.4338

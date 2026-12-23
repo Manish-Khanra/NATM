@@ -28,7 +28,7 @@
 
 \title{NATM Aviation and Maritime Datasets: Data and Scenarios Methodology}
 \author{}
-\date{18 November 2026}
+\date{22 December 2026}
 \begin{document}
 \maketitle
 \tableofcontents
@@ -126,7 +126,7 @@ P2 & Day-ahead price series, \texttt{data/\allowbreak{}archive/\allowbreak{}pric
 P3 & Ariadne transport-service projections (IAMC-style variables, e.g. \emph{Energy Service\textbar{}Transportation\textbar{}Passenger\textbar{}Domestic Aviation}), in the variable format of the Ariadne scenario database \citep{luderer2025,ariadne2025} & Supplied table & Germany, 2025–2050 in 5-year steps & bn pkm/yr, bn tkm/yr & Pathway growth index for passenger aviation and international shipping & Used as shape only (Section 2) & [V] values; source report and version [N] \tabularnewline
 P4 & Ammonia supply-cost table (green ammonia Morocco, Spain, Chile, Australia; blue ammonia from European gas) & Supplied table & 2021, 2030, 2050 & USD/GJ & Ammonia price, midpoint series 2025–2050 & Converted at 1.1652 USD/EUR & [V] values; publisher [N] \tabularnewline
 P5 & Belief-set probability matrix (\texttt{ambiguity\_\allowbreak{}probabilities.\allowbreak{}csv}) & Supplied & 6 scenarios × 6 belief sets & Probability & Ambiguity-aware decision weights & Each belief set sums to 1.0 & [V] values; derivation [N] \tabularnewline
-P6 & Pathway-specific SAF and PtL blend shares (\texttt{saf\_\allowbreak{}mandate}), cargo-aviation freight demand, operator market shares, extension of inputs to 2050 & Present in \texttt{data/\allowbreak{}input/\allowbreak{}} after commits \texttt{9b1f135} and \texttt{dcb6b4d} & 2025–2050 & Share, tkm & Section 7 & No build script found & [N] \tabularnewline
+P6 & Pathway-specific SAF and PtL blend shares (\texttt{saf\_\allowbreak{}mandate}), operator market shares, extension of inputs to 2050 & Present in \texttt{data/\allowbreak{}input/\allowbreak{}} after commits \texttt{9b1f135} and \texttt{dcb6b4d} & 2025–2050 & Share, tkm & Section 7 & No build script found & [N] \tabularnewline
 \bottomrule
 \end{longtable}}
 
@@ -145,10 +145,10 @@ The 2025 baseline is not a single observed year. Aviation uses observed flights 
 \midrule
 \endhead
 Fleet membership & Operator fleet pages (2026); attributes from Planespotters snapshot 2023-01-01 & MRV 2021–2025 reporting companies, GFW identity, BSH counts & Membership taken as current; vessels sold before 2025 (GOLDEN NOUR, DERNA) removed [V] \tabularnewline
-Age, build year & Planespotters \texttt{Age (Years)} & \texttt{Final\_\allowbreak{}Data.\allowbreak{}csv} build date & Whether ages were rolled forward from the 2023 snapshot to 2025 is not recorded [N] \tabularnewline
+Age, build year & Planespotters build year & \texttt{Final\_\allowbreak{}Data.\allowbreak{}csv} build date; 22 filled-in build years replaced by the real ones (IMO number) & Age is 2025 minus build year in all three fleets [V]; two of the 22 build years remain uncertain [A] \tabularnewline
 Activity & OpenSky flights, Aug 2025 – Aug 2026 & GFW port visits, calendar 2024 & Used as the 2025 level without scaling [A] \tabularnewline
 Fuel and energy & OpenAP per flight on observed routes & MRV intensity of the latest year with a value, times 2024 distance & Intensity and distance may come from different years for one vessel [A] \tabularnewline
-Demand anchor & Bottom-up seat-km of the observed fleet & Bottom-up tonne-km capacity of the observed fleet & Ariadne projections used only as growth index (Section 7) [V] \tabularnewline
+Demand anchor & Passenger-km (freighters: tonne-km) carried by the observed fleet & Tonne-km carried by the observed fleet & Ariadne projections used only as growth index (Section 7) [V] \tabularnewline
 Prices & 2030 pathway values held back to 2025 & Same & No 2025 observation in P1 [A] \tabularnewline
 \bottomrule
 \end{longtable}}
@@ -199,10 +199,10 @@ Maritime cargo & 131 & 77 & 23.0 (4–71) & 11,046 voyages & 10.6 & — & 11.2 (
 The 2025 demand that the model's fleet must serve is anchored to the observed fleet's own capacity, not to national statistics:
 
 \[
-P_{s,2025} = \sum_{i \in s} \mathrm{seats}_i \, D_i, \qquad Q_{g,2025} = \sum_{v \in g} \kappa_{\mathrm{tech}(v)} \, D_v^{\mathrm{km}} \, \lambda
+P_{s,2025} = \sum_{i \in s} D_i \sum_{c} \mathrm{seats}_{\mathrm{tech}(i),c} \, o_c, \qquad Q_{g,2025} = \sum_{v \in g} \kappa_{\mathrm{tech}(v)} \, D_v^{\mathrm{km}} \, \lambda
 \]
 
-\emph{P} is passenger seat-km per segment \emph{s} (no load factor applied, so it is capacity rather than passengers carried [A]); \emph{Q} is freight tonne-km per maritime segment \emph{g}, with κ the catalog payload (t) and λ the scenario load factor. Results: short 29.77, medium 34.15 and long 78.10 billion seat-km; maritime 396.82 billion tkm (regional 64.32, 16.21\%; deepsea 332.50, 83.79\%) [V]. The maritime anchor was obtained by instantiating the model's own capacity function, after the earlier placeholder (3.32 billion tkm) was found to be \textasciitilde{}120× too small. Cargo-aviation demand (medium 0.362, long 8.027 billion tkm) has no surviving derivation [N].
+\emph{P} is passenger-km per segment \emph{s}: the recorded annual distance \emph{D} of each aircraft, times the catalog seats per cabin class \emph{c}, times the occupancy \emph{o} (economy 0.82, business 0.66, first 0.40). The January 2023 fleet list labels 37 of the 474 aircraft as parked. The flight records show that all of them flew in at least 10 months between August 2025 and August 2026, so they are treated as active. \emph{Q} is freight tonne-km per segment \emph{g}, with κ the ship's deadweight or the freighter's catalog payload (t) and λ the load factor (0.74 for ships, 0.69 for freighters). Demand is thus counted in the same way as the model counts capacity, and the 2025 fleet meets it exactly. Results: passenger short 26.97, medium 30.39 and long 75.23 billion pkm; air cargo medium 0.25 and long 5.54 billion tkm; maritime 609.61 billion tkm (regional 44.76, 7\%; deep-sea 564.86, 93\%) [V]. Each operator's market share is its share of the same quantity. The maritime anchor was obtained by instantiating the model's own capacity function, after the earlier placeholder (3.32 billion tkm) was found to be \textasciitilde{}120× too small. 
 
 \subsection*{2.5 Incomplete or inconsistent data}
 \addcontentsline{toc}{subsection}{2.5 Incomplete or inconsistent data}
@@ -228,7 +228,7 @@ P_{s,2025} = \sum_{i \in s} \mathrm{seats}_i \, D_i, \qquad Q_{g,2025} = \sum_{v
 Passenger aircraft count & Eurostat 2025: 480 & 474 & 98.8\% \tabularnewline
 Cargo aircraft count & Eurostat 2025: 119 & 74 & 62\%; known operators 97–99\% of their real current fleets (DHL/EAT 36 active; AeroLogic 28; 4 Lufthansa Cargo A321P2F grounded) \tabularnewline
 Vessel counts by type & BSH & Container 62/63, general cargo 47/53, oil products tanker 15/16, bulk 0/0, LPG 0/0 & Consistent \tabularnewline
-Fuel type in service & Physical CO2/fuel ratio from MRV & 95 vessels at 2.88–3.21 kg/kg & No LNG, methanol or ammonia in service; 7 Hapag-Lloyd newbuilds at 2.88–2.95 classed as biofuel-blending \tabularnewline
+Fuel type in service & Physical CO2/fuel ratio from MRV & 95 vessels with both values & 8 Hapag-Lloyd container ships run partly on LNG (about 58\% of their energy in 2025); no methanol or ammonia in service \tabularnewline
 Domestic vs international pkm & \emph{Verkehr in Zahlen} Table P-6 \citep{bmdv} & After per-registration correction & Within \textasciitilde{}4\% (previously \textasciitilde{}2.1× off) \tabularnewline
 Spatial coverage & — & 95\% of aviation fuel touches a German airport; 3.8\% of maritime fuel & Reported, not corrected \tabularnewline
 \bottomrule
@@ -244,15 +244,15 @@ Spatial coverage & — & 95\% of aviation fuel touches a German airport; 3.8\% o
 \midrule
 \endhead
 Fleet membership, type, operator & Observed & Observed \tabularnewline
-Age / build year & Observed (snapshot timing [N]) & Observed \tabularnewline
+Age / build year & Derived from build year, reference year 2025 & Derived from build year, reference year 2025 \tabularnewline
 Annual trips, distance, stage length & Observed & Observed \tabularnewline
 Fuel and energy per asset & Estimated (OpenAP physics model) & Observed (MRV audited intensity) × observed distance \tabularnewline
 CO2 per asset & Estimated & Observed \tabularnewline
 Energy efficiency per technology (\texttt{kilometer\_\allowbreak{}per\_\allowbreak{}kwh}) & Calibrated to fleet totals & Calibrated to MRV fleet totals \tabularnewline
-Current technology & Assumed conventional (no per-aircraft fuel evidence) & Inferred from MRV CO2/fuel ratio \tabularnewline
-Demand anchor 2025 & Calibrated (seat-km) & Calibrated (capacity tkm) \tabularnewline
+Current technology & Assumed conventional (no per-aircraft fuel evidence) & Inferred from the CO2/fuel ratio in MRV \tabularnewline
+Demand anchor 2025 & Calibrated (passenger-km or tonne-km from catalog seats or payload, load factor and recorded distance) & Calibrated (tonne-km from deadweight, load factor and recorded distance) \tabularnewline
 CAPEX, lifetime, emission factors of new technologies & Assumed from research & Assumed from research \tabularnewline
-Market share per operator & Calibrated (seat-km share per segment, verified) & Calibrated (vessel-count share per segment, verified) \tabularnewline
+Market share per operator & Calibrated (share of fleet capacity per segment) & Calibrated (share of fleet capacity per segment) \tabularnewline
 \bottomrule
 \end{longtable}}
 
@@ -288,7 +288,7 @@ Demand above full capacity triggers new aircraft (Section 6).
 \subsection*{3.3 Energy efficiency and fuel}
 \addcontentsline{toc}{subsection}{3.3 Energy efficiency and fuel}
 
-The catalog's efficiency \texttt{kilometer\_\allowbreak{}per\_\allowbreak{}kwh} for each conventional technology was calibrated to the energy-weighted fleet total, η = ΣDᵢ / ΣEᵢ over the aircraft currently on that technology (script \texttt{fix\_\allowbreak{}aviation\_\allowbreak{}kilometer\_\allowbreak{}per\_\allowbreak{}kwh.\allowbreak{}py}) [V]. The earlier flat catalog values (0.21–0.34 km/kWh) were 13–33× too optimistic. Drop-in fuels and the efficient turbofan keep the kerosene value of their segment; hydrogen-electric and hydrogen-freight keep their original relative premium (1.529× and 1.593×) [A].
+The catalog's efficiency \texttt{kilometer\_\allowbreak{}per\_\allowbreak{}kwh} for each conventional technology was calibrated to the energy-weighted fleet total, η = ΣDᵢ / ΣEᵢ over the aircraft currently on that technology (script \texttt{fix\_\allowbreak{}aviation\_\allowbreak{}kilometer\_\allowbreak{}per\_\allowbreak{}kwh.\allowbreak{}py}) [V]. The earlier flat catalog values (0.21–0.34 km/kWh) were 13–33× too optimistic. Drop-in fuels keep the kerosene value of their segment. The efficient turbofan needs 20\% less fuel per kilometre (kerosene value divided by 0.8). Hydrogen-electric and hydrogen-freight keep their original relative premium (1.529× and 1.593×) [A].
 
 \subsection*{3.4 Technology catalog and economic parameters}
 \addcontentsline{toc}{subsection}{3.4 Technology catalog and economic parameters}
@@ -304,7 +304,7 @@ kerosene\_medium & medium & 1998 & 42.8 & 0.02362 & 0.2636 / — & 0 & As above;
 kerosene\_long & long & 2000 & 124.8 & 0.00841 & 0.2636 / — & 0 & A330, A350, A380 2021 values; 747-8 and 787-9 at Airbus equivalents; A340 and 747-400 at last list prices [V] \tabularnewline
 drop\_in\_saf\_short / medium / long & as kerosene & 2025 & 43.8 / 42.8 / 124.8 & as kerosene & 0.2636 / 0.0533 & 0.50 / 0.50 / 0.45 & 1.00× kerosene CAPEX (drop-in, high confidence) [A] \tabularnewline
 e\_kerosene\_short / medium / long & as kerosene & 2028 & 43.8 / 42.8 / 124.8 & as kerosene & 0.2636 / 0.0148 & 0.50 / 0.50 / 0.45 & 1.00× kerosene CAPEX (certified drop-in PtL) [A] \tabularnewline
-efficient\_turbofan\_short / medium & short, medium & 2035 & 47.3 / 46.2 & as kerosene & 0.2109 / — & 0 & CFM RISE \citep{cfm}; +8\% CAPEX and −20\% factors are unconfirmed estimates [A] \tabularnewline
+efficient\_turbofan\_short / medium & short, medium & 2035 & 47.3 / 46.2 & 0.02707 / 0.02952 & 0.2636 / — & 0 & CFM RISE \citep{cfm}; 20\% lower fuel use and +8\% CAPEX are programme targets or estimates, not confirmed values [A] \tabularnewline
 hydrogen\_short & short & 2035 & 57.3 & 0.02165 & 0.020 / — & 0 & Airbus ZEROe class \citep{airbus}, 165 seats, 3,700 km; 1.31× kerosene CAPEX [A] \tabularnewline
 hybrid\_electric\_short & short & 2031 & 38.0 & 0.03312 & 0.050 / — & 1.00 & Heart Aerospace ES-30 \citep{heart}, 30 seats, 400 km; CAPEX is an estimate, no 30-seat comparable found [A] \tabularnewline
 kerosene\_freight\_medium & medium & 2005 & 95.1 & 0.01404 & 0.2636 / — & 0 & A300-600F (2004 list), A330-200F, A330-300 proxy, 757-200 proxy [V] \tabularnewline
@@ -328,12 +328,19 @@ CAPEX method [V]: for each conventional technology, the price of every aircraft 
 \subsection*{3.6 Initial technology distribution in 2025}
 \addcontentsline{toc}{subsection}{3.6 Initial technology distribution in 2025}
 
-All 548 aircraft start on conventional kerosene technologies (100\%) [A]: no per-aircraft evidence of SAF use exists, and OpenAP fuel figures are modelled, not audited. Drop-in blending enters only through pathway SAF and PtL mandate shares, which fix the secondary fuel share of drop-in technologies once they are chosen (Section 7).
+All 548 aircraft start on conventional kerosene technologies (100\%) [A]: no per-aircraft evidence of SAF use exists, and OpenAP fuel figures are modelled, not audited. SAF then enters in three ways: by law in every kerosene-burning aircraft (Section 3.7), through the pathway SAF shares, and through the voluntary blend of the drop-in SAF aircraft, which is capped by the maximum secondary share in Section 3.4.
 
-\subsection*{3.7 Translation into electricity, hydrogen and e-fuel demand}
-\addcontentsline{toc}{subsection}{3.7 Translation into electricity, hydrogen and e-fuel demand}
+\subsection*{3.7 ReFuelEU Aviation blending rules}
+\addcontentsline{toc}{subsection}{3.7 ReFuelEU Aviation blending rules}
 
-Simulated annual energy by carrier is converted to electricity input with fixed efficiencies (\texttt{analysis/\allowbreak{}cartographic\_\allowbreak{}dashboard.\allowbreak{}py}) [A]:
+Regulation (EU) 2023/2405 \citep{eu2023refuel} is applied in every pathway, because it is law whichever pathway follows. It sets a minimum share of SAF in aviation fuel: 2\% in 2025, 6\% in 2030, 20\% in 2035, 34\% in 2040, 42\% in 2045 and 70\% in 2050. Within it, a sub-quota for synthetic fuel (e-kerosene) reaches 1.2\% in 2030--2031, 2\% in 2032--2034, 5\% in 2035, 10\% in 2040, 15\% in 2045 and 35\% in 2050. Each step holds until the next. Where a pathway assumes a larger e-kerosene share than the law, the pathway value is used. An operator that appraises an investment under a pathway uses that pathway's own e-kerosene share, together with its bio-SAF share and its prices; it does not know the share of the pathway that is later realised. The fuel actually burned each year follows the realised pathway.
+
+The rule covers all kerosene-burning aircraft, including conventional ones. The e-kerosene quota is applied first. If this and the aircraft's own SAF blend stay below the total minimum, the gap is filled with HEFA SAF at the pathway price. The law binds fuel suppliers on average over all fuel delivered, whereas the model applies it to each aircraft [A]. This places the extra fuel cost on every operator equally and does not allow one aircraft to use more SAF so that another can use less.
+
+\subsection*{3.8 Translation into electricity, hydrogen and e-fuel demand}
+\addcontentsline{toc}{subsection}{3.8 Translation into electricity, hydrogen and e-fuel demand}
+
+Simulated annual energy by carrier is converted to electricity input with fixed efficiencies (\texttt{analysis/\allowbreak{}transport\_\allowbreak{}energy.\allowbreak{}py}) [A]:
 
 \[
 E^{\mathrm{el}} = \frac{E^{\mathrm{PtL}}}{0.48} + \frac{E^{\mathrm{H_2}}}{0.68} + \frac{E^{\mathrm{direct}}}{0.95}
@@ -379,7 +386,7 @@ The model segment is a gross-tonnage rule: regional if GT \textless{} 40,000, ot
 \subsection*{4.3 Age and retirement}
 \addcontentsline{toc}{subsection}{4.3 Age and retirement}
 
-Mean age is 23.0 years (4–71). Lifetime is 25 years for all vessel technologies [A, supplied evidence], so replacement year is \texttt{2025 + (25 − age)}. 50 of 131 vessels are already at or beyond 25 years in 2025 and are due for replacement in the first simulation year; this is a direct consequence of observed ages, not a calibration [V].
+Mean age is 20.3 years (0–70). Lifetime is 25 years for all vessel technologies [A, supplied evidence], so replacement year is \texttt{2025 + (25 − age)}. 45 of 131 vessels are already 25 years or older in 2025. Together with two that turn 25 in 2026, they are replaced in 2026, the first decision year; this follows from the observed ages and is not a calibration [V].
 
 \subsection*{4.4 Activity, distance and operating profile}
 \addcontentsline{toc}{subsection}{4.4 Activity, distance and operating profile}
@@ -392,9 +399,9 @@ The MRV ratio "fuel per transport work" (g/t·n mile) would have given observed 
 \addcontentsline{toc}{subsection}{4.5 Fuel, energy and technology in service}
 
 \begin{itemize}
-\item{} \textbf{Energy and CO2 per vessel} follow Section 2.2: MRV intensity of the most recent year with a value (2021–2025) times 2024 distance; \textasciitilde{}14\% without MRV coverage use the segment median. Fleet totals: 11.16 TWh (regional 1.67, deepsea 9.50) and 3.11 Mt CO2 [V].
-\item{} \textbf{Technology in service} was inferred from physics rather than assumed. The MRV ratio kg CO2/kg fuel is 3.11–3.21 for HFO, VLSFO and MDO, \textasciitilde{}2.75 for LNG, \textasciitilde{}1.37 for methanol and \textasciitilde{}0 for ammonia. All 95 vessels with both values fall at 2.88–3.21. Seven Hapag-Lloyd newbuilds (Singapore, Hanoi, Busan, Bangkok, Hamburg, Manila and Gdansk Express) sit at 2.88–2.95 and were classed as partial biofuel blending [V; interpretation A].
-\item{} \textbf{Initial distribution 2025:} \texttt{marine\_\allowbreak{}diesel\_\allowbreak{}regional} 79, \texttt{marine\_\allowbreak{}diesel\_\allowbreak{}deepsea} 45, \texttt{biofuel\_\allowbreak{}deepsea} 7; no LNG, methanol, ammonia, hydrogen, battery, hybrid or wind-assist vessel [V].
+\item{} \textbf{Energy and CO2 per vessel} follow Section 2.2: MRV intensity of the most recent year with a value (2021–2025) times 2024 distance; \textasciitilde{}14\% without MRV coverage use the segment median. Fleet totals: 11.51 TWh (regional 1.67, deepsea 9.85) and 3.17 Mt CO2 [V].
+\item{} \textbf{Technology in service} was inferred from physics rather than assumed. The MRV ratio of CO2 to fuel is about 3.12 kg/kg for oil fuels and 2.75 kg/kg for LNG. Seven Hapag-Lloyd newbuilds of the \emph{Hamburg Express} class and the converted \emph{Brussels Express} lie clearly below the oil value and report far higher methane emissions than the other ships. They are therefore LNG dual-fuel ships that also burn oil. LNG supplied about 58\% of the energy of the newbuilds in 2025 (51--69\% per ship) [V; interpretation A].
+\item{} \textbf{Initial distribution 2025:} \texttt{marine\_\allowbreak{}diesel\_\allowbreak{}regional} 79, \texttt{marine\_\allowbreak{}diesel\_\allowbreak{}deepsea} 44, \texttt{lng\_\allowbreak{}deepsea} 8; no methanol, ammonia, hydrogen, battery, hybrid or wind-assist vessel [V].
 \end{itemize}
 
 \subsection*{4.6 Efficiency, emission factors and costs}
@@ -407,25 +414,32 @@ The MRV ratio "fuel per transport work" (g/t·n mile) would have given observed 
 \midrule
 \endhead
 marine\_diesel & 2010–2011 & 10.80 / 63.00 & 0.002859 / 0.000624 & 0.2798 & Cost table, Single MDO, fleet-weighted by vessel type; efficiency and CO2 calibrated to MRV totals of 118 diesel vessels [V] \tabularnewline
-biofuel (FAME blend) & 2025 & 10.80 / 63.00 & 0.002503 / 0.000546 & 0.2610 & Same CAPEX (approved drop-in fuels need no propulsion CAPEX); efficiency and CO2 from the 7 blending vessels [V] \tabularnewline
-lng & 2015 & 10.96 / 69.00 & diesel anchor & 0.2063 & Cost table, Dual MDO LNG [V]; CO2 from IMO MEPC.281(70) \citep{imo2016} [V] \tabularnewline
+lng & 2015 & 13.50 / 78.75 & diesel anchor & 0.2371 & Diesel CAPEX $\times$ 1.25 [A]; 58\% LNG and 42\% oil by energy, as in the ships in service; CO2 of LNG from IMO MEPC.281(70) \citep{imo2016} [V] \tabularnewline
 methanol & 2023 & 11.99 / 69.93 & diesel anchor & 0.2487 & Diesel CAPEX × 1.11 [A]; CO2 from IMO [V] \tabularnewline
 ammonia & 2030–2031 & 12.53 / 73.08 & 0.003639 / 0.000779 & 0.0001 & Diesel CAPEX × 1.16 [A]; original relative efficiency kept [A] \tabularnewline
 methanol\_ready & 2020 & 12.26 / 72.00 & diesel anchor & 0.2798 & Cost table, Dual LNG MDO methanol-ready [V]; burns diesel \tabularnewline
 ammonia\_ready & 2024 & 11.18 / 73.83 & diesel anchor & 0.2798 & LNG CAPEX × 1.02 (regional) / × 1.07 (deepsea) [A]; burns diesel \tabularnewline
 hydrogen (regional only) & 2032 & 13.54 / — & diesel anchor & 0 & Diesel CAPEX + H2-ICE (EUR 504/kW, 2030) + liquid-H2 tank (EUR 1.71/kWh × 980 MWh) − diesel engine (EUR 240/kW), 4,019 kW [A] \tabularnewline
 battery (regional only) & 2022 & 12.22 / — & diesel anchor & 0 & Diesel CAPEX + motor (EUR 140/kW) + battery (EUR 200/kWh × 9,091 kWh) − diesel engine; 500 km range [A] \tabularnewline
-hybrid & 2018 & 10.97 / 65.65 & diesel anchor & 0.2238 & Engine kept + 400 kWh / 10 MWh battery + 600 kW / 5,031 kW PTI motor [A]; CO2 = 80/20 diesel/electricity blend \tabularnewline
-wind\_assist & 2015 & 14.84 / 69.06 & 0.003574 / 0.000779 & 0.2798 & Engine kept + 2 / 3 rotor sails at \textasciitilde{}EUR 2.02 M each [A]; 20\% fuel saving [A] \tabularnewline
+hybrid (regional only) & 2018 & 10.97 / — & diesel anchor & 0.2238 & Engine kept + 400 kWh battery + 600 kW PTI motor [A]; CO2 = 80/20 diesel/electricity blend. Not offered for deep-sea ships, where batteries cannot supply propulsion energy \citep{emsa2020} \tabularnewline
+wind\_assist & 2015 & 14.84 / 69.06 & 0.003010 / 0.000630 & 0.2798 & Engine kept + 2 / 3 rotor sails at \textasciitilde{}EUR 2.02 M each [A]; fuel saving 5\% regional, 1\% deep-sea \citep{cedelft2016} \tabularnewline
 \bottomrule
 \end{longtable}}
+
+\textbf{No separate biofuel ship.} Biofuel can be burnt in an ordinary ship engine, so it is treated as a fuel, not as a ship type. Its use follows from the law (below). Voluntary use beyond the law is not modelled.
+
+\textbf{Wind assistance.} For container ships, CE Delft et al.\ \citep{cedelft2016} estimate a saving of about 1\%, because the deck is occupied by cargo; rotor sails on small tankers and bulk carriers save about 5\%. The review by EMSA \citep{emsa2023} lists no container ship with such a system.
+
+\textbf{FuelEU Maritime.} Regulation (EU) 2023/1805 \citep{eu2023fueleu} is applied in every pathway. It limits the greenhouse-gas intensity of the energy used by ships of 5,000 GT and above to 91.16 g CO2e/MJ minus 2\% from 2025, 6\% from 2030, 14.5\% from 2035, 31\% from 2040, 62\% from 2045 and 80\% from 2050. In the model, 84 of the 131 ships are covered. Each covered ship that runs on diesel or LNG adds the biofuel it needs to meet the limit, at EUR 76/MWh, the middle of the EUR 48--104/MWh cost range for waste-based biofuel in \citet{emsa2022}. All energy on voyages within the EU and half the energy on voyages to and from other countries is in scope. Measured from EU MRV data for 2025, this is 73\% of the energy of regional ships and 53\% for deep-sea ships; the same shares are used for the carbon price [V]. Pooling between ships, banking and penalty payments are not modelled [A].
+
+\textbf{Revenue, capacity and ship size.} Capacity is each ship's deadweight, not its net tonnage; revenue is capacity $\times$ load factor (0.74) $\times$ recorded distance $\times$ freight rate. The freight rates are EUR 0.0050/tkm for deep-sea ships, derived from \citet{hapaglloyd2026}, and EUR 0.0167/tkm for regional ships, derived from \citet{wilson2026} [A]. The CAPEX in the table applies to a reference ship and is scaled to the size of each vessel. Deadweight is estimated for part of the fleet, and the resulting deep-sea CAPEX may be about 25\% low for the largest ships [A].
 
 The regional installed power used for the bottom-up rows (4,019 kW) is a fleet-weighted mix of real reference ships: general cargo 1,980 kW (47 vessels), tankers 6,566 kW (17), feeder container ships \textasciitilde{}8,000 kW (10, estimate), heavy load carriers proxied by tankers (5); deepsea uses 62,890 kW (MOL Presence, 6,350 TEU) [A]. General cargo ships and heavy load carriers have no entry in the cost table and use the oil-products-tanker cost curve [A]. Maintenance share 1.5\% and depreciation 6.69\% (regional) / 8\% (deepsea) come from the same table [V]. The maritime cost and emission path reads \texttt{carbondioxide\_\allowbreak{}factor}; the \texttt{primary\_\allowbreak{}energy\_\allowbreak{}emission\_\allowbreak{}factor} column in this catalog is not used by it [V].
 
 \subsection*{4.7 Hydrogen-derived fuels and energy demand}
 \addcontentsline{toc}{subsection}{4.7 Hydrogen-derived fuels and energy demand}
 
-Only hydrogen and direct electricity (battery and hybrid assist) are converted into electricity demand, with the efficiencies of Section 3.7 [V]. Methanol (catalog pathway \texttt{e-methanol}) and ammonia are carried as fuel energy and priced as fuels, but are \textbf{not} converted into upstream electricity or hydrogen demand in the current post-processing [V]. If the paper reports power-to-X demand for shipping, this conversion still has to be added.
+Only hydrogen and direct electricity (battery and hybrid assist) are converted into electricity demand, with the efficiencies of Section 3.8 [V]. Methanol and ammonia are carried as fuel energy and are not converted into upstream electricity or hydrogen demand [V]. This does not affect the results, because no ship chooses either fuel in any case. Hydrogen used by ships is included.
 
 \section*{5. Data cleaning, matching and integration}
 \addcontentsline{toc}{section}{5. Data cleaning, matching and integration}
@@ -476,7 +490,7 @@ Observed fleet, activity and fuel data fix the 2025 state through two sector pip
 \begin{enumerate}
 \item{} \textbf{Verify identity} (\texttt{maritime/\allowbreak{}build/\allowbreak{}verify\_\allowbreak{}real\_\allowbreak{}identity.\allowbreak{}py}) → \texttt{real\_\allowbreak{}identity\_\allowbreak{}verified*.\allowbreak{}csv}: IMO-keyed join of M1 to MRV \texttt{Name}/\texttt{Company}, GFW name and flag, manual lookups.
 \item{} \textbf{Merge MRV} (\texttt{merge\_\allowbreak{}real\_\allowbreak{}maritime\_\allowbreak{}fleet.\allowbreak{}py}): string errors coerced to null; per vessel, intensity from the latest reporting year with a value.
-\item{} \textbf{Build fleet} (\texttt{build\_\allowbreak{}real\_\allowbreak{}maritime\_\allowbreak{}cargo\_\allowbreak{}fleet.\allowbreak{}py}): German-entity filter, GT segment rule (40,000), current technology (biofuel for the seven low-ratio newbuilds) → \texttt{real\_\allowbreak{}maritime\_\allowbreak{}cargo\_\allowbreak{}fleet\_\allowbreak{}stock.\allowbreak{}csv}, validated against BSH.
+\item{} \textbf{Build fleet} (\texttt{build\_\allowbreak{}real\_\allowbreak{}maritime\_\allowbreak{}cargo\_\allowbreak{}fleet.\allowbreak{}py}): German-entity filter, GT segment rule (40,000), current technology (LNG for the eight ships with a low CO2/fuel ratio) → \texttt{real\_\allowbreak{}maritime\_\allowbreak{}cargo\_\allowbreak{}fleet\_\allowbreak{}stock.\allowbreak{}csv}, validated against BSH.
 \item{} \textbf{Port calls and legs} (\texttt{maritime/\allowbreak{}AIS/\allowbreak{}fetch\_\allowbreak{}maritime.\allowbreak{}py}, \texttt{estimate\_\allowbreak{}route\_\allowbreak{}distances.\allowbreak{}ipynb}, \texttt{repair\_\allowbreak{}routes.\allowbreak{}py}): GFW 2024 port visits → consecutive-visit legs → \texttt{searoute} distances with great-circle check → \texttt{gfw\_\allowbreak{}route\_\allowbreak{}pairs\_\allowbreak{}2024\_\allowbreak{}with\_\allowbreak{}distances.\allowbreak{}csv}; leg fuel = MRV kg/n mile × distance → \texttt{maritime\_\allowbreak{}cargo\_\allowbreak{}route\_\allowbreak{}fuel\_\allowbreak{}demand.\allowbreak{}csv} (6,213 legs).
 \item{} \textbf{Activity profile and merge} (\texttt{build\_\allowbreak{}maritime\_\allowbreak{}activity\_\allowbreak{}profiles.\allowbreak{}py}, \texttt{merge\_\allowbreak{}activity\_\allowbreak{}into\_\allowbreak{}fleet\_\allowbreak{}stock.\allowbreak{}py}): nm → km (× 1.852), MWh/n mile → kWh, main hub from AIS port time where available.
 \item{} \textbf{Technology catalog}, in order: \texttt{expand\_\allowbreak{}technology\_\allowbreak{}catalog.\allowbreak{}py} (6 → 20 rows from the P01–P30 and R01–R07 taxonomy), \texttt{fix\_\allowbreak{}maritime\_\allowbreak{}technology\_\allowbreak{}costs.\allowbreak{}py} (ID-joined CAPEX, premia, bottom-up rows), \texttt{fix\_\allowbreak{}maritime\_\allowbreak{}kilometer\_\allowbreak{}per\_\allowbreak{}kwh\_\allowbreak{}and\_\allowbreak{}co2\_\allowbreak{}factor.\allowbreak{}py} (MRV-calibrated efficiency and CO2, IMO factors), lifetimes.
@@ -486,7 +500,7 @@ Observed fleet, activity and fuel data fix the 2025 state through two sector pip
 \subsection*{5.3 Pathway price integration}
 \addcontentsline{toc}{subsection}{5.3 Pathway price integration}
 
-Prices enter as one value per pathway and milestone year (2030, 2035, 2040, 2045). The live inputs were traced column by column back to \texttt{forecasts\_\allowbreak{}df.\allowbreak{}csv}; the table gives the mapping as it stands now, including columns (tax-inclusive and blend prices) that were added to the forecast files after the first extraction.
+Prices enter as one value per pathway and milestone year (2030, 2035, 2040, 2045). All fuel prices exclude the carbon price, which the model adds separately as carbon price $\times$ emission factor $\times$ energy. This avoids counting carbon twice. The table shows the prices as they stand in the inputs.
 
 {\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{>{\raggedright\arraybackslash}p{0.151\linewidth}>{\raggedright\arraybackslash}p{0.151\linewidth}>{\raggedright\arraybackslash}p{0.151\linewidth}>{\raggedright\arraybackslash}p{0.151\linewidth}>{\raggedright\arraybackslash}p{0.151\linewidth}>{\raggedright\arraybackslash}p{0.151\linewidth}}
@@ -494,22 +508,22 @@ Prices enter as one value per pathway and milestone year (2030, 2035, 2040, 2045
 \textbf{Model price variable (carrier)} & \textbf{Sector} & \textbf{Source column in P1/P2} & \textbf{Aggregation over the year} & \textbf{Example, AktuellePolitiken 2030, EUR/MWh} & \textbf{Status} \tabularnewline
 \midrule
 \endhead
-primary, \texttt{kerosene} & Aviation & \texttt{kerosene\_\allowbreak{}mix\_\allowbreak{}DE} & Single value (flat) & 42.17 & [V] \tabularnewline
-primary, \texttt{kerosene}, scoped to drop-in and e-kerosene technologies & Aviation & \texttt{fossil\_\allowbreak{}kerosene\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}MWh} & Single value & 42.16 & [V] value; rationale [N] \tabularnewline
-secondary, \texttt{saf} (HEFA) & Aviation & \texttt{SAF\_\allowbreak{}blended\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}MWh} & Annual mean & 90.56 & [V] value; rationale [N] \tabularnewline
-secondary, \texttt{e\_\allowbreak{}kerosene} (PtL) & Aviation & \texttt{ekerosene\_\allowbreak{}FT\_\allowbreak{}EU} & Single value & 42.15 & [V] \tabularnewline
-primary, \texttt{hydrogen} & Both & \texttt{hydrogen\_\allowbreak{}with\_\allowbreak{}taxes} & Annual mean & 59.48 & [V] value; rationale [N] \tabularnewline
-primary, \texttt{electricity} (hybrid-electric aircraft) & Aviation & \texttt{DA\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}per\_\allowbreak{}MWh} (P2) & Weighted by observed quarter-hour activity & 100.43 & [V] \tabularnewline
-primary, \texttt{marine\_\allowbreak{}diesel} & Maritime & \texttt{marinediesel\_\allowbreak{}mix\_\allowbreak{}DE} & Single value & 65.66 & [V] \tabularnewline
-primary, \texttt{marine\_\allowbreak{}diesel}, scoped to biofuel technologies & Maritime & \texttt{fossil\_\allowbreak{}marinediesel\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}MWh} & Single value & 42.16 & [V] value; rationale [N] \tabularnewline
-secondary, \texttt{biofuel} (FAME) & Maritime & \texttt{marine\_\allowbreak{}blend\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}MWh} & Annual mean & 90.56 & [V] value; rationale [N] \tabularnewline
-tertiary, \texttt{biofuel} & Maritime & \texttt{biofuel\_\allowbreak{}BtL\_\allowbreak{}EU} & Single value & 42.15 & [V] \tabularnewline
-primary, \texttt{lng} / \texttt{methanol} & Maritime & \texttt{lng\_\allowbreak{}mix\_\allowbreak{}DE} / \texttt{methanol\_\allowbreak{}synth\_\allowbreak{}DE} & Single value / annual mean & 24.01 / 89.46 & [V] \tabularnewline
-primary, \texttt{electricity} (battery ship) & Maritime & \texttt{DE\_\allowbreak{}DA\_\allowbreak{}price\_\allowbreak{}with\_\allowbreak{}taxes} & Annual mean & 24.20 & [V] value; rationale [N] \tabularnewline
-secondary, \texttt{electricity} (hybrid assist) & Maritime & \texttt{DA\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}per\_\allowbreak{}MWh} (P2) & Weighted by observed AIS port-time activity & 100.01 & [V] \tabularnewline
-primary, \texttt{ammonia} & Maritime & P4 midpoint, not P1 & Fixed series, all pathways & 151.4 (2030) & [V] \tabularnewline
+primary, \texttt{kerosene} & Aviation & Fossil kerosene without carbon and blending costs; pathway price table & Single value & 42.17 & [V] \tabularnewline
+secondary, \texttt{saf} (HEFA) & Aviation & \texttt{biofuel\_\allowbreak{}BtL\_\allowbreak{}EU} & Single value & 42.15 & [V]; see the note below \tabularnewline
+secondary, \texttt{e\_\allowbreak{}kerosene} (PtL) & Aviation & Pathway price table for e-kerosene & Single value & 130.49 & [V] value \tabularnewline
+primary, \texttt{hydrogen} & Both & Pathway price table for hydrogen & Single value & 57.90 & [V] value \tabularnewline
+primary, \texttt{electricity} (hybrid-electric aircraft) & Aviation & \texttt{DA\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}per\_\allowbreak{}MWh} (P2) plus grid charges & Weighted by observed quarter-hour activity & 100.43 & [V] \tabularnewline
+primary, \texttt{marine\_\allowbreak{}diesel} & Maritime & Fossil marine diesel without carbon and blending costs; pathway price table & Single value & 42.17 & [V] \tabularnewline
+secondary, \texttt{biofuel} & Maritime & Middle of the cost range in \citet{emsa2022} & Fixed, same in all pathways & 76.00 & [A] \tabularnewline
+primary, \texttt{lng} / \texttt{methanol} & Maritime & Pathway price table & Single value & 38.92 / 66.80 & [V] value \tabularnewline
+secondary, \texttt{electricity} (hybrid assist) & Maritime & \texttt{DA\_\allowbreak{}price\_\allowbreak{}EUR\_\allowbreak{}per\_\allowbreak{}MWh} (P2) plus grid charges & Weighted by observed AIS port-time activity & 100.01 & [V] \tabularnewline
+primary, \texttt{ammonia} & Maritime & Pathway price table & Single value & 96.23 & [V] value \tabularnewline
 \bottomrule
 \end{longtable}}
+
+\textbf{Note on the HEFA price.} The bio-based SAF price comes from the Ariadne energy-system results. There, one market value is reported for bio-based and synthetic renewable oil. It lies close to the fossil kerosene price in every pathway (EUR 43--48/MWh in Technologiemix) and below the price of the biomass itself. It is the value of the fuel within the energy-system model, not a production cost. The cost of SAF to airlines is therefore probably underestimated, which favours the drop-in SAF aircraft over the efficient turbofan. The e-kerosene price is separate and much higher (EUR 175--197/MWh in Technologiemix).
+
+\textbf{Decoupling from the electricity market.} Synthetic-fuel and hydrogen prices are fixed inputs. They do not respond to the electricity prices of the coupled power-market model.
 
 For the activity-weighted electricity prices (\texttt{price\_\allowbreak{}signal/\allowbreak{}apply\_\allowbreak{}consumption\_\allowbreak{}weighted\_\allowbreak{}price.\allowbreak{}py}):
 
@@ -517,9 +531,7 @@ For the activity-weighted electricity prices (\texttt{price\_\allowbreak{}signal
 \bar{p}_{c,p,y} = \frac{\sum_k w_k \, p_{c,p,y}(\tau_k)}{\sum_k w_k}
 \]
 
-where \emph{k} indexes the 672 quarter-hours of a week, \emph{p}(τₖ) is the day-ahead price in that slot and \emph{w}ₖ the observed share of activity in it (OpenSky departure times for aviation, GFW port-visit times for maritime). All values are divided by 1,000 to give EUR/kWh. Ammonia: midpoint USD/GJ ÷ 277.78 kWh/GJ ÷ 1.1652 USD/EUR.
-
-An earlier extraction weighted hydrogen and methanol by individual refuelling events (flight departures and voyage arrivals). Those values were later superseded by the annual means in the table; the event-weighted variant is documented in the session record but is not what the current inputs contain [V].
+where \emph{k} indexes the 672 quarter-hours of a week, \emph{p}(τₖ) is the day-ahead price in that slot and \emph{w}ₖ the observed share of activity in it (OpenSky departure times for aviation, GFW port-visit times for maritime). All values are divided by 1,000 to give EUR/kWh.
 
 \subsection*{5.4 Unit conversions used}
 \addcontentsline{toc}{subsection}{5.4 Unit conversions used}
@@ -542,7 +554,7 @@ EUR/MWh → EUR/kWh & ÷ 1,000 \tabularnewline
 \section*{6. Relationship with technology adoption and investment modelling}
 \addcontentsline{toc}{section}{6. Relationship with technology adoption and investment modelling}
 
-The baseline datasets are the initial state of NATM, an agent-based model in which each operator (11 passenger airlines, 3 cargo airlines, 77 shipping companies) decides each year, asset by asset, which technology to invest in when an asset is due for replacement or when demand exceeds fleet capacity. Everything downstream of the inputs below is computed by the model.
+The baseline datasets are the initial state of NATM, an agent-based model in which each operator (11 passenger airlines, 3 cargo airlines, 77 shipping companies) decides each year, asset by asset, which technology to invest in when an asset reaches a review year or the end of its life, or when demand exceeds fleet capacity. Everything downstream of the inputs below is computed by the model.
 
 \subsection*{6.1 Inputs, assumptions and endogenous outputs}
 \addcontentsline{toc}{subsection}{6.1 Inputs, assumptions and endogenous outputs}
@@ -555,9 +567,9 @@ The baseline datasets are the initial state of NATM, an agent-based model in whi
 \endhead
 \textbf{Input data} & Asset list with type, operator, segment, age, seats or payload, observed activity and energy & \texttt{*\_\allowbreak{}fleet\_\allowbreak{}stock.\allowbreak{}csv}, \texttt{aviation\_\allowbreak{}activity\_\allowbreak{}profiles.\allowbreak{}csv} \tabularnewline
 Input data & Technology rows: CAPEX, lifetime, efficiency, emission factors, energy carriers, blend limits, entry year, range, seats/payload & \texttt{*\_\allowbreak{}technology\_\allowbreak{}catalog.\allowbreak{}csv} \tabularnewline
-Input data & Pathway prices, demand, SAF/PtL shares; shared carbon price, subsidies, mandates, availability, market shares, load factors, fares and freight rates & \texttt{*\_\allowbreak{}scenario.\allowbreak{}csv} \tabularnewline
+Input data & Pathway fuel prices, carbon prices, demand and SAF/PtL shares; shared legal fuel requirements, subsidies, availability, market shares, load factors, fares and freight rates & \texttt{*\_\allowbreak{}scenario.\allowbreak{}csv} \tabularnewline
 Input data & Belief-set probabilities over the six pathways & \texttt{ambiguity\_\allowbreak{}probabilities.\allowbreak{}csv} \tabularnewline
-\textbf{Model assumptions} & Replacement at end of technical life; early replacement only for conventional assets within a policy-driven window and after a minimum holding period & \texttt{fleet.\allowbreak{}py}, \texttt{scorer.\allowbreak{}py} \tabularnewline
+\textbf{Model assumptions} & Replacement at the end of technical life; earlier replacement only at a review, every 10 years after commissioning or the last investment & \texttt{fleet.\allowbreak{}py}, \texttt{scorer.\allowbreak{}py} \tabularnewline
 Model assumptions & Existing assets fly at most their observed distance (utilisation ≤ 1); new assets added only to close a capacity gap & agent classes, \texttt{scorer.\allowbreak{}py::\_\allowbreak{}add\_\allowbreak{}growth\_\allowbreak{}assets} \tabularnewline
 Model assumptions & Decision criterion = NPV under the pathway probabilities and the case's risk attitude & \texttt{ambiguity\_\allowbreak{}aware\_\allowbreak{}utility.\allowbreak{}py} \tabularnewline
 Model assumptions & New assets copy their segment's template route profile; renewal never changes route or hub & \texttt{fleet.\allowbreak{}py::apply\_\allowbreak{}technology} \tabularnewline
@@ -571,21 +583,25 @@ Endogenous outputs & Electricity, hydrogen and PtL demand by airport or port, 15
 \subsection*{6.2 How the baseline enters the decision}
 \addcontentsline{toc}{subsection}{6.2 How the baseline enters the decision}
 
-\textbf{Replacement opportunities.} For asset \emph{i} with age \emph{a}ᵢ and technology lifetime \emph{L}: first replacement year = 2025 + (\emph{L} − \emph{a}ᵢ); after a switch, year + \emph{L}. Lifetimes are 25 years (passenger aircraft, all vessels) and 33 years (freighters). Because of observed ages, 52 passenger aircraft, 4 freighters and 50 vessels are due at or near the start.
+\textbf{Replacement opportunities.} For asset \emph{i} with age \emph{a}ᵢ and technology lifetime \emph{L}: first replacement year = 2025 + (\emph{L} − \emph{a}ᵢ); after a switch, year + \emph{L}. Lifetimes are 25 years (passenger aircraft, all vessels) and 33 years (freighters). 31 passenger aircraft, 2 freighters and 45 vessels have reached that age by 2025 (whole years).
+
+\textbf{Review years.} Before the end of its life, an asset is reviewed only every 10 years, counted from commissioning or from the last investment. An aircraft built in 2003 is thus reviewed in 2033, unless its life ends first. At a review the operator compares keeping the asset with every eligible new one. End of life and announced investments take priority over this rule. The year 2025 only sets the starting fleet; the first decisions fall in 2026. In that year 70 of 474 passenger aircraft, 5 of 74 freighters and 47 of 131 ships are replaced (AN--Mix).
+
+The 10-year period reflects how long first owners typically keep an asset. Research on almost 4,000 ships finds an average time to first sale of about ten years \citep{spinnaker2015}, and first owners keep ships longer than later owners \citep{stott2014}; almost half of the ships built between 1987 and 2007 had not been sold by 2015 \citep{henderson2019}. Lessors aim to sell aircraft within the first third of a 25-year life \citep{airlease2026}, and initial leases run for about 6 to 14 years depending on aircraft size \citep{avitas2019} [A].
 
 \textbf{Candidate set.} A technology is eligible if it serves the asset's segment and stage length, has reached its service-entry year, and is not switched off by a pathway availability flag (Section 3.4 and 4.6 list entry years).
 
 \textbf{Net present value} per candidate and pathway \emph{p} (\texttt{scorer.\allowbreak{}py::calc\_\allowbreak{}payback\_\allowbreak{}year}):
 
 \[
-\mathrm{NPV}_{j,p} = -C_j + \sum_{t=1}^{L_j} \frac{R_{t} - \big(c^{E}_{p,t} E_{j,t} + \pi_{t} \max(0, Q^{CO_2}_{j,t} - A_{t})\big) - M_{j,t} - \delta_j C_j}{(1+r_j)^t} + \frac{V_j}{(1+r_j)^{L_j}}
+\mathrm{NPV}_{j,p} = -C_j + \sum_{t=1}^{L_j} \frac{R_{t} - \big(c^{E}_{p,t} E_{j,t} + \pi_{t} \max(0, Q^{CO_2}_{j,t} - A_{t})\big) - M_{j,t}}{(1+r_j)^t} + \frac{V_j}{(1+r_j)^{L_j}}
 \]
 
-\emph{C} = CAPEX; \emph{R} = revenue (seats or payload × load factor × distance × fare or freight rate); \emph{c}ᴱ\emph{E} = energy cost from pathway prices and the mandated primary/secondary split; π = carbon price; \emph{A} = free ETS allocation; \emph{M} = maintenance and fixed operating shares; δ = depreciation share; \emph{V} = residual value; \emph{r} = technology discount rate (0.07–0.09 in the aviation catalog).
+\emph{C} = CAPEX; \emph{R} = revenue (seats or payload × load factor × distance × fare or freight rate); \emph{c}ᴱ\emph{E} = energy cost from pathway prices and the mandated primary/secondary split; π = carbon price; \emph{A} = free ETS allocation; \emph{M} = maintenance and fixed operating shares; \emph{V} = residual value, which is zero because every asset is fully written down over its life; \emph{r} = discount rate, 7\% for all technologies. A clean-fuel subsidy lowers the price of clean fuels only: SAF, e-kerosene, biofuel, renewable hydrogen, ammonia and electricity. Fossil fuel receives none, whatever the technology that burns it.
 
 \textbf{Risk and ambiguity.} Each candidate is scored under all six pathways, with outcome probabilities \emph{q} from the belief-set matrix. Risk-neutral cases use the expected NPV under one pinned belief set; the two risk-averse cases use the worst case over probability bounds spanned by all six belief sets, either the worst-case expected NPV (\texttt{worst\_\allowbreak{}case\_\allowbreak{}expected\_\allowbreak{}utility}) or the worst-case expected shortfall (\texttt{worst\_\allowbreak{}case\_\allowbreak{}expected\_\allowbreak{}shortfall}). Each case then realises one pathway (\texttt{realized\_\allowbreak{}scenario\_\allowbreak{}id}) for prices and demand.
 
-\textbf{Energy carriers.} Each technology row names a primary and, where relevant, secondary carrier (e.g. kerosene + HEFA-SAF, kerosene + PtL, marine diesel + FAME, LNG + diesel pilot, hydrogen, electricity); energy use per asset is the observed distance × utilisation ÷ the row's efficiency, split by the mandated blend share.
+\textbf{Energy carriers.} Each technology row names a primary and, where relevant, secondary carrier (e.g. kerosene + HEFA-SAF, kerosene + PtL, LNG + marine diesel, hydrogen, electricity); energy use per asset is the observed distance × utilisation ÷ the row's efficiency, split by the blend share. SAF and biofuel required by law are added on top (Sections 3.7 and 4.6).
 
 \subsection*{6.3 Relationship with the earlier published work}
 \addcontentsline{toc}{subsection}{6.3 Relationship with the earlier published work}
@@ -610,7 +626,7 @@ Countries and corridors & Original Germany/France/Ireland setup & France and Ire
 \section*{7. Integration with the six Ariadne transition pathways}
 \addcontentsline{toc}{section}{7. Integration with the six Ariadne transition pathways}
 
-All six pathways start from the identical 2025 fleet, activity, technology catalog and demand anchor; they diverge only through energy-carrier prices, passenger-aviation and shipping demand, and aviation SAF/PtL blend shares [V]. Carbon prices, subsidies, mandates for shipping, availability flags, market shares, fares and cargo-aviation demand are shared across pathways.
+All six pathways start from the identical 2025 fleet, activity, technology catalog and demand anchor; they diverge only through energy-carrier prices, carbon prices, passenger-aviation and shipping demand, and aviation SAF/PtL blend shares [V]. The legal minimum fuel shares, subsidies, availability flags, market shares, fares and cargo-aviation demand are shared across pathways.
 
 \subsection*{7.1 Naming and case structure}
 \addcontentsline{toc}{subsection}{7.1 Naming and case structure}
@@ -644,35 +660,36 @@ The six pathways are the scenarios of the Ariadne scenario report \citep{luderer
 \midrule
 \endhead
 Fuel and electricity prices & Varies & Varies & Varies & P1/P2 per pathway and milestone (Section 5.3) [V] \tabularnewline
-Transport demand & Varies & Shared & Varies & P3 index on the 2025 anchor (7.3) [V]; cargo aviation [N] \tabularnewline
-SAF and PtL blend shares (\texttt{saf\_\allowbreak{}mandate}) & Varies & Varies & — & Present per pathway; derivation not recorded [N] \tabularnewline
-Carbon price, EUR/t CO2 & 35 (2025), 105 (2030), 180 (2035–2050) & same & 28, 78, 152 (\texttt{carbon\_\allowbreak{}tax}) & Shared [A; origin N] \tabularnewline
-Clean-fuel subsidy, adoption mandate & 8\% → 22\%; 3\% → 28\% & shared & biofuel mandate 2\% → 23\% & Shared [A; origin N] \tabularnewline
-Ammonia price & — & — & 176.4 (2025), 151.4 (2030), 144.6 (2035–2050) EUR/MWh & Shared, P4 [V] \tabularnewline
-Market shares, load factors, fares, freight rates, availability & Shared & Shared & Shared & Market shares = operator share of 2025 segment seat-km (passenger, verified) or vessel count (maritime, verified); cargo [N] \tabularnewline
+Transport demand & Varies & Shared & Varies & P3 index on the 2025 anchor (7.3) [V]; cargo aviation: same assumed growth in all pathways [A] \tabularnewline
+SAF and PtL blend shares (\texttt{saf\_\allowbreak{}mandate}) & Varies & Varies & — & Per pathway, but never below the legal minimum (Section 3.7); derivation of the pathway values not recorded [N] \tabularnewline
+Carbon price, EUR/t CO2 & AktuellePolitiken: 91 (2030), 60 (2035), 13 (2040), 16 (2045); other five: 143–178, 467–508, 517–563, 341–414 & same & same & P1, per pathway [V] \tabularnewline
+Clean-fuel subsidy (share of the fuel price) & 8\% → 22\% & shared & 4\% → 14\% & Shared; clean fuels only [A; origin N] \tabularnewline
+Legal fuel requirements & ReFuelEU Aviation & ReFuelEU Aviation & FuelEU Maritime & Shared (Sections 3.7 and 4.6) [V] \tabularnewline
+Ammonia price & — & — & Varies & Pathway price table [V] \tabularnewline
+Market shares, load factors, fares, freight rates, availability & Shared & Shared & Shared & Market shares = operator share of 2025 fleet capacity per segment (Section 2.4) [V] \tabularnewline
 \bottomrule
 \end{longtable}}
 
 \subsection*{7.3 Demand by pathway}
 \addcontentsline{toc}{subsection}{7.3 Demand by pathway}
 
-Passenger aviation combines the domestic and international P3 trajectories with each segment's observed domestic share δₛ (short 0.11303, medium 0.011604, long 0.001344):
+The P3 trajectories come from the energy-system model REMIND-EU v1.1, the only model in the Ariadne data file that reports aviation and shipping activity [V]. Their absolute values describe transport demand for Germany as a whole, not for the fleets modelled here, so only their relative changes are used. This assumes that demand for these fleets develops at the same rate as demand for Germany as a whole [A]. Passenger aviation combines the domestic and international P3 trajectories with each segment's observed domestic share δₛ (short 0.11303, medium 0.011604, long 0.001344):
 
 \[
 P_{s,p,t} = P_{s,2025} \left[ \delta_s \frac{\mathrm{Dom}_{p,t}}{\mathrm{Dom}_{p,2025}} + (1-\delta_s) \frac{\mathrm{Int}_{p,t}}{\mathrm{Int}_{p,2025}} \right]
 \]
 
-Example, FokusH2, short segment, 2035: 29.77 × [0.113 × (4.163/7.395) + 0.887 × (169.51/201.85)] = 24.07 billion seat-km (−19.2\%).
+Example, FokusH2, short segment, 2035: 26.97 × [0.113 × (4.163/7.395) + 0.887 × (169.51/201.85)] = 21.80 billion pkm (−19.1\%).
 
-Maritime scales the 2025 capacity anchor by the international-shipping index, with the regional/deepsea split fixed at 16.21/83.79\%:
+Maritime scales the 2025 anchor, which equals what the observed fleet carries at its recorded distance and load factor, by the international-shipping index. Deep-sea ships provide 93\% of it:
 
 \[
 Q_{g,p,t} = Q_{g,2025} \, \frac{S_{p,t}}{S_{p,2025}}
 \]
 
-Example, FokusH2, regional, 2050: 64.32 × (772.85/1147.75) = 43.31 billion tkm (−32.7\%).
+Example, FokusH2, regional, 2050: 44.76 × (772.85/1147.75) = 30.14 billion tkm (−32.7\%). Demand never exceeds the capacity of the 2025 fleet, so the number of ships stays at 131 in every case.
 
-The two sectors fill years between milestones differently [V]. Maritime interpolates linearly between all six milestones to 2050. Passenger aviation holds 2025 for 2026–2029, 2030 for 2031–2034, and the 2035 value for all of 2035–2050, so the 2040–2050 P3 values (e.g. FokusH2 international 149.2 → 145.1 bn pkm) are not used. Cargo-aviation demand is identical in all pathways and grows +14\% to 2030 and +30\% to 2035, then stays flat [N]. The Ariadne demand data \citep{luderer2025} does provide per-pathway values for every milestone year for both passenger and cargo aviation, so both gaps come from how the inputs were built, not from missing data (Section 8, item 2).
+Passenger aviation and shipping use all six milestones to 2050 and are interpolated linearly for the years in between, so demand differs by pathway in every year after 2025 [V]. Cargo-aviation demand is different: the Ariadne data contain no air-freight activity, only passenger aviation, shipping, road, rail and inland navigation \citep{luderer2025}. Air-cargo demand is therefore the same in all pathways. We assume that it grows by 14\% to 2030 and 31\% to 2035 relative to 2025 (about 2.7\% per year), interpolated linearly, and stays at that level afterwards [A] (Section 8, items 2 and 17). The passenger and cargo series are written by \texttt{build\_\allowbreak{}aviation\_\allowbreak{}demand.\allowbreak{}py} from the stored Ariadne table (\texttt{data/\allowbreak{}raw/\allowbreak{}ariadne/\allowbreak{}}).
 
 \begin{figure}[htbp]
 \centering
@@ -685,8 +702,6 @@ The two sectors fill years between milestones differently [V]. Maritime interpol
   legend style={font=\scriptsize, draw=none, legend columns=3, /tikz/every even column/.append style={column sep=6pt}}]
 \nextgroupplot[title={International aviation (pkm)}]
 \addplot[gray, dashed, thin, mark=none, forget plot] coordinates {(2025,100) (2050,100)};
-\addplot[gray, dotted, thin, mark=none, forget plot] coordinates {(2035,20) (2035,120)};
-\node[font=\tiny, anchor=north west, gray] at (axis cs:2035.5,119) {input held flat};
 \addplot[c1] coordinates {(2025,100.0) (2030,97.7) (2035,97.2) (2040,95.8) (2045,96.7) (2050,96.5)};
 \addplot[c2] coordinates {(2025,100.0) (2030,93.8) (2035,85.1) (2040,76.7) (2045,74.0) (2050,77.8)};
 \addplot[c3] coordinates {(2025,100.0) (2030,95.4) (2035,84.0) (2040,73.9) (2045,70.5) (2050,71.9)};
@@ -695,8 +710,6 @@ The two sectors fill years between milestones differently [V]. Maritime interpol
 \addplot[c6] coordinates {(2025,100.0) (2030,94.2) (2035,80.8) (2040,70.5) (2045,64.0) (2050,62.7)};
 \nextgroupplot[title={Domestic aviation (pkm)}, legend to name=demleg]
 \addplot[gray, dashed, thin, mark=none, forget plot] coordinates {(2025,100) (2050,100)};
-\addplot[gray, dotted, thin, mark=none, forget plot] coordinates {(2035,20) (2035,120)};
-\node[font=\tiny, anchor=north west, gray] at (axis cs:2035.5,119) {input held flat};
 \addplot[c1] coordinates {(2025,100.0) (2030,106.8) (2035,109.7) (2040,98.5) (2045,90.7) (2050,89.5)};
 \addlegendentry{AktuellePolitiken}
 \addplot[c2] coordinates {(2025,100.0) (2030,85.8) (2035,59.4) (2040,38.1) (2045,31.1) (2050,31.4)};
@@ -720,16 +733,16 @@ The two sectors fill years between milestones differently [V]. Maritime interpol
 \end{groupplot}
 \node at ($(group c2r1.south)+(0,-1.1cm)$) {\pgfplotslegendfromname{demleg}};
 \end{tikzpicture}
-\caption{Ariadne transport-service projections for Germany by pathway, 2025--2050, indexed to 2025 = 100 (P3; \citealp{luderer2025}). The dotted line at 2035 marks where the passenger-aviation model input stops following the projection and is held flat. By 2050 the international-aviation index ranges from 63 (NiedrigeNachfrage) to 97 (AktuellePolitiken), domestic aviation from 24 (FokusH2) to 89, and shipping from 67 (FokusH2) to 97.}
+\caption{Ariadne transport-service projections for Germany by pathway, 2025--2050, indexed to 2025 = 100 (P3; \citealp{luderer2025}). The model follows these paths in every year. By 2050 the international-aviation index ranges from 63 (NiedrigeNachfrage) to 97 (AktuellePolitiken), domestic aviation from 24 (FokusH2) to 89, and shipping from 67 (FokusH2) to 97.}
 \label{fig:demand}
 \end{figure}
 
-The source projections diverge mainly after 2030. By 2050 the international-aviation index ranges from 63 (NiedrigeNachfrage) to 97 (AktuellePolitiken), domestic aviation from 24 (FokusH2) to 89, and shipping from 67 (FokusH2) to 97. The dotted line marks where the passenger model input stops following the projection.
+The source projections diverge mainly after 2030. By 2050 the international-aviation index ranges from 63 (NiedrigeNachfrage) to 97 (AktuellePolitiken), domestic aviation from 24 (FokusH2) to 89, and shipping from 67 (FokusH2) to 97. In every pathway except AktuellePolitiken, passenger aviation falls until 2045; in four of these five it recovers slightly by 2050. The number of aircraft does not shrink with demand: when demand is below fleet capacity, each aircraft flies less.
 
 \subsection*{7.4 Prices by pathway}
 \addcontentsline{toc}{subsection}{7.4 Prices by pathway}
 
-Price milestones are held in blocks: 2025–2034 take 2030, 2035–2039 take 2035, 2040–2044 take 2040, 2045–2050 take 2045 [V]. Kerosene, hydrogen and electricity by pathway are shown in Figure~\ref{fig:prices}.
+Price milestones are held in blocks: 2025–2034 take 2030, 2035–2039 take 2035, 2040–2044 take 2040, 2045–2050 take 2045 [V]. Kerosene, hydrogen and carbon prices are shown in Figure~\ref{fig:prices}.
 
 \begin{figure}[htbp]
 \centering
@@ -740,53 +753,51 @@ Price milestones are held in blocks: 2025–2034 take 2030, 2035–2039 take 203
   tick label style={font=\scriptsize, /pgf/number format/1000 sep={}}, title style={font=\small\bfseries},
   every axis plot/.append style={thick, mark=*, mark size=1.2pt},
   legend style={font=\scriptsize, draw=none, legend columns=3, /tikz/every even column/.append style={column sep=6pt}}]
-\nextgroupplot[title={Kerosene}, ymax=200, ytick={0,50,100,150,200}, ylabel={EUR/MWh}]
+\nextgroupplot[title={Kerosene (EUR/MWh)}, ymax=60, ytick={0,20,40,60}]
 \addplot[c1] coordinates {(2030,42.2) (2035,41.5) (2040,40.6) (2045,40.4)};
-\addplot[c2] coordinates {(2030,85.7) (2035,174.2) (2040,184.1) (2045,144.9)};
-\addplot[c3] coordinates {(2030,86.9) (2035,176.2) (2040,188.1) (2045,139.3)};
-\addplot[c4] coordinates {(2030,86.4) (2035,175.4) (2040,187.6) (2045,147.8)};
-\addplot[c5] coordinates {(2030,89.0) (2035,178.2) (2040,192.8) (2045,152.3)};
-\addplot[c6] coordinates {(2030,79.6) (2035,167.1) (2040,180.5) (2045,132.4)};
-\nextgroupplot[title={Hydrogen}, ymax=125, ytick={0,25,50,75,100,125}, legend to name=prileg]
-\addplot[c1] coordinates {(2030,59.5) (2035,44.7) (2040,44.6) (2045,44.8)};
+\addplot[c2] coordinates {(2030,43.2) (2035,47.4) (2040,47.7) (2045,45.5)};
+\addplot[c3] coordinates {(2030,43.2) (2035,47.5) (2040,47.9) (2045,45.2)};
+\addplot[c4] coordinates {(2030,43.2) (2035,47.5) (2040,47.9) (2045,45.6)};
+\addplot[c5] coordinates {(2030,43.3) (2035,47.6) (2040,48.1) (2045,45.8)};
+\addplot[c6] coordinates {(2030,42.9) (2035,47.0) (2040,47.5) (2045,44.8)};
+\nextgroupplot[title={Hydrogen (EUR/MWh)}, ymax=125, ytick={0,25,50,75,100,125}, legend to name=prileg]
+\addplot[c1] coordinates {(2030,57.9) (2035,41.8) (2040,41.8) (2045,42.0)};
 \addlegendentry{AktuellePolitiken}
-\addplot[c2] coordinates {(2030,88.2) (2035,116.4) (2040,112.9) (2045,98.4)};
+\addplot[c2] coordinates {(2030,85.4) (2035,113.6) (2040,110.1) (2045,95.6)};
 \addlegendentry{FokusStrom}
-\addplot[c3] coordinates {(2030,89.5) (2035,118.3) (2040,115.0) (2045,94.4)};
+\addplot[c3] coordinates {(2030,86.6) (2035,115.5) (2040,112.2) (2045,91.6)};
 \addlegendentry{FokusH2}
-\addplot[c4] coordinates {(2030,88.9) (2035,117.5) (2040,113.5) (2045,99.7)};
+\addplot[c4] coordinates {(2030,86.1) (2035,114.7) (2040,110.7) (2045,96.8)};
 \addlegendentry{Technologiemix}
-\addplot[c5] coordinates {(2030,91.6) (2035,118.3) (2040,114.8) (2045,101.4)};
+\addplot[c5] coordinates {(2030,88.7) (2035,115.5) (2040,112.0) (2045,98.5)};
 \addlegendentry{HoheNachfrage}
-\addplot[c6] coordinates {(2030,82.1) (2035,116.1) (2040,111.2) (2045,94.3)};
+\addplot[c6] coordinates {(2030,79.2) (2035,113.3) (2040,108.4) (2045,91.4)};
 \addlegendentry{NiedrigeNachfrage}
-\nextgroupplot[title={Electricity (aviation-weighted)}, ymax=100, ytick={0,25,50,75,100}]
-\addplot[c1] coordinates {(2030,10.7) (2035,5.8) (2040,16.2) (2045,14.7)};
-\addplot[c2] coordinates {(2030,43.9) (2035,36.2) (2040,41.5) (2045,36.6)};
-\addplot[c3] coordinates {(2030,43.2) (2035,100.0) (2040,100.0) (2045,23.2)};
-\node[c3, font=\tiny\bfseries, anchor=south] at (axis cs:2035,100) {$\uparrow$390.0};
-\node[c3, font=\tiny\bfseries, anchor=south] at (axis cs:2040,100) {$\uparrow$767.9};
-\addplot[c4] coordinates {(2030,44.4) (2035,45.1) (2040,29.4) (2045,32.0)};
-\addplot[c5] coordinates {(2030,43.2) (2035,38.8) (2040,38.4) (2045,25.5)};
-\addplot[c6] coordinates {(2030,44.3) (2035,31.6) (2040,27.0) (2045,29.9)};
+\nextgroupplot[title={Carbon price (EUR/t)}, ymax=600, ytick={0,150,300,450,600}]
+\addplot[c1] coordinates {(2030,91.4) (2035,60.1) (2040,13.0) (2045,16.4)};
+\addplot[c2] coordinates {(2030,165.5) (2035,493.3) (2040,530.7) (2045,393.0)};
+\addplot[c3] coordinates {(2030,169.7) (2035,500.6) (2040,545.4) (2045,366.2)};
+\addplot[c4] coordinates {(2030,167.8) (2035,497.5) (2040,543.5) (2045,397.7)};
+\addplot[c5] coordinates {(2030,177.6) (2035,508.1) (2040,562.8) (2045,414.2)};
+\addplot[c6] coordinates {(2030,142.8) (2035,466.9) (2040,517.4) (2045,340.6)};
 \end{groupplot}
 \node at ($(group c2r1.south)+(0,-1.1cm)$) {\pgfplotslegendfromname{prileg}};
 \end{tikzpicture}
-\caption{Energy-carrier prices in the live model inputs by pathway at the milestone years (EUR/MWh; source file \texttt{data/\allowbreak input/\allowbreak baseline-passenger-transition/\allowbreak aviation\_scenario.csv}). Each value holds for its five-year block. Electricity values above the axis are printed (FokusH2: 390.0 in 2035 and 767.9 in 2040). Kerosene costs about twice the AktuellePolitiken level in 2030 and about 4.6 times it in 2040.}
+\caption{Kerosene and hydrogen prices, both without the carbon price, and the carbon price by pathway at the milestone years (model inputs). Each value holds for its five-year block. The five ambitious pathways differ little from each other; current policies stand apart, mainly through the carbon price.}
 \label{fig:prices}
 \end{figure}
 
-AktuellePolitiken keeps fossil kerosene near 40–42 EUR/MWh throughout, while the five decarbonisation pathways roughly double it by 2030 and quadruple it by 2040, as scarcity and blending costs enter the oil-product price in the energy-system model.
+Without the carbon price, fossil kerosene costs 40--48 EUR/MWh in every pathway. What separates the pathways is the carbon price. It reaches 467--508 EUR/t in 2035 in the five ambitious pathways and falls to 13--16 EUR/t from 2040 under AktuellePolitiken. Hydrogen moves the other way: it costs 91--116 EUR/MWh from 2035 in the ambitious pathways, but only about 42 EUR/MWh under AktuellePolitiken. Delivered electricity costs 100--178 EUR/MWh in the ambitious pathways and 76--100 EUR/MWh under AktuellePolitiken; no operator chooses a technology that uses it directly.
 
 \subsection*{7.5 Use for 2030–2050 assessments}
 \addcontentsline{toc}{subsection}{7.5 Use for 2030–2050 assessments}
 
-The simulation runs annually from 2025 to 2050. Milestone years 2030, 2035, 2040 and 2045 carry pathway-specific prices taken directly from the energy-system results; 2050 repeats 2045 prices. Results for any year are therefore traceable to one milestone block of prices, one demand trajectory and the fleet state the model has built up to that year. Pathway-specific electricity, hydrogen and PtL demand per airport and port is exported per case at 15-minute resolution (Section 3.7) for return to the energy-system or market assessment; which case's output is passed onward is decided outside NATM [N].
+The simulation runs annually from 2025 to 2050. Milestone years 2030, 2035, 2040 and 2045 carry pathway-specific prices taken directly from the energy-system results; 2050 repeats 2045 prices. Results for any year are therefore traceable to one milestone block of prices, one demand trajectory and the fleet state the model has built up to that year. Pathway-specific electricity, hydrogen and PtL demand per airport and port is exported per case at 15-minute resolution (Section 3.8) for return to the energy-system or market assessment; which case's output is passed onward is decided outside NATM [N].
 
 \section*{8. Limitations, open gaps and items that cannot be reconstructed}
 \addcontentsline{toc}{section}{8. Limitations, open gaps and items that cannot be reconstructed}
 
-Nineteen items need either a disclosure in the paper or a fix before submission. Items 1–7 can change results; items 8–13 are disclosure-level simplifications; items 14–19 are provenance gaps that need the original download or author record.
+Twenty items need either a disclosure in the paper or a fix before submission. Items 1–7, 17 and 20 can change results; items 8–13 are disclosure-level simplifications; items 14–16, 18 and 19 are provenance gaps that need the original download or author record.
 
 {\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{longtable}{>{\raggedright\arraybackslash}p{0.028\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}>{\raggedright\arraybackslash}p{0.223\linewidth}}
@@ -795,24 +806,25 @@ Nineteen items need either a disclosure in the paper or a fix before submission.
 \midrule
 \endhead
 1 & 119 passenger aircraft have haul segment \emph{medium} but technology \texttt{kerosene\_\allowbreak{}short} & Demand and replacement candidates are drawn from a different segment than the aircraft's current technology & [V] & Re-assign \texttt{current\_\allowbreak{}technology} from the haul segment, or document the rule \tabularnewline
-2 & Passenger demand holds the 2035 value for 2035–2050 and cargo demand is shared across pathways, although the Ariadne data has per-pathway, per-year values for both; maritime interpolates all milestones & Pathway differences in aviation demand are lost: passenger after 2035, cargo in every year & [V] & Build passenger and cargo aviation demand from the Ariadne pathway values for every milestone year, interpolated as for maritime \tabularnewline
-3 & Passenger demand anchor is seat-km (no load factor) & Demand equals 2025 capacity, so growth assets appear only if demand rises above observed capacity & [A] & State explicitly; consider a load-factor adjustment \tabularnewline
-4 & Electricity price spikes in FokusH2: 390 (2035) and 768 EUR/MWh (2040), aviation-weighted & Electric options look prohibitive in those blocks & [V] & Check the source series for scarcity hours \tabularnewline
-5 & \texttt{efficient\_\allowbreak{}turbofan} gets 20\% lower CO2 and non-CO2 factors but the same efficiency as kerosene & Its fuel saving reduces carbon cost but not energy cost & [V] & Move the 20\% into \texttt{kilometer\_\allowbreak{}per\_\allowbreak{}kwh} and restore kerosene emission factors \tabularnewline
-6 & SAF/PtL shares (\texttt{saf\_\allowbreak{}mandate}) fall to 0 from 2035 in AktuellePolitiken & Current-policy case loses blending after 2035 & [N] & Confirm against the pathway source \tabularnewline
-7 & Ammonia price fixed after 2035 although the source table gives 2040–2050 midpoints (44.5, 42.3, 40.0 USD/GJ) & Ammonia slightly too expensive after 2035 & [V] & Extend the series \tabularnewline
-8 & Methanol and ammonia are not converted into upstream electricity or hydrogen demand & Power-to-X demand for shipping is understated & [V] & Add conversion efficiencies \tabularnewline
+2 & Cargo-aviation demand is the same in all pathways and constant after 2035, because the Ariadne data contain no air-freight activity & Air-cargo results do not reflect pathway differences in demand & [V] & Disclose (Section 7.3) \tabularnewline
+3 & Load factors are constant from 2025 to 2050 and equal for all operators & The 2025 fleet meets demand exactly; aircraft are added only when demand rises above what the fleet can carry, not through higher occupancy & [A] & Disclose \tabularnewline
+4 & HEFA SAF price equals the renewable-oil value of the energy-system model and lies close to fossil kerosene & SAF costs, and thus the cost of decarbonising aviation, are probably underestimated; the drop-in SAF aircraft gains against the efficient turbofan & [V] & Disclose (Section 5.3) \tabularnewline
+5 & \texttt{efficient\_\allowbreak{}turbofan}: 20\% lower fuel use and 8\% higher CAPEX are targets of an engine programme & Its share in passenger fleets depends on both values & [A] & Disclose \tabularnewline
+6 & SAF and biofuel required by law are applied to each aircraft and ship, whereas the laws allow averaging across fuel deliveries or pools of ships & Cost is spread evenly over operators; no asset can over-comply for another & [A] & Disclose \tabularnewline
+7 & Voluntary use of biofuel in ships beyond the law is not modelled & Ship emissions may be overestimated if carbon prices are high & [A] & Disclose \tabularnewline
+8 & Methanol and ammonia are not converted into upstream electricity or hydrogen demand & None in the present results: neither fuel is chosen & [V] & Disclose \tabularnewline
 9 & 91 of 131 vessels default to Hamburg as main hub & Spatial port attribution only; totals unaffected & [A] & Disclose \tabularnewline
 10 & Observation windows (Aug 2025–Aug 2026 flights; 2024 voyages; MRV 2021–2025) assigned to 2025 without scaling & Baseline year is a composite & [A] & Disclose \tabularnewline
-11 & 50 vessels, 52 passenger aircraft and 4 freighters are at or beyond lifetime in 2025 & Large immediate replacement wave & [V] & Disclose; test sensitivity to lifetime \tabularnewline
+11 & 45 vessels, 31 passenger aircraft and 2 freighters are at or beyond their lifetime in 2025 & Replacement wave in 2026, largest for ships & [V] & Disclose \tabularnewline
 12 & Exclusions: DH8D and D328 types (incl. 9 Private Wings aircraft), \textasciitilde{}31 unresolved registrations; cargo fleet 74 vs Eurostat 119 & Fleet slightly below official counts & [V] & Disclose with the operator-level reconciliation \tabularnewline
-13 & Cost proxies and estimates: Boeing types priced at Airbus equivalents; list and market values mixed; general cargo and heavy load ships on the tanker cost curve; hybrid-electric aircraft (EUR 38 M), efficient turbofan (+8\%), rotor-sail counts and PTI motor sizes are estimates & CAPEX uncertainty, largest for new technologies & [A] & Sensitivity analysis on CAPEX \tabularnewline
-14 & Ariadne source of P1, P3 and the SAF shares: report, model and data version & Citability & [N] & Add citation and version \tabularnewline
+13 & Cost proxies and estimates: Boeing types priced at Airbus equivalents; list and market values mixed; general cargo and heavy load ships on the tanker cost curve; hybrid-electric aircraft (EUR 38 M), efficient turbofan (+8\%), rotor-sail counts and PTI motor sizes are estimates & CAPEX uncertainty, largest for new technologies & [A] & Disclose \tabularnewline
+14 & Ariadne source of P1 and the SAF shares: report, model and data version. For P3 the model is known (REMIND-EU v1.1; versions 15174592 and 19630730 of the data file hold the same values) & Citability & [N] & Add citation and version \tabularnewline
 15 & Eurostat dataset code, BSH edition, \emph{Verkehr in Zahlen} edition, OpenAP version, download dates & Reproducibility & [N] & Record from original downloads \tabularnewline
 16 & Origin of the ammonia cost table (P4) and the belief-set probabilities (P5) & Citability & [N] & Add sources \tabularnewline
-17 & Cargo-aviation demand trajectory and its 2025 values; cargo market shares & Cannot be re-derived & [N] & Recover the derivation or rebuild from the fleet anchor \tabularnewline
-18 & Rationale for using \texttt{SAF\_\allowbreak{}blended\_\allowbreak{}price}, \texttt{marine\_\allowbreak{}blend\_\allowbreak{}price}, \texttt{fossil\_\allowbreak{}*\_\allowbreak{}price} and tax-inclusive hydrogen and battery-electricity prices & Method description & [N] & Document the choice \tabularnewline
+17 & Growth of cargo-aviation demand (14\% to 2030, 31\% to 2035, then constant) is assumed; the 2025 level is rebuilt from the fleet & Size of the freighter fleet and air-cargo energy use depend on it & [A] & Disclose \tabularnewline
+18 & Derivation of the carbon-free pathway price tables for LNG, methanol, ammonia, hydrogen and e-kerosene & Method description & [N] & Document the source tables \tabularnewline
 19 & Whether the earlier publication's inputs equal the pre-existing placeholder data; Planespotters age reference date & Comparison with earlier work & [N] & Check against the published paper \tabularnewline
+20 & Aviation demand follows one model. In REMIND-EU, fuel use for international aviation falls by 36\% between 2025 and 2045 in Technologiemix; in the other three models of the same data file it stays about constant (Aladin, PyPSA-DE: +2\%) or rises (REMod: +41\%) & Aviation energy and electricity demand would be higher with the other models & [V] & Disclose \tabularnewline
 \bottomrule
 \end{longtable}}
 
@@ -846,7 +858,7 @@ M11, M12 & Maritime cost research tables and installed-power references (EMSA co
 P1, P2 & Pathway energy-system results (forecasts\_df.csv) and day-ahead price series, 24 pathway-years & Supplied model output; producing model [N] \tabularnewline
 P4 & Ammonia supply-cost table & Supplied; publisher [N] \tabularnewline
 P5 & Belief-set probability matrix (ambiguity\_probabilities.csv) & Supplied \tabularnewline
-P6 & SAF/PtL blend shares, cargo-aviation demand, operator market shares & data/input/, commits 9b1f135 and dcb6b4d \tabularnewline
+P6 & SAF/PtL blend shares, operator market shares & data/input/, commits 9b1f135 and dcb6b4d \tabularnewline
 — & Aviation and maritime research logs; build and fix scripts in data/archive/ & Project record \tabularnewline
 \bottomrule
 \end{longtable}}

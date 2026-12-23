@@ -1,0 +1,15 @@
+location,sector,hub_code,icao_or_unlocode,lat,lon,country,name
+Frankfurt Am Main (EDDF),cargo,EDDF,EDDF,50.03262,8.53463,DE,Frankfurt Am Main
+Leipzig-Halle (EDDP),cargo,EDDP,EDDP,51.43124,12.21583,DE,Leipzig-Halle
+Bremerhaven,maritime,BREMERHAVEN,,53.57525,8.5358,DE,Bremerhaven
+Brunsbuttel,maritime,BRUNSBUTTEL,,53.8932,9.1055,DE,Brunsbuttel
+Hamburg,maritime,HAMBURG,,53.63195,9.7355,DE,Hamburg
+Duesseldorf (EDDL),passenger,EDDL,EDDL,51.27961,6.75199,DE,Duesseldorf
+Frankfurt Am Main (EDDF),passenger,EDDF,EDDF,50.03262,8.53463,DE,Frankfurt Am Main
+Frankfurt Hahn (EDFH),passenger,EDFH,EDFH,49.93139,7.24688,DE,Frankfurt Hahn
+Hannover (EDDV),passenger,EDDV,EDDV,52.45482,9.67702,DE,Hannover
+Leipzig-Halle (EDDP),passenger,EDDP,EDDP,51.43124,12.21583,DE,Leipzig-Halle
+Muenchen Franz-Josef Strauss (EDDM),passenger,EDDM,EDDM,48.36276,11.76755,DE,Muenchen Franz-Josef Strauss
+Palma De Mallorca (LEPA),passenger,LEPA,LEPA,39.5471,2.71082,ES,Palma De Mallorca
+Schiphol (EHAM),passenger,EHAM,EHAM,52.31662,4.7463,NL,Schiphol
+Stuttgart (EDDS),passenger,EDDS,EDDS,48.68574,9.20012,DE,Stuttgart

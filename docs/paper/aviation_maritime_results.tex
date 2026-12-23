@@ -25,144 +25,135 @@
 
 \section{Transport technology choices under uncertainty}
 
-Across the eight behavioural cases, 11 passenger airlines and three
-air-cargo operators fly a German-registered fleet of 474 passenger
-aircraft and 74 freighters, and 77 shipping companies operate 131
-cargo vessels. Each operator makes annual investment decisions for its
-own assets from 2025 to 2050. The annual figures show each asset's
-active technology after that year's decision. A same-technology
-reinvestment resets the asset age and leaves the technology unchanged.
+This section reports the fleets from 2030 to 2050. The model covers 11 passenger
+airlines, three air-cargo operators and 77 shipping companies. The passenger fleet
+stays at 474 aircraft and the ship fleet at 131 vessels, because demand never exceeds
+what these fleets can carry. The freighter fleet grows with demand, from 87 aircraft in
+2030 to 97--99 in 2035 and 99--101 in 2050.
 
-Unlike the plant-level industrial decisions, transport choices are
-\emph{replacement-driven}: an airframe or hull is converted only when
-it reaches its scheduled end of life. No aircraft converts in 2025
-(the alternative-technology share is $0$ in every case), and the fleet
-transitions as incumbents retire. The service life is a single value
-per sector---25 years for passenger aircraft and vessels, 33 years for
-freighters---so the timing of the transition is set by the age
-distribution of the starting fleet rather than by any option to move
-early. This is the central structural difference from the industrial
-sectors, and it drives the contrast between the two transport sectors
-below.
+An operator decides on an asset when its life ends, or at a review every ten
+years, counted from commissioning or from the last investment. The service life is
+25 years for passenger aircraft and vessels and 33 years for freighters. An asset
+can therefore be replaced early, but only at a review. Decisions taken before 2030
+shape the fleet with which the period begins.
 
 \subsection{How to read the annual figures}
 
-Each asset carries a fixed reference weight---seat or payload capacity
-for aircraft, reconstructed annual transport work for vessels. The
-figures report the \emph{fleet-count share}: the allocation of assets
-across the active technologies each year, analogous to a capacity
-share. Pathway-specific adoption is assessed for 2030, 2035, 2040 and
-2045; the 2030 values cover 2025--2034 and each later value its
-assessment year and the following four years. The six ambiguity-neutral
-assessment pathways are weighted equally; the two risk-averse cases,
-worst-case mean and worst-case expected shortfall (ES), apply their own
-robust criteria over the same six pathways. Each behavioural case is
-shown under its own realised world.
+The figures report the share of assets that use each technology after that year's
+decisions. \emph{Conventional} means the standard kerosene aircraft or
+marine-diesel ship; every other technology counts as \emph{alternative}. The
+distinction concerns the asset, not the fuel. Efficient turbofans and LNG ships
+still burn fossil fuel, and conventional assets also burn the sustainable aviation
+fuel (SAF) or biofuel that European law requires. Fuel use is reported in the
+section on energy demand.
 
-\subsection{Aviation converges on a single alternative airframe}
+Each of the six ambiguity-neutral (AN) cases is shown under the pathway on which
+its belief is centred. The two ambiguity-averse cases, worst-case mean and
+worst-case expected shortfall (ES), are shown under current policies, the same
+world as AN--ExPol.
 
-As passenger aircraft retire they are replaced almost exclusively by
-the drop-in alternative airframe. The alternative share rises from $0$
-in 2025 to about $0.49$ in 2030, $0.93$ in 2040 and $1.00$ by 2050,
-and the trajectory is near-identical across all eight behavioural
-cases; AN--ExPol lags marginally (0.47 in 2030, 0.83 in 2040) but still
-reaches full conversion by 2050. Hydrogen aircraft remain a $1$--$2\%$
-niche, appearing only in the hydrogen-leaning and worst-case cases, and
-hybrid-electric and efficient-turbofan airframes are never selected at
-scale. The passenger airframe decision is therefore remarkably
-insensitive to the operator's beliefs about the future: every case
-converges on the same technology.
+\subsection{Passenger aviation: SAF aircraft, with efficient turbofans as the second choice}
 
-Air cargo converts more slowly and leaves more room for hydrogen. The
-alternative share reaches about $0.61$ in 2030, $0.74$ in 2040 and
-$0.81$--$0.97$ by 2050, with hydrogen freighters reaching $13$--$15\%$
-of the fleet---an order of magnitude more than in passenger
-aviation---because the 33-year freighter life and longer stage lengths
-improve hydrogen's payback. AN--ExPol again lags, ending at $0.81$
-against $0.95$--$0.97$ elsewhere.
-Figure~\ref{results_41a_alternative_share.pdf} shows the alternative share
-over time and Figure~\ref{results_41b_fleet_composition_2050.pdf} the 2050
-airframe/propulsion technology composition for all three sectors.
+In 2030 the fleet is the same in all cases: 133 of the 474 aircraft ($28\%$) are SAF
+aircraft, that is, conventional airframes certified for a high SAF blend. The
+alternative share rises to about $42\%$ in 2035 and $58$--$61\%$ in 2040. By 2050 every
+kerosene aircraft has been replaced in all cases.
 
-\subsection{Maritime makes an early, static technology shift}
+From 2035 efficient turbofans are available for short- and medium-haul flights, and
+the cases begin to differ. In 2050 SAF aircraft make up $77$--$97\%$ of the fleet and
+efficient turbofans $3$--$23\%$ (Table~\ref{tab:fleet2050}). Turbofans are most common
+under AN--ExPol. No hydrogen, hybrid-electric or separate e-kerosene aircraft is chosen
+in any case.
 
-The maritime fleet behaves in almost the opposite way. The alternative
-share jumps from $0.05$ in 2025 to about $0.47$ by 2030 and then stays
-flat through 2050. The composition is stable at roughly $52\%$ marine
-diesel, $23\%$ LNG-fuelled and $25\%$ hybrid (battery-assisted) vessels,
-and it is near-identical across all eight behavioural cases---the shares
-differ by at most one percentage point between cases and years. The lone
-exception is a single deep-sea vessel that runs methanol for about a decade
-from the mid-2030s before reverting; no ammonia, hydrogen or wind-assist
-vessel is ever selected.
+\begin{table}[ht]
+\centering
+\caption{Number of aircraft and vessels by technology in 2050. No kerosene passenger
+aircraft is left in any case.}
+\label{tab:fleet2050}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Passenger aviation} & \multicolumn{3}{c}{Air cargo} & \multicolumn{3}{c}{Maritime cargo}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Case & SAF & Turbofan & SAF & H$_2$ & Kerosene & LNG & H$_2$ & Diesel\\
+\midrule
+AN--Mix & 452 & 22 & 61 & 10 & 29 & 17 & 16 & 98\\
+AN--Elec & 444 & 30 & 61 & 10 & 29 & 16 & 16 & 99\\
+AN--H$_2$ & 454 & 20 & 59 & 10 & 31 & 15 & 16 & 100\\
+AN--LowDem & 455 & 19 & 59 & 10 & 31 & 15 & 16 & 100\\
+AN--HighDem & 425 & 49 & 58 & 14 & 29 & 16 & 16 & 99\\
+AN--ExPol & 365 & 109 & 65 & 3 & 31 & 12 & 18 & 101\\
+Worst-case mean & 452 & 22 & 58 & 14 & 29 & 16 & 16 & 99\\
+Worst-case ES & 462 & 12 & 58 & 14 & 29 & 20 & 15 & 96\\
+\bottomrule
+\end{tabular}
+\end{table}
 
-Two facts explain this. First, the starting vessel fleet is old---mean
-age about 22 years against a 25-year life---so almost the whole fleet
-reaches replacement by 2030, producing a single early transition rather
-than a gradual one. Second, at that replacement the LNG and hybrid
-vessels beat the marine-diesel vessel only modestly, while the
-genuinely low-carbon vessel technologies (ammonia and hydrogen, and---bar
-the single deep-sea vessel noted above---methanol) lose on cost in
-essentially every pathway and are effectively never chosen. Once the fleet has
-turned over there is no further technology change, because nothing on
-the menu improves on the incumbent.
+\subsection{Air cargo: a slow conversion limited by young freighters}
 
-\subsection{Timing is set by fleet age, not by an option to move early}
+In 2030, $44\%$ of the freighters use an alternative technology. Every aircraft
+added to meet growing demand is an alternative one, and the share reaches $51$--$52\%$ in
+2035. It then rises slowly, to $59$--$61\%$ in 2045 and $69$--$71\%$ in 2050. The reason
+is age. The 29--31 kerosene freighters left in 2050 have a life of 33 years and do not
+reach its end before 2050.
 
-The two transport sectors bracket the industrial pattern from either
-side. The industrial plants all invest in 2025, ahead of their
-prescribed project dates, because early discretionary replacement is
-available and attractive. Aviation does the reverse: its fleet is young
-(mean age about 11 years), nothing converts in 2025, and the transition
-unfolds gradually over a quarter-century of scheduled replacements,
-reaching full airframe conversion only by 2050. Maritime sits at the
-other extreme: its fleet is already near end of life, so it converts in
-one early wave by 2030 and then holds. In all three cases the timing is
-a consequence of the asset-age distribution and the service life, not
-of a separate decision to move early or late.
-Figure~\ref{results_41c_fleet_composition.pdf} makes the contrast
-visible: the passenger and freighter fleets shift gradually across the
-horizon, whereas the maritime fleet converts in a single step by 2026
-and then holds.
+SAF freighters are the main choice. Hydrogen freighters take $10$--$14\%$ of the
+fleet in 2050 in seven cases, but only $3\%$ under AN--ExPol, where SAF freighters
+take their place.
 
-\subsection{What changes in total transport activity}
+\subsection{Maritime cargo: most ships stay on diesel}
 
-Technology diffusion plays out against the exogenous demand
-trajectories. Passenger-aviation and maritime transport work are
-broadly flat over the horizon, whereas air-cargo transport work grows
-by about $14\%$ to 2030 and $31\%$ to 2035 before levelling off. The
-demand paths are identical across the six assessment pathways for air
-cargo and vary only modestly for passenger aviation, so the differences
-between behavioural cases above are driven by the technology decisions
-rather than by the activity they serve
-(Figure~\ref{scenario_demand_projections.pdf}).
+Marine diesel remains the main ship technology in every case. The alternative share
+is $15$--$21\%$ in 2030 and peaks at $28$--$32\%$ in the 2040s. By 2050 it falls back to
+$23$--$27\%$, because eight LNG ships that were already in service before the first
+decisions are replaced by diesel ships at the end of their life, seven of them in
+2048--2050.
 
-\subsection{Operator-level investment evidence}
+Two alternatives are chosen. LNG ships are bought for deep-sea and regional service,
+and hydrogen ships only for regional service, from 2032. In 2050 the fleet
+has 12--20 LNG ships and 15--18 hydrogen ships, against 96--101 diesel ships. No
+ammonia, methanol, battery, hybrid or wind-assisted ship is chosen. The diesel ships
+nevertheless become cleaner: the FuelEU Maritime limits oblige ships of 5,000 gross
+tonnes and above to blend rising amounts of biofuel.
 
-The technology choice is economically decisive but behaviourally
-uniform. Across 8{,}308 passenger replacement decisions the selected
-technology beats its runner-up in probability-weighted NPV by a median
-of $25.8$ million euros (10th--90th percentile $5.7$--$73.4$). The
-drop-in alternative airframe dominates the conventional airframe in
-\emph{every} pathway---for a Lufthansa long-haul aircraft, $0.265$
-against $0.239$ billion euros in the Mix pathway and $0.434$ against
-$0.433$ even under current policies---so the choice is robust to the
-operator's beliefs. What it is \emph{not} robust to is timing: because
-early replacement is unattractive while the incumbent retains residual
-life, conversion waits for the scheduled replacement year, which is why
-no aircraft moves in 2025 despite the favourable economics, and the
-technology chosen at each early replacement is the same in every case.
+\subsection{Timing follows fleet age and the ten-year reviews}
 
-Hydrogen is the only airframe choice that genuinely depends on the
-case, and only in air cargo, where the longer asset life and stage
-lengths improve its payback. Worst-case ES selects marginally more
-hydrogen than worst-case mean in passenger aviation ($2\%$ versus $1\%$
-at 2040), but by 2050 the two robust criteria are indistinguishable:
-they select identical technologies at every passenger and freighter
-asset and differ at a single vessel. This contrasts sharply with the
-industrial sectors, where worst-case mean and worst-case ES diverge at
-three clinker sites; in transport the robust frontier is flat enough
-that the choice of robustness criterion barely matters.
+In passenger aviation, replacement is spread over the whole period. Under AN--Mix, 64
+of the 474 aircraft are replaced in 2031--2035, 86 in 2036--2040, 101 in 2041--2045 and
+90 in 2046--2050, after 133 up to 2030. Of all these replacements, 126 are made early, at
+a review; 91 of them give up five years of remaining life and 35 give up fifteen. Early
+replacement ranges from 102 aircraft under AN--ExPol to 163 under worst-case ES. In air
+cargo it is rare: 0--11 freighters, almost all three years before the end of life.
+
+In shipping, much of the renewal takes place before 2030, because a third of the ships
+had already passed their 25-year life. Most of them are replaced by new diesel ships,
+which then stay in service for up to 25 years. In the AN--Mix case only 33 of the 143
+ship investments up to 2050 move a ship from diesel to another technology, most of them
+before 2036. This is why the alternative share of ships changes so little after 2035.
+
+Figure~\ref{results_41c_fleet_composition.pdf} shows these patterns for the AN--Mix
+case, and Figure~\ref{results_41a_alternative_share.pdf} compares the alternative
+share across all cases.
+
+\subsection{Transport activity}
+
+Demand is an input to the model (Figure~\ref{scenario_demand_projections.pdf}).
+Between 2030 and 2050 passenger demand falls by $17$--$34\%$ in the ambitious pathways
+and by about $2\%$ under current policies. In most ambitious pathways it is lowest in
+2045 and recovers slightly afterwards. Shipping demand falls by $18$--$28\%$ in the
+ambitious pathways and stays almost constant under current policies. Air-cargo demand
+follows our own assumption, because Ariadne reports no air freight: it grows by $14\%$
+between 2030 and 2035 and is constant afterwards, in all pathways. When demand falls, the number of aircraft and ships does not shrink; each of them travels a
+shorter distance.
+
+\subsection{How clear the investment decisions are}
+
+Under AN--Mix, the chosen option beats the next-best one by a median of
+EUR~2.3~million per passenger aircraft (10th--90th percentile 0.6--30.5),
+EUR~5.0~million per freighter (2.3--43.0) and EUR~2.7~million per ship (0.5--15.3),
+measured as probability-weighted net present value (NPV) at the points where the firm
+moves to an alternative. Many decisions are thus close, which is why beliefs can
+change them. The next section shows how.
 
 \clearpage
 \section{Annual technology figures}
@@ -170,31 +161,30 @@ that the choice of robustness criterion barely matters.
 \begin{figure}[!htp]
   \centering
   \transfigure[.30\textheight]{results_41a_alternative_share.pdf}
-  \caption{Fleet share operating an alternative (non-fossil) technology,
-    2025--2050, for passenger aviation, air cargo and maritime cargo across
-    the eight behavioural cases.}
+  \caption{Share of the fleet that uses an alternative technology (any technology
+    other than a conventional kerosene aircraft or marine-diesel ship), 2030--2050,
+    for the eight behavioural cases.}
   \label{results_41a_alternative_share.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure{results_41b_fleet_composition_2050.pdf}
-  \caption{Fleet composition by airframe/propulsion technology in 2050 (share
-    of aircraft/vessels) for all eight behavioural cases. The alternative
-    airframe dominates aviation, hydrogen takes a larger share in air cargo,
-    and maritime settles on a diesel/LNG/hybrid mix.}
+  \caption{Fleet composition by technology in 2050 for the eight behavioural cases.
+    SAF aircraft dominate aviation, with efficient turbofans second in passenger
+    aviation and hydrogen second in air cargo. Most ships run on marine diesel,
+    with LNG and hydrogen as alternatives.}
   \label{results_41b_fleet_composition_2050.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure[.30\textheight]{results_41c_fleet_composition.pdf}
-  \caption{Fleet technology composition over time (share of aircraft/vessels)
-    for the representative AN--Mix case; the composition is near-identical
-    across the eight behavioural cases. The passenger and freighter fleets
-    convert gradually as aircraft retire, whereas the maritime fleet shifts
-    once, by 2026, to a diesel/LNG/hybrid mix and then holds. Hydrogen takes a
-    visible share only in air cargo.}
+  \caption{Fleet composition over time in the AN--Mix case. Passenger aircraft are
+    replaced throughout the period. Air cargo adds alternative freighters while demand
+    grows and then waits for young kerosene freighters to age. In shipping, the
+    alternative share rises until the early 2040s and falls when the first LNG ships
+    retire.}
   \label{results_41c_fleet_composition.pdf}
 \end{figure}
 
@@ -202,14 +192,13 @@ that the choice of robustness criterion barely matters.
   \centering
   \begin{subfigure}{\linewidth}
     \transfigure{scenario_demand_projections.pdf}
-    \caption{Passenger-aviation demand by pathway.}
+    \caption{Passenger demand by haul (short, medium and long) and pathway.}
   \end{subfigure}\par\medskip
   \begin{subfigure}{\linewidth}
     \transfigure{scenario_cargo_demand_projections.pdf}
-    \caption{Air-cargo demand (common across pathways).}
+    \caption{Freight demand: air cargo (the same in all pathways), deep-sea and regional shipping.}
   \end{subfigure}
-  \caption{Exogenous transport-activity trajectories by Ariadne pathway,
-    against which the technology diffusion above plays out.}
+  \caption{Transport activity by Ariadne pathway, used as an input to the model.}
   \label{scenario_demand_projections.pdf}
 \end{figure}
 

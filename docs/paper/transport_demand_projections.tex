@@ -1,0 +1,259 @@
+% Section text for the paper (no preamble; needs booktabs and amsmath).
+% Baseline tables and absolute demand match the model inputs of 23 December 2026.
+\subsubsection{Transport demand projections}
+\label{sec:transport_demand_projections}
+
+Future transport demand is estimated by combining empirically
+constructed fleet activity baselines for 2025 with scenario-specific
+transport demand trajectories from the Ariadne pathways, as projected
+by the energy-system model REMIND. Rather than
+directly adopting the absolute national transport demand projections
+from Ariadne, their relative changes over time are used to scale the
+baseline transport activity represented in the fleet model. This
+approach preserves the characteristics and system boundaries of the
+underlying fleet inventory while accounting for the divergent
+transport demand developments across the Ariadne pathways. It assumes
+that demand for the modelled fleets develops at the same rate as
+transport demand in Germany as a whole.
+
+\paragraph{Passenger aviation}
+
+The baseline passenger aviation activity is derived from the aircraft
+inventory and observed flight activity for 2025. The available
+seat-kilometres (ASK) of each aircraft are multiplied by the average
+occupancy of its cabin classes, which gives the baseline demand in
+passenger-kilometres. The aircraft fleet is differentiated
+into short-, medium-, and long-haul operating segments. For each
+segment, the proportion of flight distance associated with domestic
+and international operations is determined from the underlying
+flight activity data.
+
+Table~\ref{tab:aviation_demand_baseline} presents the baseline
+transport activity and the corresponding domestic and international
+distance shares.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Baseline passenger aviation activity and geographical
+    distribution of flight distance in 2025.}
+    \label{tab:aviation_demand_baseline}
+    \small
+    \begin{tabular}{lrrrr}
+        \toprule
+        Operating & Baseline ASK & Baseline demand & Domestic & International \\
+        segment & [$10^9$ seat-km] & [$10^9$ passenger-km] & [\%] & [\%] \\
+        \midrule
+        Short-haul  & 32.89 & 26.97 & 11.30 & 88.70 \\
+        Medium-haul & 37.18 & 30.39 &  1.16 & 98.84 \\
+        Long-haul   & 94.83 & 75.23 &  0.13 & 99.87 \\
+        \midrule
+        Total       & 164.90 & 132.59 & -- & -- \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Since the Ariadne pathways distinguish between domestic and
+international aviation demand, segment-specific growth trajectories
+are constructed by weighting their respective relative changes
+according to the geographical composition of flight activity in the
+baseline year. Accordingly, the projected transport activity of
+operating segment $h$ under pathway $s$ in year $t$ is expressed as
+
+\begin{equation}
+    D^{\mathrm{avi}}_{h,s,t}
+    =
+    D^{\mathrm{avi}}_{h,2025}
+    \left[
+        w_h
+        \frac{A^{\mathrm{dom}}_{s,t}}
+             {A^{\mathrm{dom}}_{s,2025}}
+        +
+        (1-w_h)
+        \frac{A^{\mathrm{int}}_{s,t}}
+             {A^{\mathrm{int}}_{s,2025}}
+    \right],
+    \label{eq:aviation_demand_scaling}
+\end{equation}
+
+where $D^{\mathrm{avi}}_{h,2025}$ denotes the baseline
+passenger-kilometres of operating segment $h$, $w_h$ represents its
+domestic flight distance share, and
+$A^{\mathrm{dom}}_{s,t}$ and $A^{\mathrm{int}}_{s,t}$ denote
+the domestic and international aviation demand projections in
+Ariadne pathway $s$ for year $t$, respectively.
+
+This formulation accounts for the heterogeneous exposure of the
+individual operating segments to domestic and international demand
+developments. Consequently, short-, medium-, and long-haul aviation
+activity may evolve differently even within the same Ariadne pathway.
+The domestic and international distance shares are held constant at
+their baseline values over the modelling horizon.
+
+
+\paragraph{Maritime freight transport}
+
+Maritime freight transport is differentiated into regional and
+deep-sea shipping segments. The baseline transport activity is the
+deadweight of each ship multiplied by its recorded annual distance and
+an average load factor of 0.74. For 2025 it amounts to 609.61 billion
+tonne-kilometres, of which approximately 7.3\% is attributable to
+regional shipping and 92.7\% to deep-sea shipping.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Baseline maritime freight transport activity in 2025.
+    Differences in the last digit are due to rounding.}
+    \label{tab:maritime_demand_baseline}
+    \small
+    \begin{tabular}{lrr}
+        \toprule
+        Operating segment & Transport activity & Share \\
+                          & [$10^9$ tonne-km] & [\%] \\
+        \midrule
+        Regional shipping & 44.76  & 7.34 \\
+        Deep-sea shipping & 564.86 & 92.66 \\
+        \midrule
+        Total             & 609.61 & 100.00 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Future maritime freight transport activity is projected using the
+relative development of international maritime transport demand
+in the respective Ariadne pathways. The projected transport activity
+is determined as
+
+\begin{equation}
+    D^{\mathrm{ship}}_{h,s,t}
+    =
+    D^{\mathrm{ship}}_{h,2025}
+    \frac{A^{\mathrm{ship}}_{s,t}}
+         {A^{\mathrm{ship}}_{s,2025}},
+    \label{eq:maritime_demand_scaling}
+\end{equation}
+
+where $D^{\mathrm{ship}}_{h,2025}$ represents the baseline
+freight transport activity of maritime operating segment $h$,
+and $A^{\mathrm{ship}}_{s,t}$ denotes the international maritime
+transport demand in Ariadne pathway $s$ for year $t$.
+
+In the absence of segment-specific demand trajectories, the same
+relative growth factor is applied to both regional and deep-sea
+shipping. Consequently, the segments retain their respective
+baseline shares of total maritime transport activity, while their
+absolute transport activity varies across pathways and years.
+
+
+\paragraph{Interpolation of transport demand}
+
+To obtain annual transport demand projections between the discrete
+milestone years provided by Ariadne, linear interpolation is applied.
+For a year $t$ located between two consecutive milestone years
+$t_i$ and $t_{i+1}$, the interpolated demand is given by
+
+\begin{equation}
+    D_{h,s,t}
+    =
+    D_{h,s,t_i}
+    +
+    \frac{t-t_i}{t_{i+1}-t_i}
+    \left(
+        D_{h,s,t_{i+1}}-D_{h,s,t_i}
+    \right).
+    \label{eq:transport_demand_interpolation}
+\end{equation}
+
+The resulting annual demand trajectories serve as exogenous
+inputs to the fleet renewal model, determining the evolution of
+required transport activity across the six Ariadne pathways
+over the modelling horizon.
+
+
+\paragraph{Air freight transport}
+
+Unlike passenger aviation and maritime freight transport, air
+freight transport is represented using a common demand growth
+trajectory across all six pathways, because the Ariadne data contain
+no air freight activity. We assume that air freight demand grows by
+14\% until 2030 and by 31\% until 2035 relative to 2025, which is about
+2.7\% per year, and stays constant afterwards. Values between these
+years are interpolated linearly. The baseline activity in 2025, derived from
+payload, recorded distance and an average load factor of 0.69, is
+5.79 billion tonne-kilometres. Future transport activity
+is obtained by scaling the corresponding baseline activity
+according to
+
+\begin{equation}
+    D^{\mathrm{cargo}}_{h,s,t}
+    =
+    D^{\mathrm{cargo}}_{h,2025}
+    \gamma^{\mathrm{cargo}}_t,
+    \label{eq:air_cargo_demand_scaling}
+\end{equation}
+
+where $\gamma^{\mathrm{cargo}}_t$ denotes the annual air freight
+demand multiplier, normalised to unity in 2025.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Assumed development of air freight transport demand
+    relative to 2025.}
+    \label{tab:air_cargo_demand_growth}
+    \small
+    \begin{tabular}{lrr}
+        \toprule
+        Year & Cumulative growth [\%] & Demand multiplier \\
+        \midrule
+        2025 & 0   & 1.00 \\
+        2030 & 14  & 1.14 \\
+        2035 & 31  & 1.31 \\
+        2040 & 31  & 1.31 \\
+        2045 & 31  & 1.31 \\
+        2050 & 31  & 1.31 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Under this assumption, air freight demand increases until 2035
+and subsequently remains constant throughout the remainder of
+the modelling horizon. Hence, differences in air freight fleet
+development across the Ariadne pathways arise from differences
+in techno-economic and regulatory conditions rather than from
+differences in the assumed transport demand.
+
+
+\paragraph{Resulting transport demand}
+
+Table~\ref{tab:absolute_demand} lists the resulting absolute transport
+demand for the milestone years of the analysis period.
+
+\begin{table}[htbp]
+    \centering
+    \caption{Transport demand by Ariadne pathway, 2030--2050.}
+    \label{tab:absolute_demand}
+    \small
+    \begin{tabular}{lrrrrr}
+        \toprule
+        Pathway & 2030 & 2035 & 2040 & 2045 & 2050 \\
+        \midrule
+        \multicolumn{6}{l}{\emph{Passenger aviation [$10^9$ passenger-km]}} \\
+        Technology mix    & 125.72 & 114.99 & 103.31 &  98.88 & 103.75 \\
+        Electricity focus & 124.15 & 111.99 & 100.36 &  96.65 & 101.52 \\
+        Hydrogen focus    & 126.20 & 110.38 &  96.60 &  91.84 &  93.64 \\
+        Low demand        & 124.99 & 107.04 &  92.86 &  84.19 &  82.31 \\
+        High demand       & 124.74 & 111.08 &  98.73 &  93.91 &  96.09 \\
+        Current policies  & 129.83 & 129.28 & 127.16 & 127.95 & 127.71 \\
+        \midrule
+        \multicolumn{6}{l}{\emph{Maritime freight [$10^9$ tonne-km]}} \\
+        Technology mix    & 564.98 & 514.30 & 458.75 & 437.46 & 461.74 \\
+        Electricity focus & 555.72 & 497.87 & 441.96 & 424.59 & 447.68 \\
+        Hydrogen focus    & 568.25 & 491.46 & 425.17 & 400.49 & 410.49 \\
+        Low demand        & 590.40 & 503.11 & 444.04 & 416.34 & 426.19 \\
+        High demand       & 558.78 & 485.77 & 427.59 & 404.93 & 412.43 \\
+        Current policies  & 584.45 & 583.28 & 577.34 & 585.67 & 588.74 \\
+        \midrule
+        \multicolumn{6}{l}{\emph{Air freight [$10^9$ tonne-km]}} \\
+        All pathways      & 6.62 & 7.58 & 7.58 & 7.58 & 7.58 \\
+        \bottomrule
+    \end{tabular}
+\end{table}

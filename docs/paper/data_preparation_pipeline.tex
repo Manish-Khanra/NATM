@@ -48,7 +48,7 @@ The 2025 baseline is assembled entirely from open and audited data and then comb
 
 \textbf{Derive.} Consecutive GFW port visits are chained into voyage legs; \texttt{searoute} distances (cross-checked against great-circle) are computed over 6{,}213 legs; leg fuel is MRV kg per nautical mile times distance; activity profiles apply nm~$\rightarrow$ km ($\times$1.852) and MWh/nm~$\rightarrow$ kWh conversions, with the main hub taken from AIS port time where available.
 
-\textbf{Calibrate.} The option menu is expanded from 6 to 20 technologies following the vessel taxonomy; CAPEX is ID-joined from the cost tables (with conversion/retrofit premia); efficiency and the CO₂ factor are calibrated to MRV, non-CO₂ factors taken from IMO, and lifetimes set from the vessel evidence.
+\textbf{Calibrate.} The option menu is expanded from 6 to 18 technologies following the vessel taxonomy; biofuel is a fuel that any diesel or LNG ship can use, not a separate ship type; CAPEX is ID-joined from the cost tables (with conversion/retrofit premia) and scaled to vessel size; efficiency and the CO₂ factor are calibrated to MRV, non-CO₂ factors taken from IMO, and lifetimes set from the vessel evidence.
 
 \textbf{Determines:} the 2025 vessel stock and identity, each vessel's activity and energy, and the maritime technology catalog.
 
@@ -60,7 +60,7 @@ The 2025 baseline is assembled entirely from open and audited data and then comb
 \[
 \bar{p}_{c,p,y}=\frac{\sum_k w_k\,p_{c,p,y}(\tau_k)}{\sum_k w_k}.
 \]
-Demand trajectories are the 2025 activity anchor times the pathway's demand index.
+Demand trajectories for passenger aviation and shipping are the 2025 activity anchor times the pathway's demand index, interpolated linearly between the five-year milestones to 2050. Ariadne has no air-freight projection, so air-cargo growth is an assumption of this study (+14\% by 2030, +31\% by 2035, then constant) and is the same in all pathways.
 
 \textbf{Determines:} the scenario prices, demand trajectories and belief probabilities that distinguish the eight cases; the pathways reach the model \emph{only} through these inputs, never through the observed baseline.
 

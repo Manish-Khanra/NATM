@@ -12,7 +12,7 @@ import os
 
 import pandas as pd
 
-from transport_energy import ROOT, paper_style, save
+from transport_energy import FIRST_YEAR, ROOT, paper_style, save
 
 plt = paper_style()
 PATHWAYS = {"technologiemix": ("Technology mix", "#CC79A7"),
@@ -21,7 +21,7 @@ PATHWAYS = {"technologiemix": ("Technology mix", "#CC79A7"),
             "niedrigenachfrage": ("Low demand", "#56B4E9"),
             "hohenachfrage": ("High demand", "#D55E00"),
             "aktuellepolitiken": ("Current policies", "#0072B2")}
-YEARS = [str(y) for y in range(2025, 2051)]
+YEARS = [str(y) for y in range(FIRST_YEAR, 2051)]
 
 
 def inputs(sector, file):
@@ -45,13 +45,13 @@ def panels(items, unit, title, name, ncols, same_scale=False):
         if len(d) != len(PATHWAYS):
             raise ValueError(f"{name}, {label}: {len(d)} pathways found")
         if (d.max() - d.min()).max() <= 1e-9 * d.max().max():
-            ax.plot(range(2025, 2051), d.iloc[0], color="#555555", lw=2, ls="--")
+            ax.plot(range(FIRST_YEAR, 2051), d.iloc[0], color="#555555", lw=2, ls="--")
             ax.text(0.5, 0.06, "same in all pathways", transform=ax.transAxes, ha="center",
                     fontsize=8.5, style="italic", color="#555555")
         else:
             for p, (lab, col) in PATHWAYS.items():
-                ax.plot(range(2025, 2051), d.loc[p], color=col, lw=1.9, label=lab)
-        ax.set_title(label); ax.set_xlabel("Year"); ax.set_xlim(2025, 2050); ax.set_ylim(0, None)
+                ax.plot(range(FIRST_YEAR, 2051), d.loc[p], color=col, lw=1.9, label=lab)
+        ax.set_title(label); ax.set_xlabel("Year"); ax.set_xlim(FIRST_YEAR, 2050); ax.set_xticks(range(FIRST_YEAR, 2051, 5)); ax.set_ylim(0, None)
     for ax in axes.flat[len(items):]:
         ax.set_visible(False)
     for r in axes:
@@ -71,7 +71,7 @@ pax, cargo = inputs("passenger", "aviation_scenario.csv"), inputs("cargo", "avia
 ship = inputs("maritime-cargo", "maritime_scenario.csv")
 
 panels([(f"{s.capitalize()} haul", rows(pax, "passenger_km_demand", segment=s) / 1e9)
-        for s in ("short", "medium", "long")], "Demand (billion seat-km/yr)",
+        for s in ("short", "medium", "long")], "Demand (billion passenger-km/yr)",
        "Passenger-aviation demand by pathway", "scenario_demand_projections", 3)
 panels([("Air cargo", sum(rows(cargo, "freight_tonne_km_demand", segment=s)
                           for s in ("medium", "long")) / 1e9)]

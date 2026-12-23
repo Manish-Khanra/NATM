@@ -11,7 +11,7 @@ conventional assets also burn a rising share of SAF or biofuel.
 """
 import pandas as pd
 
-from transport_energy import CASES, SECTORS, conventional_share, fleet_share, paper_style, save
+from transport_energy import CASES, FIRST_YEAR, SECTORS, conventional_share, fleet_share, paper_style, save
 
 plt = paper_style()
 CASE_COLOR = {"AN–ExPol": "#0072B2", "AN–Elec": "#E69F00", "AN–H₂": "#009E73", "AN–Mix": "#CC79A7",
@@ -42,14 +42,14 @@ def fig_41a():
     fig, axes = plt.subplots(1, 3, figsize=(15.6, 4.3))
     for ax, (name, prefix, sp, stock, conv) in zip(axes, SECTORS):
         for lab, folder in CASES:
-            y = 100.0 - conventional_share(f"{prefix}-{folder}", sp, stock, conv)
+            y = 100.0 - conventional_share(f"{prefix}-{folder}", sp, stock, conv).loc[FIRST_YEAR:]
             ax.plot(y.index, y, lw=1.9, color=CASE_COLOR[lab], label=lab, marker="o", ms=2.5,
                     ls={"Worst-case mean": "--", "Worst-case ES": ":"}.get(lab, "-"))
-        ax.set_title(name); ax.set_xlabel("Year"); ax.set_ylim(-3, 103)
+        ax.set_title(name); ax.set_xlabel("Year"); ax.set_ylim(-3, 103); ax.set_xticks(range(FIRST_YEAR, 2051, 5))
     axes[0].set_ylabel("Alternative technology, share of fleet (%)")
     fig.legend(*axes[0].get_legend_handles_labels(), ncol=8, loc="lower center", frameon=False,
                bbox_to_anchor=(0.5, -0.05), fontsize=9)
-    fig.suptitle("Fleet share of alternative technology, 2025–2050", fontsize=13,
+    fig.suptitle("Fleet share of alternative technology, 2030–2050", fontsize=13,
                  fontweight="bold", y=1.02)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     save(fig, "results_41a_alternative_share")
@@ -82,12 +82,12 @@ def fig_41b():
 def fig_41c():
     fig, axes = plt.subplots(1, 3, figsize=(15.6, 4.4))
     for ax, sector in zip(axes, SECTORS):
-        piv = shares(sector, "technologiemix-risk-neutral")
+        piv = shares(sector, "technologiemix-risk-neutral").loc[FIRST_YEAR:]
         fams = [f for f in FAMILIES[sector[0]] if piv[f[0]].max() > 0]
         ax.stackplot(piv.index, [piv[f] for f, _, _ in fams], colors=[c for _, _, c in fams],
                      labels=[l for _, l, _ in fams], edgecolor="white", linewidth=0.4)
         ax.set_title(sector[0]); ax.set_xlabel("Year")
-        ax.set_xlim(2025, 2050); ax.set_ylim(0, 100); ax.grid(axis="x", visible=False)
+        ax.set_xlim(FIRST_YEAR, 2050); ax.set_xticks(range(FIRST_YEAR, 2051, 5)); ax.set_ylim(0, 100); ax.grid(axis="x", visible=False)
         ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.15), ncol=2, fontsize=8.5, frameon=False)
     axes[0].set_ylabel("Share of fleet (%)")
     fig.suptitle("Fleet technology composition over time (AN–Mix)", fontsize=13,

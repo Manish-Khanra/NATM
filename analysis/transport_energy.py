@@ -22,6 +22,7 @@ ROOT = os.path.dirname(HERE)
 OUT = os.path.join(ROOT, "data", "output")
 PAPER = os.path.join(ROOT, "docs", "paper")
 
+FIRST_YEAR = 2030  # the study analyses 2030-2050; figures start here, CSV exports keep all years
 ETA_DIRECT, ETA_H2, ETA_PTL = 0.95, 0.68, 0.48
 
 AVIATION_CARRIERS = ["Kerosene", "HEFA SAF", "E-kerosene (PtL)", "Hydrogen", "Electricity"]

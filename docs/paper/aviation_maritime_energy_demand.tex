@@ -25,293 +25,142 @@
 
 \section{Sectoral energy demand}
 
-The technology choices of the previous section determine what the fleet
-\emph{burns}, and therefore the energy system it draws on. This section
-reads that demand off the realised fleet. Two numbers frame it. The
-\emph{final} energy the three transport sectors consume stays close to
-flat---about $73$~TWh per year in 2025, peaking near $85$~TWh around 2030
-and settling between $80$ and $90$~TWh in 2050 (depending on the realised
-pathway's activity)---while its fossil share falls from $99\%$ to between
-$27\%$ (high demand) and $48\%$ (current policies), $42\%$ in the
-technology-mix case. But the \emph{electricity} that producing the
-2050 fuel slate requires is new load that barely existed in 2025: between
-about $52$ and $80$~TWh per year across the eight behavioural cases,
-almost all of it to synthesise aviation fuel rather than to charge
-vehicles. The gap between a flat final-energy line and a large new
-electricity line is the central result of this section, and it is a
-consequence of \emph{how} the sectors decarbonise---by substituting
-drop-in synthetic liquids for kerosene---rather than of \emph{how much}
-they fly or ship. Figure~\ref{results_42d_carrier_case_year.pdf}
-summarises the whole section in one picture---the carrier mix for every
-behavioural case at three points in time---and the subsections that follow
-unpack it.
+The three transport sectors use $68$--$71$~TWh of final energy in 2030 and
+$52$--$71$~TWh in 2050. In the ambitious pathways the total falls with transport demand;
+under current policies it stays almost constant. The composition changes in every case:
+the share of fossil fuel falls from about $93\%$ in 2030 to $21$--$33\%$ in 2050. The
+electricity needed to produce the fuels rises from $1.5$--$3$~TWh to $33$--$44$~TWh in
+seven of the eight cases and to $57$~TWh under AN--HighDem. About $98\%$ of the 2050
+value is used to make e-kerosene for aircraft. Both developments are driven mainly by
+European fuel law and by the pathway that is realised, and much less by the firms'
+beliefs. Figure~\ref{results_42d_carrier_case_year.pdf} summarises the results.
 
 \subsection{How to read the energy figures}
 
-All quantities are annual final energy in terawatt-hours (TWh), summed
-over the operator fleet after each year's investment decision. Aviation
-energy is split into fossil kerosene, HEFA (bio-based) drop-in SAF,
-e-kerosene (power-to-liquid, PtL, synthetic kerosene) and liquid
-hydrogen; maritime energy into marine diesel, LNG, methanol, biofuel and
-on-board electricity. The e-kerosene stream is the ReFuelEU Aviation
-Art.~5 synthetic-fuel sub-mandate, which the model applies as a floor on
-every kerosene-burning airframe: it is a fuel blended into the drop-in
-fleet, not a separate airframe, which is why it appears here but not among
-the airframe technologies of the previous section.
+All values are annual final energy in terawatt-hours (TWh). Aviation uses fossil
+kerosene, bio-based sustainable aviation fuel (HEFA SAF), e-kerosene made from
+electricity (power-to-liquid, PtL) and hydrogen. Shipping uses marine diesel, LNG,
+biofuel and hydrogen. No ship uses methanol, ammonia or electricity as its fuel.
 
-``Electricity demand'' throughout is the electricity needed to
-\emph{produce} these carriers, not an on-board quantity. It is obtained by
-dividing each electricity-derived fuel by its production-chain efficiency:
-direct charging at $0.95$, hydrogen by electrolysis at $0.68$, and PtL
-e-kerosene (electrolysis plus Fischer--Tropsch synthesis) at $0.48$. The
-PtL figure is therefore about $2.1$ times the fuel energy it delivers.
-The representative trajectories are shown for the AN--Mix case, which is
-near-identical to the other ambiguity-neutral cases; ranges across all eight
-cases are reported where they matter.
+Two laws set minimum amounts of clean fuel in every pathway. ReFuelEU Aviation
+requires a SAF share that rises from $6\%$ in 2030 to $70\%$ in 2050, with a
+separate quota for e-kerosene of at least $35\%$ in 2050. Where a pathway assumes
+more e-kerosene than the law, its value is used. FuelEU Maritime limits the
+greenhouse-gas intensity of the energy used by ships of 5,000 gross tonnes and
+above; in the model they comply by blending biofuel. Fuels bought to meet the law
+are burned in conventional and alternative assets alike.
 
-\subsection{The carrier transition in one picture}
+Electricity demand is the electricity needed to \emph{produce} the fuels:
+e-kerosene at an efficiency of $0.48$, hydrogen at $0.68$ and direct charging at
+$0.95$. One unit of e-kerosene therefore needs about $2.1$ units of electricity.
 
-Figure~\ref{results_42d_carrier_case_year.pdf} is the section's main
-result: the total transport final energy of all three sectors, broken into
-its nine carriers, for each of the eight behavioural cases (rows) at 2030,
-2040 and 2050 (panels). It is meant to be read in two directions, and each
-direction is a finding in its own right.
+Each case is shown under its own realised world. A difference between cases thus
+combines the effect of the belief with that of the world. AN--ExPol and the two
+ambiguity-averse cases share the current-policies world. The effects are separated
+in Section~\ref{sec:energy-beliefs}.
 
-\emph{Read left to right}---across the panels---and the bars decarbonise.
-In 2030 each case is about $84$--$87$~TWh and still three-quarters fossil:
-kerosene (the long grey block) plus marine diesel and a growing wedge of
-LNG, with only a thin green margin of HEFA SAF and almost no e-kerosene. By
-2040 kerosene has receded to roughly half, HEFA SAF has become the single
-largest alternative carrier, and a blue e-kerosene wedge has opened. By
-2050 the grey has shrunk to about a quarter of each bar while HEFA SAF and
-e-kerosene together make up most of the aviation energy; the blue
-e-kerosene block, negligible in 2030, is now one of the largest segments.
-The bar \emph{lengths} barely change across the three panels---energy is
-conserved---so what the figure shows is almost purely a change of
-\emph{colour}, i.e.\ of carrier, not of quantity.
+\subsection{Passenger aviation}
 
-\emph{Read top to bottom}---down the eight cases within a panel---and very
-little happens. In any given year the carrier mix is nearly identical from
-AN--ExPol to the two worst-case actors; the bars differ by a percentage
-point or two, not by composition. The one visible exception is AN--HighDem,
-whose 2050 bar carries noticeably less residual kerosene and more
-synthetic carrier, because its larger fuel burn pulls more volume through
-the same mandated e-kerosene \emph{share}. This near-invariance is itself a
-result: the operators' beliefs about the future---the whole axis of
-behavioural uncertainty in this study---do not move the energy-carrier
-outcome. The carrier mix is set by the ReFuelEU blending schedule and the
-drop-in cost ranking, both of which are common to every case, so the energy
-system a planner must build for is essentially the same whichever belief
-turns out to be right; only its \emph{scale} (through demand) and its
-\emph{timing} vary. The remaining subsections trace where that mix comes
-from and what electricity it implies.
+Passenger energy use is $43$--$45$~TWh in 2030 and then follows demand. In 2050 it is
+$28$--$35$~TWh in the ambitious pathways, lowest under low demand, and $43$--$44$~TWh
+under current policies. Under AN--Mix, fossil kerosene falls from $40$~TWh in 2030 to
+$7$~TWh in 2050. In that year the fleet also uses $16$~TWh of HEFA SAF and $12$~TWh of
+e-kerosene. SAF has nearly the same energy content per unit of transport as kerosene, so
+the change of fuel does not lower energy use. Efficient turbofans save energy, but they
+are too few to change the total much.
 
-\subsection{Final energy is roughly conserved while its composition inverts}
+The largest difference between pathways is the split between HEFA SAF and e-kerosene.
+In 2045 e-kerosene supplies $15\%$ of jet fuel under current policies and $55\%$ under
+high demand. No case uses hydrogen in passenger aviation.
 
-Figure~\ref{results_42a_energy_by_carrier.pdf} shows the carrier split by
-sector. The striking feature of passenger aviation is how \emph{little}
-its total energy moves: it holds near $45$--$47$~TWh throughout, even as
-kerosene falls from $45$~TWh to $17$~TWh and is replaced, almost
-one-for-one in energy terms, by HEFA SAF ($0\rightarrow13$~TWh) and
-e-kerosene ($0.5\rightarrow16$~TWh). This is the signature of a
-\emph{drop-in} transition: synthetic and bio liquids carry essentially
-the same energy per unit of transport work as the kerosene they displace,
-so decarbonisation here rearranges the carrier mix without shrinking the
-energy envelope. It is the opposite of a direct-electrification
-transition, which would cut final energy roughly threefold at the point
-of use. Hydrogen never exceeds a $1$--$2\%$ sliver.
+\subsection{Air cargo}
 
-Air cargo tells the same substitution story on a rising base: its final
-energy grows from about $12.5$~TWh to $23.4$~TWh, driven mainly by the
-near-doubling of the freighter fleet discussed in the previous section
-rather than by the $31\%$ activity increase alone, and by 2050 it is
-split roughly one-third residual kerosene, one-third HEFA and one-third
-e-kerosene (with a visible hydrogen band).
+Air cargo is the only sector whose energy use grows in every pathway: from $14.6$~TWh in
+2030 to $16.4$~TWh in 2035, after which it stays close to $16.2$~TWh. Demand is the same
+in all pathways, so the totals differ by less than $0.1$~TWh in 2050. The fuel mix varies
+in the same way as in passenger aviation. In 2050 AN--Mix uses $3.6$~TWh of kerosene,
+$6.8$~TWh of HEFA SAF, $5.6$~TWh of e-kerosene and $0.3$~TWh of hydrogen.
 
-Maritime behaves differently again: its final energy \emph{falls}, from
-$15.7$~TWh to $12.7$~TWh ($-19\%$), despite broadly flat activity. The
-decline is an efficiency effect---the early retirement of old marine-diesel
-tonnage for more efficient LNG-fuelled and battery-hybrid vessels lowers
-energy intensity---so maritime is the one sector where fleet renewal
-actually reduces energy demand rather than merely re-labelling it. Marine
-diesel more than halves ($15.6\rightarrow6.9$~TWh); LNG and a small,
-steady on-board-electricity band ($\approx1.6$~TWh) make up the rest.
+\subsection{Maritime cargo}
 
-\subsection{The electricity footprint is indirect and dominated by synthetic kerosene}
+Ship energy use falls from $10.6$--$11.3$~TWh in 2030 to $7.6$--$8.6$~TWh in 2050 in the
+ambitious pathways, mainly because shipping demand falls by $18$--$28\%$. Under
+current policies, demand hardly changes and energy use stays at about $11$~TWh.
 
-Figure~\ref{results_42b_electricity_by_source.pdf} converts the fuel slate
-into the electricity needed to make it. The result is the section's main
-finding: in 2050 the three sectors require about $53$~TWh of electricity
-in the representative case (and up to $80$~TWh in the high-demand case),
-of which roughly $95\%$ is aviation PtL---about $34$~TWh for passenger
-e-kerosene and $17$~TWh for air-cargo e-kerosene in AN--Mix. Hydrogen
-electrolysis ($\approx1$~TWh) and maritime direct charging
-($\approx1.5$--$2.0$~TWh) are marginal by comparison.
+Although most ships still have diesel engines in 2050, they no longer run mainly on
+fossil diesel. Biofuel supplies about half of all ship energy in 2050 in every case,
+for instance $4.3$ of $8.6$~TWh under AN--Mix. Marine diesel supplies $41$--$45\%$,
+LNG $1$--$5\%$ and hydrogen about $4\%$. The FuelEU limit, not the choice of ship,
+brings this biofuel into the fleet.
 
-Two features deserve emphasis. First, the load is \emph{indirect}: it is
-demand for fuel \emph{production}, concentrated at a small number of
-Fischer--Tropsch and electrolysis sites, not distributed charging demand.
-Aviation cannot batteries at scale and maritime electrifies only its
-hybrid fraction, so in these two sectors---unlike road transport---almost
-none of the decarbonisation electricity reaches an asset directly.
-Second, the PtL efficiency penalty magnifies it: the $16.3$~TWh of
-passenger e-kerosene in 2050 requires about $34$~TWh of electricity, so
-every unit of synthetic jet fuel carries roughly a $2.1\times$
-electricity multiplier. The flat final-energy line of the previous
-subsection and this large electricity line are two views of the same
-system: holding final energy constant by substituting synthetic liquids
-is precisely what converts a modest fuel volume into a large upstream
-power demand.
+\subsection{Electricity demand is indirect and comes mainly from e-kerosene}
 
-\subsection{Dispersion across cases and the timing of the ramp}
+Figure~\ref{results_42b_electricity_by_source.pdf} shows the electricity needed to
+produce the fuels. Under AN--Mix it is $1.5$~TWh in 2030, $6$~TWh in 2035, $11$~TWh in
+2040, $30$~TWh in 2045 and $38$~TWh in 2050. Of the 2050 value, $26$~TWh is for
+passenger e-kerosene and $12$~TWh for air-cargo e-kerosene. Hydrogen for freighters
+and ships needs a little less than $1$~TWh. Direct charging needs none, because no
+battery-powered aircraft or ship is chosen.
 
-Figure~\ref{results_42c_electricity_by_case.pdf} shows the 2050 total by
-case. Seven of the eight cases cluster between $52$ and $57$~TWh; the
-high-demand case (AN--HighDem) is the lone outlier at $80$~TWh, scaling up
-with its larger fleet and fuel burn. The two robust (worst-case) actors
-sit squarely inside the ambiguity-neutral range at about $57$~TWh---consistent
-with the previous section's finding that the choice of robustness
-criterion barely moves the fleet, and therefore barely moves its energy.
+This load arises at fuel plants, not at airports or ports. Where it falls depends
+on where the fuel is made; the model does not assume imports, so the values show the
+electricity needed if all of this fuel were produced domestically.
 
-The \emph{timing} of the ramp carries more uncertainty than its 2050
-level. The envelope band in
-Figure~\ref{results_42b_electricity_by_source.pdf} is narrow through
-2040---about $16$--$19$~TWh---and then fans out sharply: in 2045 the
-across-case demand ranges from roughly $26$~TWh to $79$~TWh. The upper
-edge is AN--HighDem, whose synthetic-fuel share rises early and is
-already near its 2050 level by 2045, while the other cases reach the same
-destination only in the final five years. The stepwise shape of the
-trajectory---visible jumps at 2035, 2040 and 2045---reflects the ReFuelEU
-sub-mandate milestones rather than smooth fleet turnover. For an
-energy-system counterpart, the robust planning signal is therefore not a
-single 2050 number but a mid-2040s range that spans a factor of three.
+\subsection{The timing of electricity demand is more uncertain than its 2050 level}
 
-\subsection{How beliefs and ambiguity aversion shape the energy demand}
+Until 2040 the cases are close together, at $11$--$13$~TWh in that year. In 2045 they
+range from $19$ to $56$~TWh, a factor of almost three. AN--HighDem and AN--H$_2$ have by
+then nearly reached their 2050 levels of $57$ and $39$~TWh, whereas the three
+current-policies cases are at $19$--$20$~TWh and more than double in the last five
+years. By 2050 all cases except AN--HighDem lie between $33$ and $44$~TWh
+(Figure~\ref{results_42c_electricity_by_case.pdf}). For planning the power system, the
+main uncertainty is therefore how early the e-kerosene quota rises.
 
-The previous section showed that a firm's pathway probabilities and its
-treatment of adverse outcomes barely change the \emph{fleet} it builds.
-Figure~\ref{results_42e_energy_by_carrier_case_year.pdf}---the energy
-counterpart, with the eight cases resolved by carrier and milestone
-year---shows that they nonetheless change the \emph{energy} it demands,
-and change it a great deal. This is not a contradiction: the firm builds
-the same drop-in SAF fleet in every case, but what that fleet
-\emph{burns}, and how much, is set by the pathway it ends up in, not by
-its technology choice.
+\subsection{Beliefs hardly change energy demand; the realised world does}
+\label{sec:energy-beliefs}
 
-A word on convention, because it differs from the fleet figures. There,
-each case's fleet is a behavioural quantity---the decisions follow from the
-belief and are invariant to the realised world, so a difference between
-cases is purely behavioural. Here, each case is instead read under its
-\emph{own} realised pathway (the diagonal), one energy trajectory per case,
-so a difference between cases mixes the belief with that pathway's activity
-and mandate. The two are easy to separate. Evaluated the way the fleet is
----each case's realised fleet held fixed and averaged over all six worlds at
-equal weight---the \emph{behavioural} spread in the passenger e-kerosene
-share at 2045 collapses from the forty points below to $0.3$~pp, and the
-total to under a terawatt-hour: the energy is as robust to belief as the
-fleet. The large spreads in
-Figure~\ref{results_42e_energy_by_carrier_case_year.pdf} are therefore the
-realised \emph{pathway} speaking---activity and mandate---not the firm's
-risk posture. That is precisely why they are interesting, and why the
-per-case view is the right one for the energy system: the load a planner
-must serve is set by which world materialises, almost regardless of how the
-firm decided.
+We operated the fleet of every case in all six worlds. With the same fleet, the world
+changes 2050 electricity demand from about $33$~TWh (low demand) to about $57$~TWh
+(high demand). In the same world, the choice of case changes it by at most $0.8$~TWh.
+In 2045 the ranges are $19$--$56$~TWh between worlds and at most $0.5$~TWh between
+cases.
 
-Two things vary across the eight cases under this per-case convention, and
-both are pathway effects, not fleet effects. First, the \emph{carrier mix}: the e-kerosene (PtL) share
-of passenger jet energy at 2045 ranges from $15\%$ in the
-current-policies case to $55\%$ in the high-demand case---nearly a
-four-fold spread---because e-kerosene is a ReFuelEU blending floor whose
-realised level is the mandate schedule of the operator's \emph{realised}
-pathway, applied on top of an essentially fixed drop-in fleet. The HEFA
-share, by contrast, is near-constant ($12$--$14$~TWh) across all cases.
-Second, the \emph{total}: passenger final energy ranges from $43$ to
-$51$~TWh across cases, tracking the exogenous activity of each pathway
-(current policies flies most, the decarbonisation pathways least), while
-air-cargo total is nearly identical across cases ($\approx23.4$~TWh)
-because the cargo activity path is common to all pathways---so there the
-cases differ in mix but not in level.
+Total final energy shows the same pattern. In the current-policies world, the three
+cases with different fleets use $69.8$, $70.6$ and $70.7$~TWh in 2050. AN--ExPol uses
+least because it has the most efficient turbofans. In shipping, beliefs change the mix
+slightly but not the total: LNG supplies $0.1$~TWh under AN--ExPol, $0.4$~TWh under
+worst-case mean and $0.6$~TWh under worst-case ES, and replaces marine diesel.
 
-The ambiguity-averse firms are the informative case. Their energy profile
-does not sit in the middle of the ambiguity-neutral range; it coincides with
-the \emph{current-policies} pathway---the longest bars, the most residual
-kerosene, and the lowest e-kerosene share ($\approx15\%$, versus a
-ambiguity-neutral mean near $32\%$). The reason is structural: a worst-case
-criterion evaluates each investment under its least favourable world, and
-the least favourable world for fuel cost and carbon exposure is the
-high-activity, low-mandate current-policies pathway, so the realised
-operation the firm plans against is that world's. Guarding against adverse
-outcomes thus does not merely slow the fleet, as the fleet analysis
-showed; it pins the firm's \emph{planned} energy demand to the most
-fossil-intensive,
-least-synthetic pathway in the set.
+The reason is that much of the clean fuel is required by law. A kerosene aircraft, a
+turbofan and a SAF aircraft all have to use the same share of e-kerosene. The
+firms' choice affects how much HEFA SAF is used beyond the law, but not the
+e-kerosene that determines electricity demand.
 
-Maritime is again the control: its energy is near-identical across all
-eight cases---diesel, LNG and a small on-board-electricity band in every
-panel---bar a single methanol deep-sea vessel that appears from 2036 in
-every case \emph{except} current policies, reverts to LNG by the
-mid-2040s, and persists to 2050 only under worst-case ES. Where the fleet
-does not move, neither does the energy.
+\subsection{Emissions}
 
-The implication for the power system closes the loop with the electricity
-footprint of Figure~\ref{results_42b_electricity_by_source.pdf}. The
-firm's two uncertainties are decoupled: its belief about
-\emph{which technology} barely moves the fleet, but the \emph{realised
-pathway}---activity and mandate---sets the synthetic-fuel volume and hence
-the electrolysis and Fischer--Tropsch load it imposes. A planner reading
-these results should take the carrier mix and the upstream electricity
-demand as a function of the pathway, not of the firm's risk posture; the
-risk posture (ambiguity aversion) matters only in that it anchors the
-firm's planned operation to the low-synthetic, current-policies end of the
-range.
+CO$_2$ emissions of the three sectors fall from $17$--$18$~Mt in 2030 to about
+$5$~Mt ($4.5$--$5.5$) in 2050 in the ambitious pathways and to about $8$~Mt under current
+policies. Two developments add up in the ambitious pathways: cleaner fuel and lower
+transport demand. These values include the remaining emission factors of SAF and
+biofuel.
 
-\subsection{Investigative findings}
+\subsection{Implications}
 
-\paragraph{The electricity demand is policy-driven, not adoption-driven.}
-No operator ever \emph{chooses} a synthetic-kerosene airframe:
-e-kerosene is offered as a candidate technology in every decision and is
-never selected, because HEFA drop-in SAF is cheaper. The entire
-$\approx50$~TWh of aviation PtL load exists only because the ReFuelEU
-Art.~5 sub-mandate forces a rising e-kerosene fraction (about $1.2\%$ in
-2030 rising to $35\%$ in 2050) into fuel the fleet would otherwise meet
-with bio-SAF. Remove the mandate and the PtL electricity collapses to
-near zero while the fleet is unchanged. This also qualifies how synthetic
-kerosene should be assigned to Fischer--Tropsch capacity: the volume to
-route through PtL is the \emph{mandated} e-kerosene share, not the full
-drop-in-SAF volume, the remainder of which is bio-based HEFA and carries
-no electrolysis demand.
+\paragraph{E-kerosene demand follows policy, not aircraft choice.} No operator chooses
+a separate e-kerosene aircraft, because e-kerosene costs far more than HEFA SAF. The
+$15$--$27$~TWh of e-kerosene used in 2050 come from the quota. The volume that fuel
+plants have to supply is therefore set by the quota and by air traffic, and can be
+planned largely independently of which aircraft airlines buy.
 
-\paragraph{The PtL efficiency penalty, not fuel growth, builds the load.}
-Final transport energy rises only about $13\%$ to its 2030 peak and then
-falls back; the electricity line grows from almost nothing to tens of
-terawatt-hours over the same horizon. The driver is the conversion chain,
-not the quantity of flying or shipping: at $0.48$ chain efficiency, PtL
-turns each unit of displaced kerosene into roughly two units of
-electricity. Decarbonising aviation through synthetic liquids is, in
-energy-system terms, an electricity-amplifying strategy.
+\paragraph{Biofuel demand is similar in size to e-kerosene demand.}
+In 2050 the sectors use $13$--$23$~TWh of HEFA SAF and $4$--$5$~TWh of ship biofuel,
+$17$--$28$~TWh together. The model does not limit the supply of sustainable biomass.
+Its HEFA price comes from the Ariadne scenarios and is close to that of fossil
+kerosene, so real costs may be higher.
 
-\paragraph{Direct electrification is marginal in these sectors.}
-Across every case, direct charging and electrolysis together account for
-only a few percent of the transport electricity total; the rest is
-synthetic-fuel production. This is the structural opposite of road
-transport and means that the grid consequence of decarbonising aviation
-and maritime is concentrated upstream, at fuel plants, rather than spread
-across the asset base.
-
-\paragraph{Maritime renewal lowers energy; aviation renewal only relabels it.}
-Because the maritime transition moves to intrinsically more efficient
-propulsion (LNG, battery-hybrid), its final energy falls $19\%$ on flat
-activity. Aviation's drop-in transition keeps energy essentially constant.
-The two sectors thus place very different demands on the energy system for
-the same nominal goal of fleet decarbonisation.
-
-\paragraph{A single methanol vessel is the lone exception to the maritime mix.}
-Exactly one deep-sea vessel adopts methanol, operating it from 2036 to
-the mid-2040s (the $\approx3$~TWh methanol band in the maritime panel of
-Figure~\ref{results_42a_energy_by_carrier.pdf}). It is the only methanol,
-ammonia or hydrogen vessel selected anywhere in the model, and it should
-be noted as a caveat to the previous section's statement that none of
-these low-carbon marine technologies is ever chosen.
+\paragraph{Cleaner ships do not require new engines.}
+The largest change in ship fuel comes from biofuel in diesel engines. This makes the
+result dependent on biofuel supply rather than on new ship technology.
 
 \clearpage
 \section{Sectoral energy-demand figures}
@@ -319,63 +168,46 @@ these low-carbon marine technologies is ever chosen.
 \begin{figure}[!htp]
   \centering
   \transfigure[.34\textheight]{results_42d_carrier_case_year.pdf}
-  \caption{\textbf{Main result.} Transport final energy by carrier (TWh/yr)
-    for all three sectors combined, shown for each of the eight behavioural
-    cases (rows) in 2030, 2040 and 2050 (panels); bar-end numbers are the
-    case totals. Across panels the mix decarbonises (kerosene gives way to
-    HEFA SAF and e-kerosene) at roughly constant total energy; down the
-    cases the mix is near-invariant, so behavioural beliefs change the scale
-    and timing of the carrier transition but not its composition.}
+  \caption{Final energy by carrier (TWh per year) for the three transport sectors
+    together, by case, in 2030, 2040 and 2050. Numbers at the bar ends are totals.
+    Fossil fuel gives way to HEFA SAF, e-kerosene and ship biofuel. The total falls
+    where transport demand falls. AN--ExPol and the two worst-case cases share the
+    current-policies world and have the highest totals.}
   \label{results_42d_carrier_case_year.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure[.46\textheight]{results_42e_energy_by_carrier_case_year.pdf}
-  \caption{Transport final energy demand by carrier, resolved by behavioural
-    case and milestone year: three sectors (rows), four years (columns), and the
-    eight cases as horizontal stacked bars. Unlike the fleet, the energy varies
-    across cases---but as a \emph{pathway} effect, not a fleet effect: the
-    e-kerosene (PtL) share of jet energy at 2045 spans $15\%$ (current policies)
-    to $55\%$ (high demand) via the ReFuelEU mandate, and passenger total energy
-    spans $43$--$51$~TWh via pathway activity, on an essentially fixed drop-in
-    fleet. The two ambiguity-averse cases coincide with the current-policies
-    pathway (longest bars, least e-kerosene). Maritime is near-identical across
-    all cases.}
+  \caption{Final energy by carrier for each sector (rows), case (bars) and year
+    (columns, 2030--2050). The e-kerosene share differs most in 2045. Differences
+    between cases mainly reflect the realised world.}
   \label{results_42e_energy_by_carrier_case_year.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure[.30\textheight]{results_42a_energy_by_carrier.pdf}
-  \caption{Final energy demand by carrier (TWh/yr), 2025--2050, for
-    passenger aviation, air cargo and maritime cargo (representative
-    AN--Mix case; near-identical across the ambiguity-neutral cases). Aviation
-    energy is roughly conserved as HEFA SAF and e-kerosene displace
-    kerosene; maritime energy declines as efficient LNG and hybrid vessels
-    replace marine diesel.}
+  \caption{Final energy by carrier (TWh per year), 2030--2050, for passenger
+    aviation, air cargo and maritime cargo in the AN--Mix case.}
   \label{results_42a_energy_by_carrier.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure[.32\textheight]{results_42b_electricity_by_source.pdf}
-  \caption{Electricity demand to produce transport fuels (TWh/yr) by
-    source. Stacked areas are the AN--Mix case; the shaded band is the
-    min--max across the eight behavioural cases. The load is dominated by
-    aviation PtL (synthetic kerosene) and ramps with the ReFuelEU
-    sub-mandate milestones; the mid-2040s across-case range spans roughly a
-    factor of three.}
+  \caption{Electricity needed to produce transport fuels (TWh per year) by source.
+    Areas show the AN--Mix case; the band shows the lowest and highest of the eight
+    cases. E-kerosene dominates, and the range is widest in the mid-2040s.}
   \label{results_42b_electricity_by_source.pdf}
 \end{figure}
 
 \begin{figure}[!p]
   \centering
   \transfigure[.30\textheight]{results_42c_electricity_by_case.pdf}
-  \caption{Transport electricity demand in 2050 (TWh/yr) by behavioural
-    case and source. Seven cases cluster at $52$--$57$~TWh; the
-    high-demand case is the outlier at $80$~TWh. Aviation PtL dominates in
-    every case; hydrogen and maritime direct charging are marginal.}
+  \caption{Electricity needed to produce transport fuels in 2050 (TWh per year), by
+    case and source. Seven cases lie between $33$ and $44$~TWh; AN--HighDem reaches
+    $57$~TWh.}
   \label{results_42c_electricity_by_case.pdf}
 \end{figure}
 
