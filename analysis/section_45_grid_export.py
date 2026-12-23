@@ -10,15 +10,17 @@ Writes two tidy CSVs to analysis/:
 
 Capacity weighting: passenger = seats, cargo/maritime = payload_capacity_kg
 (units differ by sector; capacity_share_pct is within case x pathway x year x sector).
-Electricity efficiencies: direct 0.95, hydrogen 0.68, PtL/e-kerosene 0.48.
+Electricity accounting: see transport_energy.py.
 """
-import os, re
+import os
 import pandas as pd
+
+from transport_energy import carriers_by_year, electricity
+from transport_energy import family as fam
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = HERE if os.path.isdir(os.path.join(HERE, "data")) else os.path.dirname(HERE)
 OUT = os.path.join(ROOT, "data", "output")
-ETA_H2, ETA_PTL, ETA_DIR = 0.68, 0.48, 0.95
 
 BELIEF = [("aktuellepolitiken", "AN-ExPol"), ("fokusstrom", "AN-Elec"), ("fokush2", "AN-H2"),
           ("technologiemix", "AN-Mix"), ("hohenachfrage", "AN-HighDem"),
@@ -36,10 +38,6 @@ SECT = [("passenger", "aviation", "aircraft_count",
          "baseline-cargo-transition-technologiemix-risk-neutral/aviation_technology_catalog.csv"),
         ("maritime", "maritime", "vessel_count",
          "baseline-maritime-cargo-transition-technologiemix-risk-neutral/maritime_technology_catalog.csv")]
-
-
-def fam(t):
-    return re.sub(r"_(long|medium|short|deepsea|regional)$", "", str(t))
 
 
 def cap_lookup(rel, kind):
@@ -77,21 +75,13 @@ def build_elec():
     rows = []
     for bf, bl in BELIEF:
         for wf, wl in WORLD:
-            pp = pd.read_csv(f"{OUT}/_assess_passenger_{bf}__{wf}/aviation_energy_emissions.csv")
-            cc = pd.read_csv(f"{OUT}/_assess_cargo_{bf}__{wf}/aviation_energy_emissions.csv")
-            mm = pd.read_csv(f"{OUT}/_assess_maritime_{bf}__{wf}/maritime_energy_emissions.csv")
-
-            def ptl(d):
-                return d.groupby("year").esaf_energy_consumption.sum() / ETA_PTL / 1e9
-
-            def h2(d):
-                p, pc = d.primary_energy_consumption, d.primary_energy_carrier
-                return d.assign(x=p.where(pc == "hydrogen", 0) / ETA_H2).groupby("year").x.sum() / 1e9
-            md = mm.assign(x=mm.secondary_energy_consumption.where(
-                mm.secondary_energy_carrier == "electricity", 0) / ETA_DIR).groupby("year").x.sum() / 1e9
-            src = {"aviation PtL (passenger)": ptl(pp), "aviation PtL (air cargo)": ptl(cc),
-                   "hydrogen (electrolysis)": h2(pp).add(h2(cc), fill_value=0),
-                   "maritime direct charging": md}
+            pp, cc = (electricity(carriers_by_year(f"_assess_{s}_{bf}__{wf}", "aviation"))
+                      for s in ("passenger", "cargo"))
+            mm = electricity(carriers_by_year(f"_assess_maritime_{bf}__{wf}", "maritime"))
+            src = {"aviation PtL (passenger)": pp.ptl, "aviation PtL (air cargo)": cc.ptl,
+                   "aviation hydrogen (electrolysis)": pp.hydrogen + cc.hydrogen,
+                   "maritime hydrogen (electrolysis)": mm.hydrogen,
+                   "direct charging": pp.direct + cc.direct + mm.direct}
             yrs = sorted(set().union(*[s.index for s in src.values()]))
             for y in yrs:
                 tot = 0.0

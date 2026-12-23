@@ -285,9 +285,13 @@ class AmbiguityAwareSelectionMixin:
     def _evaluation_for_application(
         self,
         aggregate: CandidateAggregate,
+        realized_scenario_id: str | None = None,
     ) -> CandidateEvaluation | None:
+        """Evaluation whose operation is recorded for the decision year: the
+        realized world's, as in every other year, not a belief pathway's."""
+        realized = realized_scenario_id or DEFAULT_SCENARIO_ID
         for outcome in aggregate.outcomes:
-            if outcome.scenario_id == DEFAULT_SCENARIO_ID and outcome.evaluation is not None:
+            if outcome.scenario_id == realized and outcome.evaluation is not None:
                 return outcome.evaluation
         for outcome in aggregate.outcomes:
             if outcome.evaluation is not None:
@@ -574,7 +578,10 @@ class AmbiguityAwareSelectionMixin:
             decision_key=selected_key,
             action=selected_action,
         )
-        selected_evaluation = self._evaluation_for_application(selected_aggregate)
+        selected_evaluation = self._evaluation_for_application(
+            selected_aggregate,
+            agent.model.scenario.ambiguity_aware_decision.realized_scenario_id,
+        )
         if selected_evaluation is None:
             raise ValueError(
                 "Selected ambiguity-aware robust decision has no complete candidate evaluation",

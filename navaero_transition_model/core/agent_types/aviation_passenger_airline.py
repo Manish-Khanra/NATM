@@ -299,7 +299,8 @@ class AviationPassengerAirlineAgent(BaseOperatorAgent):
         utilization floor would not be grounded in any real data this
         project has.
 
-        Cached per (segment, year): this is called once per candidate
+        Cached per (segment, year, active pathway), since demand differs by
+        pathway: this is called once per candidate
         technology per aircraft per scenario context in the ambiguity-aware
         decision logic (see _select_loss_law_robust_asset), and
         segment_passenger_km_capacity itself is an O(fleet size) scan --
@@ -309,10 +310,10 @@ class AviationPassengerAirlineAgent(BaseOperatorAgent):
         candidates), so this cache is required for correctness of runtime,
         not just a speed nicety.
         """
-        cache: dict[tuple[str, int], float] = self.__dict__.setdefault(
+        cache: dict[tuple[str, int, str | None], float] = self.__dict__.setdefault(
             "_utilization_factor_cache", {},
         )
-        key = (segment, year)
+        key = (segment, year, self._active_decision_scenario_id)
         if key in cache:
             return cache[key]
         reference_capacity = self.segment_passenger_km_capacity(segment, year)

@@ -3,6 +3,7 @@ from __future__ import annotations
 import pandas as pd
 
 from navaero_transition_model.core.decision_logic.base import (
+    ship_capex,
     CandidateEvaluation,
     OperationMetrics,
     clamp,
@@ -331,7 +332,7 @@ class NATMDecisionScorer:
             default=1.0,
         )
         asset_price = (
-            float(technology_row["capex_eur"])
+            ship_capex(technology_row, asset)
             * (1.0 + float(dynamic_price_index))
             * float(capex_multiplier)
         )
@@ -380,7 +381,7 @@ class NATMDecisionScorer:
                 total_costs.append(net_operating_cost)
             else:
                 revenue = self._compute_revenue(agent, asset, technology_row, future_year)
-                additional_costs = self._additional_operating_costs(revenue, technology_row)
+                additional_costs = self._additional_operating_costs(revenue, technology_row, asset)
                 total_costs.append(
                     operation_metrics.total_cost + additional_costs,
                 )
@@ -448,6 +449,8 @@ class NATMDecisionScorer:
             primary_energy_quantity=first_year_metrics.primary_energy_quantity,
             secondary_energy_quantity=first_year_metrics.secondary_energy_quantity,
             esaf_energy_quantity=first_year_metrics.esaf_energy_quantity,
+            fueleu_biofuel_quantity=first_year_metrics.fueleu_biofuel_quantity,
+            refueleu_saf_quantity=first_year_metrics.refueleu_saf_quantity,
             chargeable_emission=first_year_metrics.chargeable_emission,
             remaining_ets_allowance=first_year_metrics.remaining_ets_allowance,
             current_year_operating_cost=first_year_metrics.total_cost,
@@ -514,7 +517,7 @@ class NATMDecisionScorer:
                 total_costs.append(net_operating_cost)
             else:
                 revenue = self._compute_revenue(agent, asset, technology_row, future_year)
-                additional_costs = self._additional_operating_costs(revenue, technology_row)
+                additional_costs = self._additional_operating_costs(revenue, technology_row, asset)
                 total_costs.append(operation_metrics.total_cost + additional_costs)
             revenues.append(revenue)
 
@@ -546,7 +549,7 @@ class NATMDecisionScorer:
                 default=1.0,
             )
             replacement_capex = (
-                float(technology_row["capex_eur"])
+                ship_capex(technology_row, asset)
                 * (1.0 + float(replacement_dpi))
                 * float(replacement_mult)
             )
@@ -599,6 +602,8 @@ class NATMDecisionScorer:
             primary_energy_quantity=first_year_metrics.primary_energy_quantity,
             secondary_energy_quantity=first_year_metrics.secondary_energy_quantity,
             esaf_energy_quantity=first_year_metrics.esaf_energy_quantity,
+            fueleu_biofuel_quantity=first_year_metrics.fueleu_biofuel_quantity,
+            refueleu_saf_quantity=first_year_metrics.refueleu_saf_quantity,
             chargeable_emission=first_year_metrics.chargeable_emission,
             remaining_ets_allowance=first_year_metrics.remaining_ets_allowance,
             current_year_operating_cost=first_year_metrics.total_cost,

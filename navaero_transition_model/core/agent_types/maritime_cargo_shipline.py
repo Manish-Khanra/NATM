@@ -127,10 +127,14 @@ class MaritimeCargoShiplineAgent(BaseOperatorAgent):
     def candidate_technology_rows(self, vessel: pd.Series) -> pd.DataFrame:
         current_row = self.technology_row(str(vessel["current_technology"]))
         required_stage_length = self.fleet.mean_stage_length_km_for(vessel, current_row)
-        return self.technology_catalog.candidates_for_operation(
+        candidates = self.technology_catalog.candidates_for_operation(
             segment=str(vessel.get("segment", "")),
-            minimum_trip_length_km=required_stage_length,
         )
+        # Fuel-burning ships carry enough fuel for any recorded voyage, so the
+        # catalogue trip length only limits battery and hydrogen ships.
+        range_limited = candidates["primary_energy_carrier"].isin(["electricity", "hydrogen"])
+        too_short = candidates["trip_length_km"].astype(float) < float(required_stage_length)
+        return candidates.loc[~(range_limited & too_short)].copy()
 
     def scenario_value(
         self,
@@ -181,7 +185,17 @@ class MaritimeCargoShiplineAgent(BaseOperatorAgent):
         )
         return clamp(float(load_factor or 0.0))
 
-    def cargo_capacity_tonnes(self, technology_row: pd.Series) -> float:
+    def cargo_capacity_tonnes(
+        self, technology_row: pd.Series, vessel: pd.Series | None = None,
+    ) -> float:
+        if vessel is not None:
+            deadweight = pd.to_numeric(vessel.get("deadweight_tonnes", pd.NA), errors="coerce")
+            if pd.notna(deadweight):
+                reference = self.technology_row(f"marine_diesel_{vessel['segment']}")
+                return float(deadweight) * (
+                    self.cargo_capacity_tonnes(technology_row)
+                    / self.cargo_capacity_tonnes(reference)
+                )
         gross_tonnage = float(technology_row.get("gross_tonnage", 0.0) or 0.0)
         net_tonnage_share = float(technology_row.get("net_tonnage_share", 0.0) or 0.0)
         max_tanker_size = float(technology_row.get("max_tanker_size_tonnes", 0.0) or 0.0)
@@ -203,7 +217,7 @@ class MaritimeCargoShiplineAgent(BaseOperatorAgent):
         if active_status == "parked":
             return 0.0
 
-        cargo_capacity_tonnes = self.cargo_capacity_tonnes(technology_row)
+        cargo_capacity_tonnes = self.cargo_capacity_tonnes(technology_row, vessel)
         # Real per-vessel annual distance (EU MRV + GFW AIS derived, merged
         # into annual_distance_km_base) when available for this vessel,
         # falling back to the catalog-only estimate otherwise -- the same
@@ -258,17 +272,18 @@ class MaritimeCargoShiplineAgent(BaseOperatorAgent):
         is unchanged; only actual sailed distance (energy/cost/emissions/
         revenue) is scaled by this factor.
 
-        Cached per (segment, year) -- see AviationPassengerAirlineAgent's
+        Cached per (segment, year, active pathway), since demand differs by
+        pathway -- see AviationPassengerAirlineAgent's
         docstring for why this cache is required, not optional: uncached,
         this was confirmed to blow up a single-case run from ~1-2 minutes
         to 128+ CPU-minutes with no end in sight (maritime's larger fleet,
         more candidate technologies, and 6-scenario ambiguity-aware
         evaluation all multiply the same O(fleet^2) hot path).
         """
-        cache: dict[tuple[str, int], float] = self.__dict__.setdefault(
+        cache: dict[tuple[str, int, str | None], float] = self.__dict__.setdefault(
             "_utilization_factor_cache", {},
         )
-        key = (segment, year)
+        key = (segment, year, self._active_decision_scenario_id)
         if key in cache:
             return cache[key]
         reference_capacity = self.segment_freight_tonne_km_capacity(segment, year)

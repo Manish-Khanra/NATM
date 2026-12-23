@@ -9,7 +9,7 @@ SECT={'passenger':'passenger','cargo':'cargo','maritime':'maritime-cargo'}
 def path(s,c): return f'data/output/baseline-{SECT[s]}-transition-{CASES[c]}/'
 def fam(t):
     t=str(t).split('::')[0]
-    for k in ['drop_in_saf','e_kerosene','efficient_turbofan','hybrid_electric','hydrogen','kerosene','marine_diesel','biofuel','ammonia','lng','methanol','hybrid','battery']:
+    for k in ['drop_in_saf','e_kerosene','efficient_turbofan','hybrid_electric','hydrogen','kerosene','marine_diesel','biofuel','ammonia','lng','methanol','wind_assist','hybrid','battery']:
         if k in t: return k
     return t
 def load(s,c):
@@ -18,7 +18,7 @@ def load(s,c):
     f['asset_id']=f.asset_id.astype(str)
     return f
 def fleet(s,c):
-    f=pd.read_csv(path(s,c)+('aircraft.csv' if s!='maritime' else 'vessels.csv' if glob.glob(path(s,c)+'vessels.csv') else glob.glob(path(s,c)+'*vessel*.csv')[0].split('/')[-1]),low_memory=False)
+    f=pd.read_csv(path(s,c)+'aircraft.csv',low_memory=False)
     f['fam']=f.current_technology.map(fam); return f
 
 # --- 1. belief collapse, regret, conversion delay, spreads
@@ -52,6 +52,7 @@ w=W['WC-mean']; ww=w.idxmin(axis=1); p('nodes where all candidates share worst p
 # minimax regret at the WC-mean nodes, conversion decisions
 r=w.groupby(level=[0,1,2]).transform('max')-w; mr=ch(-r.max(axis=1)); wc=ch(w.min(axis=1)); wm=ch(w@P['B_HoheNachfrage'].reindex(w.columns))
 conv=lambda h:(~h.str.contains('continue')&(h.map(fam)!=foss)).sum()
+p('belief WC-mean effectively uses: share of nodes per worst pathway of the chosen option', w.min(axis=1).pipe(lambda m: w.idxmin(axis=1)).loc[pd.MultiIndex.from_tuples([(*k,v) for k,v in wm.items()])].value_counts(normalize=True).round(3).to_dict())
 p('nodes: conversions chosen by WC-mean',conv(wm),'maximin',conv(wc),'minimax-regret',conv(mr),'agreement regret/WC-mean',round((mr==wm).mean()*100,2))
 a=w.idxmax(axis=1) # which pathway sets max regret of the WC-mean converting choice
 q=wm[~wm.str.contains('continue')&(wm.map(fam)!=foss)]; ix=pd.MultiIndex.from_tuples([(*k,v) for k,v in q.items()])
@@ -69,7 +70,7 @@ Y=pd.DataFrame(cy); p('first year on alternative, delay vs AN-Mix (assets conver
 for c in CASES:
     d=(Y[c]-Y['AN-Mix']).dropna(); p('  ',c,'n',len(d),'mean delay',round(d.mean(),2),'| delayed assets',(d>0).sum(),'earlier',(d<0).sum(),'median delay if delayed',d[d>0].median(),'| converts in Mix not here',(Y['AN-Mix'].notna()&Y[c].isna()).sum())
 # alt share spread: with and without ExPol
-if s!='maritime':
+if True:
     A=pd.DataFrame({c:fleet(s,c).groupby('year').fam.apply(lambda x:(x!=foss).mean()*100) for c in CASES})
     five=[c for c in B if c!='AN-ExPol']
     p(pd.DataFrame({'spread6':A[list(B)].max(axis=1)-A[list(B)].min(axis=1),'spread5':A[five].max(axis=1)-A[five].min(axis=1),'mean6':A[list(B)].mean(axis=1),'mean5':A[five].mean(axis=1),'HighDem':A['AN-HighDem'],'WCm':A['WC-mean'],'WCes':A['WC-ES'],'ExPol':A['AN-ExPol']}).loc[[2028,2030,2033,2034,2035,2036,2038,2040,2043,2044,2045,2046,2048,2050]].round(1).to_string())
@@ -94,3 +95,28 @@ print('###',s,'conversions',len(c),'early-replacement (continue available)',int(
 g=R.groupby('sc'); print(pd.DataFrame({'win_vs_new_fossil%':g.vs_new_fossil.apply(lambda x:(x.dropna()>0).mean()*100),'med_vs_new':g.vs_new_fossil.median(),'win_vs_continue%':g.vs_continue.apply(lambda x:(x.dropna()>0).mean()*100),'med_vs_cont':g.vs_continue.median()}).round(2))
 a=pd.read_csv(path(s,'AN-Mix')+'aircraft.csv',low_memory=False); a=a[a.year==2025]
 ag=[x for x in a if 'age' in x and 'years' in x]; print('age 2025',len(a),a[ag].mean().to_dict(), 'build-based',(2025-a.build_year).mean() if 'build_year' in a else '')
+
+# --- 3. how early replacements are, decision margins, WC-mean vs WC-ES 2050 differences
+s=sys.argv[1];K=['operator_name','asset_id','year'];foss='marine_diesel' if s=='maritime' else 'kerosene'
+for c in ['AN-Mix','AN-ExPol','WC-mean','WC-ES']:
+    f=load(s,c).drop_duplicates(K+['cand','scenario_id']);sel=f[f.selected_flag].drop_duplicates(K).set_index(K).cand
+    a=pd.read_csv(path(s,c)+'aircraft.csv',low_memory=False)
+    i='vessel_id' if 'vessel_id' in a and a.vessel_id.notna().any() else 'aircraft_id'
+    a['k']=a[i].astype(str); a['fam']=a.current_technology.map(fam)
+    ry=a.drop_duplicates(['operator_name','k','year']).set_index(['operator_name','k','year'])
+    q=sel[~sel.str.contains('continue')&(sel.map(fam)!=foss)]
+    con=f[f.action=='continue_current'].drop_duplicates(K).set_index(K).index
+    L=[(k[2],ry.replacement_year.get((k[0],k[1],k[2]-1),np.nan)-k[2],k in con) for k in q.index]
+    L=pd.DataFrame(L,columns=['y','rem','early']);e=L[L.early]
+    print(s,c,'conv',len(L),'early',len(e),'remaining life q',e.rem.quantile([.1,.25,.5,.75,.9]).tolist(),'n rem',e.rem.notna().sum(),'by period',{p:(int(len(g)),int(g.early.sum())) for p,g in L.groupby(pd.cut(L.y,[2024,2026,2030,2035,2040,2045,2050]).astype(str))})
+    # winner-runner-up under decision's own expected npv
+    if c=='AN-Mix':
+        sc=pd.read_csv(path(s,c)+'ambiguity_decision_scores.csv');n=sc.drop_duplicates(['operator_name','asset_id','decision_year','decision_id'])
+        n=n.assign(asset_id=n.asset_id.astype(str)); v=n.sort_values('expected_npv',ascending=False).groupby(['operator_name','asset_id','decision_year']).expected_npv.apply(lambda x:(x.iloc[0]-x.iloc[1])/1e6 if len(x)>1 else np.nan)
+        print(' margin all nodes',len(v),v.quantile([.1,.5,.9]).round(1).tolist()); 
+        vq=v.reindex(pd.MultiIndex.from_tuples(q.index)); print(' margin conversions',vq.quantile([.1,.5,.9]).round(1).tolist())
+        h=q[q.map(fam)=='hydrogen']; print(' hydrogen conv',len(h))
+# by-asset 2050 tech differences WC
+A,Bb=[pd.read_csv(path(s,c)+'aircraft.csv',low_memory=False).query('year==2050') for c in ['WC-mean','WC-ES']]
+i='aircraft_id' if s!='maritime' else i
+m=A.merge(Bb,on=['operator_name',i]); print('2050 WC assets',len(A),len(Bb),'matched',len(m),'differ',(m.current_technology_x.map(fam)!=m.current_technology_y.map(fam)).sum(), m[m.current_technology_x.map(fam)!=m.current_technology_y.map(fam)][['current_technology_x','current_technology_y']].values.tolist()[:5])

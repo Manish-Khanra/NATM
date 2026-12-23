@@ -53,10 +53,21 @@ class Fleet:
             lambda aircraft: self._initial_replacement_year(aircraft, start_year),
             axis=1,
         )
+        # Commissioning year: existing assets start their holding period here.
+        age_column = (
+            "aircraft_age_years"
+            if "aircraft_age_years" in self._frame.columns
+            else "vessel_age_years"
+        )
+        self._frame["commissioning_year"] = start_year - self._frame[age_column].astype(
+            float,
+        ).round().astype(int)
         self._frame["total_emission"] = 0.0
         self._frame["primary_energy_consumption"] = 0.0
         self._frame["secondary_energy_consumption"] = 0.0
         self._frame["esaf_energy_consumption"] = 0.0
+        self._frame["fueleu_biofuel_consumption"] = 0.0
+        self._frame["refueleu_saf_consumption"] = 0.0
         self._frame["economic_utility"] = 0.0
         self._frame["environmental_utility"] = 0.0
         self._frame["total_utility"] = 0.0
@@ -417,6 +428,12 @@ class Fleet:
             self._frame.loc[row_index, "esaf_energy_consumption"] = (
                 operation_metrics.esaf_energy_quantity
             )
+            self._frame.loc[row_index, "fueleu_biofuel_consumption"] = (
+                operation_metrics.fueleu_biofuel_quantity
+            )
+            self._frame.loc[row_index, "refueleu_saf_consumption"] = (
+                operation_metrics.refueleu_saf_quantity
+            )
             self._frame.loc[row_index, "chargeable_emission"] = (
                 operation_metrics.chargeable_emission
             )
@@ -449,8 +466,15 @@ class Fleet:
         for row_index, aircraft in self._frame.iterrows():
             due_now = int(aircraft["replacement_year"]) <= year
             investment_year = aircraft["investment_year"]
-            holding_period_elapsed = pd.isna(investment_year) or (
-                year - int(investment_year) >= minimum_holding_period
+            # The holding period repeats from commissioning (or the last investment):
+            # an asset is only reviewed 10, 20, 30, ... years after that date.
+            held_since = int(
+                aircraft["commissioning_year"] if pd.isna(investment_year) else investment_year,
+            )
+            years_held = year - held_since
+            holding_period_elapsed = minimum_holding_period <= 0 or (
+                years_held >= minimum_holding_period
+                and years_held % minimum_holding_period == 0
             )
             if allow_early_replacement:
                 # AURIS dynamic-timing parity: a not-yet-expired asset is
@@ -509,6 +533,12 @@ class Fleet:
         self._frame.loc[row_index, "esaf_energy_consumption"] = (
             evaluation.esaf_energy_quantity
         )
+        self._frame.loc[row_index, "fueleu_biofuel_consumption"] = (
+            evaluation.fueleu_biofuel_quantity
+        )
+        self._frame.loc[row_index, "refueleu_saf_consumption"] = (
+            evaluation.refueleu_saf_quantity
+        )
         self._frame.loc[row_index, "chargeable_emission"] = evaluation.chargeable_emission
         self._frame.loc[row_index, "remaining_ets_allocation"] = evaluation.remaining_ets_allowance
         self._frame.loc[row_index, "economic_utility"] = evaluation.economic_utility
@@ -554,6 +584,12 @@ class Fleet:
         )
         self._frame.loc[row_index, "esaf_energy_consumption"] = (
             evaluation.esaf_energy_quantity
+        )
+        self._frame.loc[row_index, "fueleu_biofuel_consumption"] = (
+            evaluation.fueleu_biofuel_quantity
+        )
+        self._frame.loc[row_index, "refueleu_saf_consumption"] = (
+            evaluation.refueleu_saf_quantity
         )
         self._frame.loc[row_index, "chargeable_emission"] = evaluation.chargeable_emission
         self._frame.loc[row_index, "remaining_ets_allocation"] = (

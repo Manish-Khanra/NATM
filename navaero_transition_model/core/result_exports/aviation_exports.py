@@ -26,6 +26,8 @@ class AviationTechnologyExporter:
         # operated; guard the column so a pre-operation frame still aggregates.
         if "esaf_energy_consumption" not in aviation_frame.columns:
             aviation_frame["esaf_energy_consumption"] = 0.0
+        if "refueleu_saf_consumption" not in aviation_frame.columns:
+            aviation_frame["refueleu_saf_consumption"] = 0.0
 
         grouped = aviation_frame.groupby(
             [
@@ -46,6 +48,7 @@ class AviationTechnologyExporter:
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
             esaf_energy_consumption=("esaf_energy_consumption", "sum"),
+            refueleu_saf_consumption=("refueleu_saf_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
         )
@@ -78,6 +81,7 @@ class AviationEnergyEmissionsExporter:
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
             esaf_energy_consumption=("esaf_energy_consumption", "sum"),
+            refueleu_saf_consumption=("refueleu_saf_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
             aircraft_count=("aircraft_count", "sum"),
@@ -144,6 +148,8 @@ class MaritimeTechnologyExporter:
         maritime_frame = aircraft_frame.loc[aircraft_frame["sector_name"] == "maritime"].copy()
         if maritime_frame.empty:
             return pd.DataFrame()
+        if "fueleu_biofuel_consumption" not in maritime_frame.columns:
+            maritime_frame["fueleu_biofuel_consumption"] = 0.0
 
         grouped = maritime_frame.groupby(
             [
@@ -163,6 +169,7 @@ class MaritimeTechnologyExporter:
             vessel_count=("aircraft_id", "count"),
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
+            fueleu_biofuel_consumption=("fueleu_biofuel_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
         )
@@ -194,6 +201,7 @@ class MaritimeEnergyEmissionsExporter:
         ).agg(
             primary_energy_consumption=("primary_energy_consumption", "sum"),
             secondary_energy_consumption=("secondary_energy_consumption", "sum"),
+            fueleu_biofuel_consumption=("fueleu_biofuel_consumption", "sum"),
             total_emission=("total_emission", "sum"),
             chargeable_emission=("chargeable_emission", "sum"),
             vessel_count=("vessel_count", "sum"),

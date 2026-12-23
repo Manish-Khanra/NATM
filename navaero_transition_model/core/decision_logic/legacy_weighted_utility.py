@@ -5,6 +5,7 @@ from typing import TYPE_CHECKING
 import pandas as pd
 
 from navaero_transition_model.core.decision_logic.base import (
+    ship_capex,
     AviationCargoDecisionLogic,
     AviationPassengerDecisionLogic,
     CandidateEvaluation,
@@ -13,6 +14,7 @@ from navaero_transition_model.core.decision_logic.base import (
     OperationMetrics,
     clamp,
     clean_scope_value,
+    is_clean_primary_fuel,
     is_ets_zero_rated_primary,
     is_ets_zero_rated_secondary,
 )
@@ -57,17 +59,12 @@ def _esaf_blend(
     """
     if clean_scope_value(technology_row["primary_energy_carrier"]) != "kerosene":
         return 0.0, 0.0, 0.0
-    # The e-SAF obligation is legislated (ReFuelEU), so it is read under the
-    # REALIZED world, not the belief scenario transiently active while scoring
-    # investment candidates. Without this, aircraft that persist a belief-scored
-    # "continue" evaluation would blend the baseline e-SAF share instead of the
-    # realized world's, under-delivering the mandate in transition years.
-    aad = getattr(agent.model.scenario, "ambiguity_aware_decision", None)
-    realized_scenario = getattr(aad, "realized_scenario_id", None)
+    # Read under the active pathway: the belief pathway while an investment is
+    # scored (its e-SAF share belongs with its bio-SAF share and prices), the
+    # realized world for the operation that is recorded.
     mandate = agent.scenario_value(
         "saf_mandate",
         year,
-        scenario_id=realized_scenario,
         secondary_energy_carrier="e_kerosene",
         saf_pathway="ptl",
     )
@@ -88,6 +85,63 @@ def _esaf_blend(
     price = float(price) * (1.0 - clean_fuel_subsidy)  # e-kerosene is a clean fuel
     emission_factor = agent.technology_catalog.secondary_emission_factor_for("e_kerosene") or 0.0
     return esaf_energy, esaf_energy * price, esaf_energy * emission_factor
+
+
+def _refueleu_saf_topup(
+    agent,
+    year: int,
+    technology_row: pd.Series,
+    total_energy: float,
+    secondary_share: float,
+    esaf_energy: float,
+    clean_fuel_subsidy: float,
+) -> tuple[float, float, float]:
+    """Bio-SAF an aircraft must add to reach the ReFuelEU total SAF minimum.
+
+    ``refueleu_saf_minimum`` (Reg. (EU) 2023/2405, Annex I) covers bio-SAF and
+    e-kerosene together. Whatever the aircraft's own SAF blend and the e-SAF
+    sub-mandate leave open is supplied as HEFA, taken from the fossil kerosene.
+    HEFA is ETS zero-rated: it adds to reported emissions and fuel cost only.
+
+    Returns ``(saf_energy, saf_energy_cost, saf_reported_emission)``.
+    """
+    if clean_scope_value(technology_row["primary_energy_carrier"]) != "kerosene":
+        return 0.0, 0.0, 0.0
+    minimum = agent.scenario_value("refueleu_saf_minimum", year, default=None)
+    if minimum is None or total_energy <= 0.0:
+        return 0.0, 0.0, 0.0
+    delivered = total_energy * secondary_share + esaf_energy
+    energy = max(clamp(float(minimum)) * total_energy - delivered, 0.0)
+    if energy <= 0.0:
+        return 0.0, 0.0, 0.0
+    price = agent.scenario_value(
+        "secondary_energy_price",
+        year,
+        country=agent.operator_country,
+        secondary_energy_carrier="saf",
+        saf_pathway="hefa",
+        default=None,
+    )
+    emission_factor = agent.technology_catalog.secondary_emission_factor_for("saf")
+    if price is None or emission_factor is None:
+        raise ValueError("refueleu_saf_minimum needs a HEFA price and emission factor.")
+    price = float(price) * (1.0 - clean_fuel_subsidy)
+    return energy, energy * price, energy * emission_factor
+
+
+# FuelEU Maritime well-to-wake intensities in gCO2e/MJ (Annex II defaults: LFO,
+# LNG diesel dual-fuel slow speed; waste-cooking-oil biodiesel, RED II Annex V;
+# e-fuels for the synthetic and hydrogen-based carriers).
+FUELEU_WTW = {
+    "marine_diesel": 91.39,
+    "lng": 76.08,
+    "methanol": 12.95,
+    "ammonia": 12.95,
+    "hydrogen": 10.0,
+    "electricity": 0.0,
+    "biofuel": 16.38,
+}
+BIOFUEL_LIFECYCLE_KG_PER_KWH = 0.0536
 
 
 class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLogic):
@@ -222,20 +276,33 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
         is_alternative = not agent.technology_catalog.is_conventional_row(technology_row)
         if is_alternative and secondary_energy_quantity > 0.0:
             secondary_price = float(secondary_price) * (1.0 - clean_fuel_subsidy)
-        elif is_alternative:
+        elif is_alternative and is_clean_primary_fuel(technology_row):
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
         esaf_energy_quantity, esaf_energy_cost, esaf_emission = _esaf_blend(
             agent, year, technology_row, total_energy, secondary_share, clean_fuel_subsidy
         )
-        primary_energy_quantity = max(primary_energy_quantity - esaf_energy_quantity, 0.0)
+        refueleu_saf, refueleu_saf_cost, refueleu_saf_emission = _refueleu_saf_topup(
+            agent,
+            year,
+            technology_row,
+            total_energy,
+            secondary_share,
+            esaf_energy_quantity,
+            clean_fuel_subsidy,
+        )
+        primary_energy_quantity = max(
+            primary_energy_quantity - esaf_energy_quantity - refueleu_saf, 0.0
+        )
         primary_emission = primary_energy_quantity * float(
             technology_row["primary_energy_emission_factor"],
         )
         secondary_emission = secondary_energy_quantity * float(
             technology_row["secondary_energy_emission_factor"]
         )
-        total_emission = primary_emission + secondary_emission + esaf_emission
+        total_emission = (
+            primary_emission + secondary_emission + esaf_emission + refueleu_saf_emission
+        )
         # EU ETS zero-rates a compliant fuel's biomass/RFNBO share (SAF,
         # e-kerosene, renewable hydrogen) for allowance-surrender purposes,
         # even though its true lifecycle emissions are nonzero. total_emission
@@ -258,7 +325,7 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
         remaining_ets_allowance = max(remaining_ets_allowance - ets_relevant_emission, 0.0)
         energy_cost = primary_energy_quantity * float(
             primary_price
-        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost
+        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost + refueleu_saf_cost
         # carbon_price is EUR/tonne CO2 (scenario unit: eur_per_tco2), but
         # chargeable_emission is kg CO2 (emission factors are kg CO2/kWh --
         # e.g. kerosene's 0.2636 matches the real ~3.15 kgCO2/kg fuel figure
@@ -273,6 +340,7 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
             chargeable_emission=chargeable_emission,
             remaining_ets_allowance=remaining_ets_allowance,
             esaf_energy_quantity=esaf_energy_quantity,
+            refueleu_saf_quantity=refueleu_saf,
         )
 
     def yearly_ets_allowance(self, agent: AviationPassengerAirlineAgent, year: int) -> float:
@@ -472,7 +540,7 @@ class LegacyWeightedUtilityLogic(NATMDecisionScorer, AviationPassengerDecisionLo
     ) -> float:
         return self.annual_revenue(agent, asset, technology_row, year)
 
-    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series) -> float:
+    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series, asset=None) -> float:
         maintenance_cost = revenue * float(technology_row["maintenance_cost_share"])
         wages = revenue * 0.24
         landing_fees = revenue * 0.10
@@ -694,20 +762,33 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
         is_alternative = not agent.technology_catalog.is_conventional_row(technology_row)
         if is_alternative and secondary_energy_quantity > 0.0:
             secondary_price = float(secondary_price) * (1.0 - clean_fuel_subsidy)
-        elif is_alternative:
+        elif is_alternative and is_clean_primary_fuel(technology_row):
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
         esaf_energy_quantity, esaf_energy_cost, esaf_emission = _esaf_blend(
             agent, year, technology_row, total_energy, secondary_share, clean_fuel_subsidy
         )
-        primary_energy_quantity = max(primary_energy_quantity - esaf_energy_quantity, 0.0)
+        refueleu_saf, refueleu_saf_cost, refueleu_saf_emission = _refueleu_saf_topup(
+            agent,
+            year,
+            technology_row,
+            total_energy,
+            secondary_share,
+            esaf_energy_quantity,
+            clean_fuel_subsidy,
+        )
+        primary_energy_quantity = max(
+            primary_energy_quantity - esaf_energy_quantity - refueleu_saf, 0.0
+        )
         primary_emission = primary_energy_quantity * float(
             technology_row["primary_energy_emission_factor"],
         )
         secondary_emission = secondary_energy_quantity * float(
             technology_row["secondary_energy_emission_factor"]
         )
-        total_emission = primary_emission + secondary_emission + esaf_emission
+        total_emission = (
+            primary_emission + secondary_emission + esaf_emission + refueleu_saf_emission
+        )
         # EU ETS zero-rates a compliant fuel's biomass/RFNBO share (SAF,
         # e-kerosene, renewable hydrogen) for allowance-surrender purposes,
         # even though its true lifecycle emissions are nonzero. total_emission
@@ -730,7 +811,7 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
         remaining_ets_allowance = max(remaining_ets_allowance - ets_relevant_emission, 0.0)
         energy_cost = primary_energy_quantity * float(
             primary_price
-        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost
+        ) + secondary_energy_quantity * float(secondary_price) + esaf_energy_cost + refueleu_saf_cost
         # carbon_price is EUR/tonne CO2 (scenario unit: eur_per_tco2), but
         # chargeable_emission is kg CO2 (emission factors are kg CO2/kWh --
         # e.g. kerosene's 0.2636 matches the real ~3.15 kgCO2/kg fuel figure
@@ -745,6 +826,7 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
             chargeable_emission=chargeable_emission,
             remaining_ets_allowance=remaining_ets_allowance,
             esaf_energy_quantity=esaf_energy_quantity,
+            refueleu_saf_quantity=refueleu_saf,
         )
 
     def yearly_ets_allowance(self, agent: AviationCargoAirlineAgent, year: int) -> float:
@@ -888,7 +970,7 @@ class LegacyWeightedUtilityCargoLogic(NATMDecisionScorer, AviationCargoDecisionL
     ) -> float:
         return self.annual_revenue(agent, asset, technology_row, year)
 
-    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series) -> float:
+    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series, asset=None) -> float:
         maintenance_cost = revenue * float(technology_row["maintenance_cost_share"])
         wages = revenue * 0.24
         landing_fees = revenue * 0.10
@@ -1113,7 +1195,9 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
                 )
             if not bool(mandate_active):
                 return 0.0
-            return min(max_share, self.current_biofuel_mandate(agent, technology_row, year))
+            # Voluntary blend: the FuelEU obligation applies to every ship, so a
+            # biofuel ship is one that burns the maximum blend by choice.
+            return max_share
         return max_share
 
     def annual_operation_metrics(
@@ -1147,6 +1231,8 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
         # demand while only the small catalog-fallback minority responded.
         real_energy = agent.fleet.real_annual_energy_kwh_for(vessel, technology_row)
         real_emission = agent.fleet.real_annual_emission_kg_for(vessel, technology_row)
+        if real_energy is None or real_emission is None:
+            real_energy, real_emission = self._switched_real_energy(agent, vessel, technology_row)
         uses_real_data = real_energy is not None and real_emission is not None
         if uses_real_data:
             total_energy = real_energy * utilization_factor
@@ -1193,7 +1279,7 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
             secondary_price = tertiary_price
         if is_alternative and secondary_energy_quantity > 0.0:
             secondary_price = float(secondary_price) * (1.0 - clean_fuel_subsidy)
-        elif is_alternative:
+        elif is_alternative and is_clean_primary_fuel(technology_row):
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
         carbondioxide_factor = float(technology_row.get("carbondioxide_factor", 0.0) or 0.0)
@@ -1238,12 +1324,36 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
             if not zero_rated:
                 ets_relevant_emission += secondary_emission
 
+        if zero_rated and str(technology_row["secondary_energy_carrier"]) == "biofuel":
+            # carbondioxide_factor is the fossil part; biofuel counts with its
+            # lifecycle factor in reported CO2 and is zero-rated under the ETS.
+            total_emission = ets_relevant_emission + secondary_energy_quantity * 0.0536
+        fueleu_share = self.fueleu_biofuel_share(
+            agent, vessel, technology_row, year, secondary_share,
+        )
+        fueleu_biofuel = total_energy * fueleu_share
+        fueleu_biofuel_price = agent.scenario_value(
+            "secondary_energy_price",
+            year,
+            country=agent.operator_country,
+            secondary_energy_carrier="biofuel",
+            saf_pathway="fame",
+            default=0.0,
+        )
+        primary_energy_quantity *= 1.0 - fueleu_share
+        secondary_energy_quantity *= 1.0 - fueleu_share
+        ets_relevant_emission *= 1.0 - fueleu_share
+        total_emission = total_emission * (1.0 - fueleu_share) + (
+            fueleu_biofuel * BIOFUEL_LIFECYCLE_KG_PER_KWH
+        )
         reported_emission = ets_relevant_emission * self.current_reported_emission_share(
             agent,
             technology_row,
             year,
             operation_segment,
         )
+        if str(vessel.get("ets_covered", 1)) in {"0", "0.0"}:
+            reported_emission = 0.0
 
         if free_ets_balance is None:
             remaining_ets_allowance = self.yearly_ets_allowance(agent, year)
@@ -1255,7 +1365,9 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
 
         energy_cost = primary_energy_quantity * float(
             primary_price
-        ) + secondary_energy_quantity * float(secondary_price)
+        ) + secondary_energy_quantity * float(secondary_price) + (
+            fueleu_biofuel * float(fueleu_biofuel_price)
+        )
         # carbon_price is EUR/tonne CO2 (scenario unit: eur_per_tco2), but
         # chargeable_emission is kg CO2 (emission factors are kg CO2/kWh --
         # e.g. kerosene's 0.2636 matches the real ~3.15 kgCO2/kg fuel figure
@@ -1267,9 +1379,54 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
             total_emission=total_emission,
             primary_energy_quantity=primary_energy_quantity,
             secondary_energy_quantity=secondary_energy_quantity,
+            fueleu_biofuel_quantity=fueleu_biofuel,
             chargeable_emission=chargeable_emission,
             remaining_ets_allowance=remaining_ets_allowance,
         )
+
+    def fueleu_biofuel_share(self, agent, vessel, technology_row, year, secondary_share):
+        """Biofuel share of energy needed to meet Regulation (EU) 2023/1805, Art. 4.
+
+        Covers ships of 5,000 GT and above; only the energy in scope (all of
+        intra-EU voyages and berth, half of extra-EU voyages) must comply.
+        """
+        limit = agent.scenario_value("fueleu_ghg_intensity_limit", year, default=None)
+        if limit is None or str(vessel.get("ets_covered", 1)) in {"0", "0.0"}:
+            return 0.0
+        covered = float(technology_row.get("reported_emission_factor", 1.0))
+        covered = float(technology_row["fueleu_covered_share"]) if (
+            "fueleu_covered_share" in technology_row.index
+        ) else covered
+        first = FUELEU_WTW[str(technology_row["primary_energy_carrier"])]
+        second = FUELEU_WTW.get(str(technology_row["secondary_energy_carrier"]), first)
+        bio = FUELEU_WTW["biofuel"]
+
+        def needed(intensity):
+            if intensity <= float(limit):
+                return 0.0
+            return min((intensity - float(limit)) / (intensity - bio), 1.0) * covered
+
+        if str(technology_row["secondary_energy_carrier"]) == "biofuel":
+            return max(needed(first) - secondary_share, 0.0) / (1.0 - secondary_share)
+        return needed((1.0 - secondary_share) * first + secondary_share * second)
+
+    def _switched_real_energy(self, agent, vessel, technology_row):
+        recorded = vessel.get("real_data_technology_base", pd.NA)
+        if pd.isna(recorded) or not str(recorded).strip():
+            return None, None
+        old = agent.technology_row(str(recorded))
+        energy = agent.fleet.real_annual_energy_kwh_for(vessel, old)
+        emission = agent.fleet.real_annual_emission_kg_for(vessel, old)
+        old_factor = float(old.get("carbondioxide_factor", 0.0) or 0.0)
+        new_factor = float(technology_row.get("carbondioxide_factor", 0.0) or 0.0)
+        if energy is None or emission is None or old_factor <= 0.0 or new_factor <= 0.0:
+            return None, None
+        ratio = float(old["kilometer_per_kwh"]) / float(technology_row["kilometer_per_kwh"])
+        if str(recorded).startswith("lng_"):
+            # Measured LNG ships burn a ship-specific LNG/oil mix, so their CO2 is
+            # rebuilt from the measured energy, not scaled from the measured CO2.
+            return energy * ratio, energy * ratio * new_factor
+        return energy * ratio, emission * ratio * new_factor / old_factor
 
     def yearly_ets_allowance(self, agent: MaritimeCargoShiplineAgent, year: int) -> float:
         allocation_factor = agent.scenario_value(
@@ -1286,11 +1443,11 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
         technology_row: pd.Series,
         year: int,
         operation_segment: str,
+        vessel: pd.Series,
     ) -> float:
         segment = clean_scope_value(operation_segment)
         utilization_factor = agent.segment_utilization_factor(segment, year)
-        trip_length = float(technology_row["trip_length_km"])
-        trip_days = float(technology_row["trip_days_per_year"])
+        annual_distance = agent.fleet.annual_distance_km_for(vessel, technology_row)
         load_factor = agent.scenario_value(
             "load_factor",
             year,
@@ -1303,12 +1460,11 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
             operator_name=agent.operator_name,
             default=0.0,
         )
-        cargo_capacity_tonnes = agent.cargo_capacity_tonnes(technology_row)
+        cargo_capacity_tonnes = agent.cargo_capacity_tonnes(technology_row, vessel)
         return (
             cargo_capacity_tonnes
             * float(load_factor or 0.0)
-            * trip_length
-            * trip_days
+            * annual_distance
             * utilization_factor
             * float(freight_rate or 0.0)
         )
@@ -1466,10 +1622,13 @@ class LegacyWeightedUtilityMaritimeCargoLogic(NATMDecisionScorer, MaritimeCargoD
         technology_row: pd.Series,
         year: int,
     ) -> float:
-        return self.annual_revenue(agent, technology_row, year, str(asset["segment"]))
+        return self.annual_revenue(agent, technology_row, year, str(asset["segment"]), asset)
 
-    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series) -> float:
-        maintenance_cost = revenue * float(technology_row["maintenance_cost_share"])
+    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series, asset=None) -> float:
+        maintenance_cost = (
+            ship_capex(technology_row, asset)
+            * float(technology_row["maintenance_cost_share"])
+        )
         crew_cost = revenue * 0.18
         port_fees = revenue * 0.08
         cargo_handling = revenue * 0.06
@@ -1769,7 +1928,7 @@ class LegacyWeightedUtilityMaritimePassengerLogic(
             secondary_price = tertiary_price
         if is_alternative and secondary_energy_quantity > 0.0:
             secondary_price = float(secondary_price) * (1.0 - clean_fuel_subsidy)
-        elif is_alternative:
+        elif is_alternative and is_clean_primary_fuel(technology_row):
             primary_price = float(primary_price) * (1.0 - clean_fuel_subsidy)
 
         primary_emission = primary_energy_quantity * float(
@@ -2016,7 +2175,7 @@ class LegacyWeightedUtilityMaritimePassengerLogic(
     ) -> float:
         return self.annual_revenue(agent, technology_row, year, str(asset["segment"]))
 
-    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series) -> float:
+    def _additional_operating_costs(self, revenue: float, technology_row: pd.Series, asset=None) -> float:
         uses_drop_in_branch = (
             int(technology_row["drop_in_fuel"]) == 1
             and float(technology_row["maximum_secondary_energy_share"]) > 0.0

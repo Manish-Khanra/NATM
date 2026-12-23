@@ -79,6 +79,16 @@ def is_ets_zero_rated_secondary(technology_row: pd.Series) -> bool:
     return carrier in ETS_ZERO_RATED_CARRIERS
 
 
+def is_clean_primary_fuel(technology_row: pd.Series) -> bool:
+    """Primary fuels eligible for the clean-fuel subsidy: zero-rated fuels and electricity.
+
+    Fossil diesel, kerosene, LNG and fossil methanol are not eligible, whatever
+    the technology burning them (wind-assist, ammonia-ready, efficient turbofan).
+    """
+    carrier = clean_scope_value(technology_row.get("primary_energy_carrier", "")).lower()
+    return carrier == "electricity" or is_ets_zero_rated_primary(technology_row)
+
+
 def is_ets_zero_rated_primary(technology_row: pd.Series) -> bool:
     carrier = clean_scope_value(technology_row.get("primary_energy_carrier", "")).lower()
     return carrier in ETS_ZERO_RATED_CARRIERS
@@ -103,6 +113,10 @@ class CandidateEvaluation:
     # ReFuelEU e-SAF (e-kerosene) blend energy carried from the first-year
     # operation metrics, so investing / continuing aircraft record it too.
     esaf_energy_quantity: float = 0.0
+    # Biofuel a ship must blend to meet the FuelEU Maritime intensity limit.
+    fueleu_biofuel_quantity: float = 0.0
+    # Bio-SAF added to reach the ReFuelEU Aviation total SAF minimum.
+    refueleu_saf_quantity: float = 0.0
 
 
 @dataclass(frozen=True)
@@ -116,6 +130,10 @@ class OperationMetrics:
     # ReFuelEU Art. 5 e-SAF (RFNBO) sub-mandate: e-kerosene energy blended into
     # jet fuel, carved from the fossil-kerosene portion. 0.0 for non-aviation.
     esaf_energy_quantity: float = 0.0
+    # Biofuel a ship must blend to meet the FuelEU Maritime intensity limit.
+    fueleu_biofuel_quantity: float = 0.0
+    # Bio-SAF added to reach the ReFuelEU Aviation total SAF minimum.
+    refueleu_saf_quantity: float = 0.0
 
 
 class AviationPassengerDecisionLogic(Protocol):
@@ -176,3 +194,28 @@ class MaritimePassengerDecisionLogic(Protocol):
         year: int,
         free_ets_balance: float | None = None,
     ) -> OperationMetrics: ...
+
+
+_CATALOGUE_BATTERY_EUR = {"battery_regional": 9091.0 * 200.0, "hybrid_regional": 400.0 * 200.0}
+_BATTERY_SHARE = {"battery_regional": 1.0, "hybrid_regional": 0.2}
+_BATTERY_EUR_PER_KWH = 265.0
+
+
+def ship_capex(technology_row, asset) -> float:
+    """Catalogue investment cost scaled to the ship's size, battery sized to its voyages.
+
+    Battery kWh = fuel energy per voyage x electric share x 0.5 (diesel to electric
+    efficiency) x 2 (reserve margin used in the catalogue's own battery sizing).
+    """
+    capex = float(technology_row["capex_eur"])
+    if asset is None:
+        return capex
+    factor = pd.to_numeric(asset.get("capex_size_factor", 1.0), errors="coerce")
+    factor = float(factor) if pd.notna(factor) else 1.0
+    name = str(technology_row["technology_name"])
+    leg = pd.to_numeric(asset.get("voyage_energy_kwh", pd.NA), errors="coerce")
+    if name in _BATTERY_SHARE and pd.notna(leg):
+        return (capex - _CATALOGUE_BATTERY_EUR[name]) * factor + (
+            float(leg) * _BATTERY_SHARE[name] * _BATTERY_EUR_PER_KWH
+        )
+    return capex * factor

@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+import json
+import os
+from pathlib import Path
+
 from dataclasses import asdict, dataclass
 
 import mesa
@@ -448,6 +452,9 @@ class NATMModel(mesa.Model):
         self._register_sector_agent_class("maritime", MaritimeCargoShiplineAgent)
         grouped_fleet = self.maritime_cargo_inputs.grouped_operator_fleet()
         for (operator_name, operator_country), fleet_df in grouped_fleet:
+            part = os.environ.get("NATM_OPERATORS")
+            if part and operator_name not in json.loads(Path(part).read_text()):
+                continue
             MaritimeCargoShiplineAgent(
                 self,
                 operator_name=operator_name,

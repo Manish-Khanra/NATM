@@ -241,13 +241,14 @@ class AviationCargoAirlineAgent(BaseOperatorAgent):
         is unchanged; only actual flown distance (energy/cost/emissions/
         revenue) is scaled by this factor.
 
-        Cached per (segment, year) -- see AviationPassengerAirlineAgent's
+        Cached per (segment, year, active pathway), since demand differs by
+        pathway -- see AviationPassengerAirlineAgent's
         docstring for why this cache is required, not optional.
         """
-        cache: dict[tuple[str, int], float] = self.__dict__.setdefault(
+        cache: dict[tuple[str, int, str | None], float] = self.__dict__.setdefault(
             "_utilization_factor_cache", {},
         )
-        key = (segment, year)
+        key = (segment, year, self._active_decision_scenario_id)
         if key in cache:
             return cache[key]
         reference_capacity = self.segment_freight_tonne_km_capacity(segment, year)
