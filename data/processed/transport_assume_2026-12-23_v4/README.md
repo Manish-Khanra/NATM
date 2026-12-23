@@ -4,8 +4,7 @@ Replaces version 3 (`../transport_assume_2026-12-23_v3/`). Version 3 and the old
 deliveries are unchanged. Please do not mix files from different deliveries.
 
 Model code of these runs: git commit `ea106e24b2bed5a1036dba3bf9f66c08d93b7016`
-(branch `fix/pathway-independent-investment`). The new aviation inputs were not yet
-committed when this file was written.
+with the aviation inputs of commit `20762093a45558d1061d287632de6c673a60720e`.
 
 ## Why there is a new delivery
 Only aviation demand changed. Fuel prices, laws, technologies and decision rules are the same.
@@ -44,6 +43,11 @@ all years. Average change over the eight cases:
 identical, but passenger aviation differs by up to 0.22 TWh (single location, carrier and year).
 One set of runs can no longer serve both. All values: `change_vs_v3_total.csv` (all sectors)
 and `change_vs_v3.csv` (by sector).
+
+## Investments are held fixed across pathways
+Each case decides its investments once, from its own belief. The same fleet is then operated in
+all six pathways. Only the operation changes: how much the fleet travels and which fuels it uses,
+mainly the e-kerosene share required by law. For case X in pathway Y, use the files `X__Y`.
 
 ## Fleet check
 Number of aircraft or ships by year, operator, segment and technology, compared across the
