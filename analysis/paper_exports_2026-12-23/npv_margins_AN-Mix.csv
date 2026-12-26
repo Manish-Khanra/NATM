@@ -1,0 +1,427 @@
+sector,operator_name,asset_id,year,segment,chosen_option,chosen_npv_eur_m,next_best_option,next_best_npv_eur_m,margin_eur_m,early_replacement
+passenger,Condor,167,2037,short,drop_in_saf_short,-19.5149,efficient_turbofan_short,-20.7299,1.2151,False
+passenger,Condor,168,2034,medium,drop_in_saf_medium,18.7081,kerosene_medium,14.1723,4.5357,True
+passenger,Condor,169,2035,medium,drop_in_saf_medium,12.8304,efficient_turbofan_medium,12.0747,0.7557,True
+passenger,Condor,170,2035,medium,drop_in_saf_medium,19.1271,efficient_turbofan_medium,18.6707,0.4564,True
+passenger,Condor,171,2037,short,drop_in_saf_short,-11.4901,efficient_turbofan_short,-11.9501,0.46,False
+passenger,Condor,172,2037,short,drop_in_saf_short,-19.5325,efficient_turbofan_short,-20.7492,1.2167,False
+passenger,Condor,185,2041,short,drop_in_saf_short,-38.0626,kerosene_short,-39.0605,0.9979,False
+passenger,Condor,186,2041,short,drop_in_saf_short,-22.0003,efficient_turbofan_short,-24.2237,2.2233,False
+passenger,Condor,187,2041,short,drop_in_saf_short,-21.1125,efficient_turbofan_short,-23.2838,2.1713,False
+passenger,Condor,188,2041,short,drop_in_saf_short,-17.0549,efficient_turbofan_short,-18.9886,1.9337,False
+passenger,Condor,189,2041,short,drop_in_saf_short,-17.5393,efficient_turbofan_short,-19.5014,1.9621,False
+passenger,Condor,190,2041,short,drop_in_saf_short,-24.0354,efficient_turbofan_short,-26.3779,2.3425,False
+passenger,Condor,485,2050,short,drop_in_saf_short,-11.8395,efficient_turbofan_short,-13.8172,1.9777,False
+passenger,Condor,486,2050,short,drop_in_saf_short,-8.2481,efficient_turbofan_short,-10.0547,1.8066,False
+passenger,Condor,487,2049,medium,drop_in_saf_medium,46.5986,efficient_turbofan_medium,44.8292,1.7694,False
+passenger,Condor,488,2049,medium,drop_in_saf_medium,47.2391,efficient_turbofan_medium,45.4814,1.7577,False
+passenger,Condor,490,2049,short,drop_in_saf_short,-15.1089,efficient_turbofan_short,-17.5744,2.4655,False
+passenger,Condor,491,2049,short,drop_in_saf_short,-11.7789,efficient_turbofan_short,-14.1243,2.3454,False
+passenger,Condor,492,2050,short,drop_in_saf_short,-23.3925,efficient_turbofan_short,-25.9204,2.528,False
+passenger,Condor,493,2049,short,drop_in_saf_short,-6.5807,efficient_turbofan_short,-8.7386,2.158,False
+passenger,Condor,494,2049,short,drop_in_saf_short,-11.2463,efficient_turbofan_short,-13.5724,2.3262,False
+passenger,Condor,495,2049,short,drop_in_saf_short,-11.201,efficient_turbofan_short,-13.5256,2.3246,False
+passenger,Condor,496,2049,short,drop_in_saf_short,-6.9033,efficient_turbofan_short,-9.0729,2.1696,False
+passenger,Condor,499,2048,long,drop_in_saf_long,130.213,kerosene_long,98.7984,31.4147,False
+passenger,Condor,500,2045,long,drop_in_saf_long,128.2579,kerosene_long,89.1866,39.0713,False
+passenger,Condor,501,2045,long,drop_in_saf_long,147.3917,kerosene_long,105.6092,41.7825,False
+passenger,Condor,502,2048,long,drop_in_saf_long,128.6531,kerosene_long,97.4102,31.2429,False
+passenger,Condor,503,2048,long,drop_in_saf_long,117.1715,kerosene_long,87.193,29.9785,False
+passenger,Condor,504,2048,long,drop_in_saf_long,124.4753,kerosene_long,93.6925,30.7828,False
+passenger,Condor,505,2048,long,drop_in_saf_long,123.6962,kerosene_long,92.9992,30.697,False
+passenger,Condor,506,2048,long,drop_in_saf_long,121.8429,kerosene_long,91.35,30.4929,False
+passenger,Condor,507,2048,long,drop_in_saf_long,121.9506,kerosene_long,91.4458,30.5048,False
+passenger,Condor,508,2048,long,drop_in_saf_long,132.0321,kerosene_long,100.4171,31.615,False
+passenger,Condor,509,2048,long,drop_in_saf_long,129.8452,kerosene_long,98.4711,31.3742,False
+passenger,Condor,510,2048,long,drop_in_saf_long,108.38,kerosene_long,79.3696,29.0103,False
+passenger,Condor,511,2048,long,drop_in_saf_long,110.2897,kerosene_long,81.0691,29.2206,False
+passenger,Condor,512,2049,long,drop_in_saf_long,116.0102,kerosene_long,89.0495,26.9607,False
+passenger,Condor,513,2049,long,drop_in_saf_long,127.3056,kerosene_long,99.2387,28.0669,False
+passenger,Condor,514,2049,long,drop_in_saf_long,123.1743,kerosene_long,95.512,27.6623,False
+passenger,Condor,515,2049,long,drop_in_saf_long,146.7611,kerosene_long,116.7889,29.9722,False
+passenger,Condor,516,2048,long,drop_in_saf_long,130.3768,kerosene_long,98.9441,31.4327,False
+passenger,Condor,518,2035,short,drop_in_saf_short,-23.9513,efficient_turbofan_short,-25.3234,1.3721,False
+passenger,Condor,522,2037,short,drop_in_saf_short,-15.2853,efficient_turbofan_short,-16.1024,0.8171,False
+passenger,Condor,523,2037,short,drop_in_saf_short,-17.5513,efficient_turbofan_short,-18.5816,1.0303,False
+passenger,Condor,524,2037,short,drop_in_saf_short,-22.0435,efficient_turbofan_short,-23.4965,1.453,False
+passenger,Condor,525,2037,short,drop_in_saf_short,-22.913,efficient_turbofan_short,-24.4478,1.5348,False
+passenger,Condor,526,2037,short,drop_in_saf_short,-22.3024,efficient_turbofan_short,-23.7798,1.4773,False
+passenger,Condor,527,2041,short,drop_in_saf_short,-17.9002,efficient_turbofan_short,-19.8834,1.9832,False
+passenger,Eurowings,33,2041,short,drop_in_saf_short,30.8276,efficient_turbofan_short,29.4743,1.3533,False
+passenger,Eurowings,39,2041,short,drop_in_saf_short,46.2646,efficient_turbofan_short,45.3257,0.939,False
+passenger,Eurowings,40,2041,short,drop_in_saf_short,22.6378,efficient_turbofan_short,21.0478,1.59,False
+passenger,Eurowings,41,2041,short,drop_in_saf_short,40.8916,efficient_turbofan_short,39.8112,1.0804,False
+passenger,Eurowings,42,2041,short,drop_in_saf_short,47.9929,efficient_turbofan_short,47.1262,0.8666,False
+passenger,Eurowings,43,2041,short,drop_in_saf_short,44.7476,efficient_turbofan_short,43.8276,0.92,False
+passenger,Eurowings,44,2041,short,drop_in_saf_short,43.7756,efficient_turbofan_short,42.7713,1.0043,False
+passenger,Eurowings,88,2041,short,drop_in_saf_short,35.5747,efficient_turbofan_short,34.2678,1.3069,False
+passenger,Eurowings,89,2041,short,drop_in_saf_short,59.113,efficient_turbofan_short,58.4769,0.6361,False
+passenger,Eurowings,90,2041,short,drop_in_saf_short,65.3278,efficient_turbofan_short,64.7949,0.5329,False
+passenger,Eurowings,91,2041,short,drop_in_saf_short,78.7689,efficient_turbofan_short,78.712,0.0569,False
+passenger,Eurowings,92,2041,short,drop_in_saf_short,65.8261,efficient_turbofan_short,65.3679,0.4582,False
+passenger,Eurowings,114,2048,medium,drop_in_saf_medium,126.0176,efficient_turbofan_medium,124.0777,1.9398,False
+passenger,Eurowings,115,2048,medium,drop_in_saf_medium,109.1589,efficient_turbofan_medium,107.0734,2.0855,False
+passenger,Eurowings,116,2048,medium,drop_in_saf_medium,113.0291,efficient_turbofan_medium,110.9804,2.0486,False
+passenger,Eurowings,117,2048,medium,drop_in_saf_medium,103.6824,efficient_turbofan_medium,101.5545,2.1278,False
+passenger,Eurowings,118,2049,medium,drop_in_saf_medium,107.4191,efficient_turbofan_medium,105.8802,1.5389,False
+passenger,Eurowings,119,2032,medium,drop_in_saf_medium,110.2976,kerosene_medium,105.1372,5.1604,True
+passenger,Eurowings,120,2048,short,drop_in_saf_short,20.8477,efficient_turbofan_short,18.1628,2.6849,False
+passenger,Eurowings,121,2032,medium,drop_in_saf_medium,97.4748,kerosene_medium,92.8226,4.6522,True
+passenger,Eurowings,122,2048,short,drop_in_saf_short,55.0301,efficient_turbofan_short,52.9124,2.1177,False
+passenger,Eurowings,123,2033,medium,drop_in_saf_medium,96.9413,kerosene_medium,91.6184,5.3229,True
+passenger,Eurowings,124,2033,medium,drop_in_saf_medium,95.641,kerosene_medium,90.4288,5.2121,True
+passenger,Eurowings,125,2048,short,drop_in_saf_short,71.6505,efficient_turbofan_short,69.7994,1.8511,False
+passenger,Eurowings,126,2049,short,drop_in_saf_short,59.8047,efficient_turbofan_short,58.405,1.3997,False
+passenger,Eurowings,129,2041,short,drop_in_saf_short,43.6966,efficient_turbofan_short,42.6886,1.0081,False
+passenger,Eurowings,132,2041,short,drop_in_saf_short,48.2689,efficient_turbofan_short,47.4106,0.8583,False
+passenger,Eurowings,133,2041,short,drop_in_saf_short,48.0022,efficient_turbofan_short,47.1121,0.8901,False
+passenger,Eurowings,134,2041,short,drop_in_saf_short,47.1827,efficient_turbofan_short,46.3526,0.8301,False
+passenger,Eurowings,135,2041,short,drop_in_saf_short,46.655,efficient_turbofan_short,45.7744,0.8806,False
+passenger,Eurowings,136,2041,short,drop_in_saf_short,54.4827,efficient_turbofan_short,53.879,0.6037,False
+passenger,Eurowings,137,2041,short,drop_in_saf_short,48.5317,efficient_turbofan_short,47.756,0.7757,False
+passenger,Eurowings,139,2041,short,drop_in_saf_short,50.2196,efficient_turbofan_short,49.5207,0.6989,False
+passenger,Eurowings,140,2041,short,drop_in_saf_short,45.4217,efficient_turbofan_short,44.5656,0.8562,False
+passenger,Eurowings,141,2041,short,drop_in_saf_short,51.4134,efficient_turbofan_short,50.6579,0.7555,False
+passenger,Eurowings,142,2041,short,drop_in_saf_short,49.4231,efficient_turbofan_short,48.7295,0.6936,False
+passenger,Eurowings,205,2037,medium,efficient_turbofan_medium,106.0582,drop_in_saf_medium,105.2938,0.7644,False
+passenger,Eurowings,206,2037,medium,efficient_turbofan_medium,98.1073,drop_in_saf_medium,97.564,0.5432,False
+passenger,Eurowings,207,2037,medium,efficient_turbofan_medium,88.8479,drop_in_saf_medium,88.5883,0.2596,False
+passenger,Eurowings,208,2037,medium,efficient_turbofan_medium,91.0006,drop_in_saf_medium,90.6374,0.3632,False
+passenger,Eurowings,209,2037,short,efficient_turbofan_short,40.1827,drop_in_saf_short,39.5773,0.6055,False
+passenger,Eurowings,210,2037,medium,efficient_turbofan_medium,111.8117,drop_in_saf_medium,110.9169,0.8947,False
+passenger,Eurowings Discover,143,2038,long,drop_in_saf_long,117.7636,kerosene_long,83.4598,34.3038,False
+passenger,Eurowings Discover,144,2038,long,drop_in_saf_long,58.4716,kerosene_long,31.7549,26.7167,False
+passenger,Eurowings Discover,263,2038,long,drop_in_saf_long,95.1841,kerosene_long,63.7696,31.4145,False
+passenger,Eurowings Discover,264,2038,long,drop_in_saf_long,53.8821,kerosene_long,27.7527,26.1294,False
+passenger,Eurowings Discover,265,2038,long,drop_in_saf_long,54.1416,kerosene_long,27.9789,26.1626,False
+passenger,Eurowings Discover,266,2038,long,drop_in_saf_long,96.9097,kerosene_long,65.2744,31.6353,False
+passenger,Eurowings Discover,267,2038,long,drop_in_saf_long,80.8497,kerosene_long,51.2694,29.5803,False
+passenger,Eurowings Discover,268,2038,long,drop_in_saf_long,52.41,kerosene_long,26.4689,25.9411,False
+passenger,Eurowings Discover,269,2038,long,drop_in_saf_long,58.6415,kerosene_long,31.903,26.7385,False
+passenger,Eurowings Discover,270,2038,long,drop_in_saf_long,40.282,kerosene_long,15.8928,24.3891,False
+passenger,Eurowings Discover,271,2038,long,drop_in_saf_long,56.653,kerosene_long,30.169,26.484,False
+passenger,Eurowings Discover,274,2038,long,drop_in_saf_long,113.0346,kerosene_long,79.3359,33.6987,False
+passenger,Eurowings Discover,275,2038,long,drop_in_saf_long,23.098,kerosene_long,0.9078,22.1902,False
+passenger,Eurowings Discover,276,2038,long,drop_in_saf_long,86.989,kerosene_long,56.6231,30.3659,False
+passenger,Eurowings Discover,380,2041,short,drop_in_saf_short,-17.9417,efficient_turbofan_short,-20.0108,2.0692,False
+passenger,Eurowings Discover,381,2041,medium,drop_in_saf_medium,20.7834,efficient_turbofan_medium,19.0871,1.6962,False
+passenger,Eurowings Discover,382,2041,short,drop_in_saf_short,-21.8084,efficient_turbofan_short,-24.0915,2.2831,False
+passenger,Eurowings Discover,383,2041,medium,drop_in_saf_medium,23.286,efficient_turbofan_medium,21.6568,1.6291,False
+passenger,Eurowings Discover,384,2041,medium,drop_in_saf_medium,24.2966,efficient_turbofan_medium,22.6946,1.6021,False
+passenger,Eurowings Discover,385,2041,medium,drop_in_saf_medium,23.7161,efficient_turbofan_medium,22.0985,1.6176,False
+passenger,Eurowings Discover,386,2041,medium,drop_in_saf_medium,22.6645,efficient_turbofan_medium,21.0187,1.6458,False
+passenger,Eurowings Discover,387,2041,medium,drop_in_saf_medium,24.4134,efficient_turbofan_medium,22.8145,1.5989,False
+passenger,Eurowings Discover,388,2041,short,drop_in_saf_short,-20.1408,efficient_turbofan_short,-22.3316,2.1909,False
+passenger,Eurowings Discover,389,2041,medium,drop_in_saf_medium,14.1833,efficient_turbofan_medium,12.3102,1.8731,False
+passenger,Eurowings Discover,396,2041,medium,drop_in_saf_medium,23.1188,efficient_turbofan_medium,21.4851,1.6336,False
+passenger,Eurowings Discover,397,2041,medium,drop_in_saf_medium,27.5359,efficient_turbofan_medium,26.0206,1.5153,False
+passenger,Eurowings Discover,398,2041,medium,drop_in_saf_medium,24.2136,efficient_turbofan_medium,22.6093,1.6043,False
+passenger,Eurowings Discover,399,2041,medium,drop_in_saf_medium,29.4142,efficient_turbofan_medium,27.9493,1.4649,False
+passenger,Eurowings Discover,400,2041,medium,drop_in_saf_medium,25.9453,efficient_turbofan_medium,24.3874,1.5579,False
+passenger,Eurowings Discover,401,2041,medium,drop_in_saf_medium,7.6664,efficient_turbofan_medium,5.6187,2.0477,False
+passenger,Eurowings Discover,402,2041,short,drop_in_saf_short,5.7001,efficient_turbofan_short,4.9391,0.761,False
+passenger,Eurowings Discover,403,2041,short,drop_in_saf_short,1.9343,efficient_turbofan_short,0.965,0.9694,False
+passenger,Eurowings Discover,539,2041,long,drop_in_saf_long,80.9577,kerosene_long,52.5881,28.3696,False
+passenger,Eurowings Discover,540,2041,long,drop_in_saf_long,158.0119,kerosene_long,120.2494,37.7625,False
+passenger,German Airways,93,2036,short,drop_in_saf_short,-20.7948,efficient_turbofan_short,-22.7825,1.9876,False
+passenger,German Airways,145,2030,medium,drop_in_saf_medium,36.4994,kerosene_medium,34.3013,2.1981,True
+passenger,German Airways,455,2036,short,drop_in_saf_short,-0.7508,efficient_turbofan_short,-1.4207,0.6699,False
+passenger,German Airways,517,2036,short,drop_in_saf_short,-2.7096,efficient_turbofan_short,-3.5083,0.7987,False
+passenger,German Airways,538,2036,short,drop_in_saf_short,5.3523,efficient_turbofan_short,5.0836,0.2687,False
+passenger,German Airways,541,2036,short,drop_in_saf_short,7.0355,efficient_turbofan_short,6.8775,0.158,False
+passenger,LEAV Aviation,498,2031,medium,drop_in_saf_medium,-2.6869,kerosene_medium,-4.0426,1.3557,True
+passenger,Lufthansa,45,2045,long,drop_in_saf_long,262.4651,kerosene_long (keep),258.1485,4.3166,True
+passenger,Lufthansa,46,2050,long,drop_in_saf_long,207.4358,kerosene_long,183.8662,23.5695,False
+passenger,Lufthansa,47,2050,long,drop_in_saf_long,216.1714,kerosene_long,191.1089,25.0625,False
+passenger,Lufthansa,48,2050,long,drop_in_saf_long,214.7833,kerosene_long,189.9973,24.786,False
+passenger,Lufthansa,49,2049,long,drop_in_saf_long,144.8661,kerosene_long,121.1449,23.7212,False
+passenger,Lufthansa,50,2049,long,drop_in_saf_long,-78.652,kerosene_long,-85.6315,6.9794,False
+passenger,Lufthansa,51,2050,long,drop_in_saf_long,6.7147,kerosene_long,-5.6579,12.3727,False
+passenger,Lufthansa,52,2050,medium,drop_in_saf_medium,-42.6282,kerosene_medium,-42.6367,0.0085,False
+passenger,Lufthansa,53,2049,long,drop_in_saf_long,18.3203,kerosene_long,3.7201,14.6001,False
+passenger,Lufthansa,54,2049,long,drop_in_saf_long,48.619,kerosene_long,32.262,16.3571,False
+passenger,Lufthansa,55,2050,long,drop_in_saf_long,-9.3149,kerosene_long,-20.5206,11.2056,False
+passenger,Lufthansa,56,2050,long,drop_in_saf_long,73.5057,kerosene_long,57.2052,16.3005,False
+passenger,Lufthansa,57,2050,long,drop_in_saf_long,-46.3588,kerosene_long,-54.8044,8.4455,False
+passenger,Lufthansa,58,2050,long,drop_in_saf_long,117.3819,kerosene_long,98.3412,19.0407,False
+passenger,Lufthansa,59,2050,long,drop_in_saf_long,145.5831,kerosene_long,124.1079,21.4752,False
+passenger,Lufthansa,60,2050,long,drop_in_saf_long,100.6148,kerosene_long,82.6386,17.9762,False
+passenger,Lufthansa,61,2050,long,drop_in_saf_long,68.2092,kerosene_long,52.2698,15.9395,False
+passenger,Lufthansa,70,2037,long,drop_in_saf_long,147.4685,kerosene_long,114.4225,33.046,False
+passenger,Lufthansa,71,2037,long,drop_in_saf_long,205.9075,kerosene_long,166.4828,39.4247,False
+passenger,Lufthansa,72,2038,long,drop_in_saf_long,225.0878,kerosene_long,184.5745,40.5133,False
+passenger,Lufthansa,73,2042,long,drop_in_saf_long,232.259,kerosene_long,191.265,40.9941,False
+passenger,Lufthansa,74,2037,long,drop_in_saf_long,226.3028,kerosene_long (keep),224.9672,1.3356,True
+passenger,Lufthansa,75,2038,long,drop_in_saf_long,134.1414,kerosene_long,103.3941,30.7473,False
+passenger,Lufthansa,76,2038,long,drop_in_saf_long,209.801,kerosene_long,171.0468,38.7541,False
+passenger,Lufthansa,77,2038,long,drop_in_saf_long,243.407,kerosene_long,201.1702,42.2368,False
+passenger,Lufthansa,78,2042,long,drop_in_saf_long,201.2806,kerosene_long,163.4422,37.8385,False
+passenger,Lufthansa,79,2042,long,drop_in_saf_long,184.7691,kerosene_long,148.5271,36.242,False
+passenger,Lufthansa,80,2039,long,drop_in_saf_long,154.6512,kerosene_long,122.2229,32.4283,False
+passenger,Lufthansa,81,2039,long,drop_in_saf_long,169.0066,kerosene_long,135.1359,33.8707,False
+passenger,Lufthansa,82,2039,long,drop_in_saf_long,159.2996,kerosene_long,126.481,32.8185,False
+passenger,Lufthansa,83,2040,long,drop_in_saf_long,179.8651,kerosene_long,145.8556,34.0095,False
+passenger,Lufthansa,84,2040,long,drop_in_saf_long,195.9555,kerosene_long,160.3741,35.5814,False
+passenger,Lufthansa,85,2040,long,drop_in_saf_long,180.7913,kerosene_long,146.6965,34.0949,False
+passenger,Lufthansa,86,2040,long,drop_in_saf_long,203.086,kerosene_long,167.0406,36.0455,False
+passenger,Lufthansa,87,2040,long,drop_in_saf_long,193.3938,kerosene_long,158.2537,35.14,False
+passenger,Lufthansa,173,2030,medium,drop_in_saf_medium,136.0665,kerosene_medium,133.0412,3.0253,True
+passenger,Lufthansa,174,2030,medium,drop_in_saf_medium,134.2905,kerosene_medium,131.2411,3.0494,True
+passenger,Lufthansa,175,2030,medium,drop_in_saf_medium,127.5478,kerosene_medium,124.6091,2.9388,True
+passenger,Lufthansa,176,2031,medium,drop_in_saf_medium,135.4155,kerosene_medium,131.7475,3.668,True
+passenger,Lufthansa,177,2031,medium,drop_in_saf_medium,129.0677,kerosene_medium,125.503,3.5647,True
+passenger,Lufthansa,178,2032,medium,drop_in_saf_medium,123.1377,kerosene_medium,119.1642,3.9735,True
+passenger,Lufthansa,179,2032,medium,drop_in_saf_medium,121.5473,kerosene_medium,117.5707,3.9765,True
+passenger,Lufthansa,180,2033,medium,drop_in_saf_medium,109.9559,kerosene_medium,105.7563,4.1996,True
+passenger,Lufthansa,191,2030,medium,drop_in_saf_medium,75.822,kerosene_medium,73.1572,2.6648,True
+passenger,Lufthansa,192,2031,medium,drop_in_saf_medium,68.2161,kerosene_medium,65.1486,3.0675,True
+passenger,Lufthansa,193,2031,medium,drop_in_saf_medium,103.2041,kerosene_medium,99.266,3.938,True
+passenger,Lufthansa,194,2037,short,drop_in_saf_short,27.6996,efficient_turbofan_short,27.1903,0.5093,False
+passenger,Lufthansa,195,2037,short,efficient_turbofan_short,53.9836,drop_in_saf_short,53.2392,0.7444,False
+passenger,Lufthansa,196,2031,medium,drop_in_saf_medium,113.7842,kerosene_medium,109.6023,4.1819,True
+passenger,Lufthansa,197,2031,medium,drop_in_saf_medium,104.0463,kerosene_medium,99.9452,4.1012,True
+passenger,Lufthansa,198,2031,medium,drop_in_saf_medium,99.9442,kerosene_medium,96.033,3.9112,True
+passenger,Lufthansa,199,2031,medium,drop_in_saf_medium,94.7916,kerosene_medium,90.9642,3.8273,True
+passenger,Lufthansa,200,2031,medium,drop_in_saf_medium,84.7898,kerosene_medium,81.2399,3.5498,True
+passenger,Lufthansa,201,2032,medium,drop_in_saf_medium,79.2599,kerosene_medium,75.2536,4.0063,True
+passenger,Lufthansa,202,2037,short,efficient_turbofan_short,45.3008,drop_in_saf_short,44.9706,0.3302,False
+passenger,Lufthansa,203,2037,short,efficient_turbofan_short,57.0195,drop_in_saf_short,56.4134,0.6062,False
+passenger,Lufthansa,204,2032,medium,drop_in_saf_medium,87.1101,kerosene_medium,83.0032,4.1069,True
+passenger,Lufthansa,211,2035,medium,drop_in_saf_medium,77.7629,efficient_turbofan_medium,77.6672,0.0957,True
+passenger,Lufthansa,212,2035,medium,efficient_turbofan_medium,91.8161,drop_in_saf_medium,91.5272,0.2889,True
+passenger,Lufthansa,214,2044,medium,drop_in_saf_medium,93.8137,efficient_turbofan_medium,90.985,2.8288,False
+passenger,Lufthansa,215,2030,medium,drop_in_saf_medium,180.2694,kerosene_medium,174.5689,5.7005,True
+passenger,Lufthansa,216,2030,medium,drop_in_saf_medium,123.4304,kerosene_medium,119.162,4.2684,True
+passenger,Lufthansa,217,2030,medium,drop_in_saf_medium,157.2994,kerosene_medium,152.1898,5.1096,True
+passenger,Lufthansa,218,2031,medium,drop_in_saf_medium,133.3206,kerosene_medium,127.82,5.5006,True
+passenger,Lufthansa,219,2031,medium,drop_in_saf_medium,139.6796,kerosene_medium,133.9816,5.698,True
+passenger,Lufthansa,220,2044,short,drop_in_saf_short,90.3293,kerosene_short (keep),90.1092,0.2201,True
+passenger,Lufthansa,221,2049,short,drop_in_saf_short,1.8772,efficient_turbofan_short,-0.7015,2.5786,False
+passenger,Lufthansa,222,2031,medium,drop_in_saf_medium,168.1016,kerosene_medium,161.5802,6.5214,True
+passenger,Lufthansa,223,2031,medium,drop_in_saf_medium,76.9461,kerosene_medium,73.2392,3.707,True
+passenger,Lufthansa,224,2032,medium,drop_in_saf_medium,146.3515,kerosene_medium,139.422,6.9294,True
+passenger,Lufthansa,225,2049,medium,drop_in_saf_medium,104.2927,efficient_turbofan_medium,102.7802,1.5126,False
+passenger,Lufthansa,226,2049,medium,drop_in_saf_medium,78.2813,efficient_turbofan_medium,76.4283,1.853,False
+passenger,Lufthansa,227,2032,medium,drop_in_saf_medium,100.5102,kerosene_medium,95.2329,5.2773,True
+passenger,Lufthansa,228,2048,medium,drop_in_saf_medium,107.8931,efficient_turbofan_medium,105.8347,2.0584,False
+passenger,Lufthansa,229,2049,medium,drop_in_saf_medium,119.7679,efficient_turbofan_medium,118.4547,1.3132,False
+passenger,Lufthansa,243,2034,long,drop_in_saf_long,96.7332,kerosene_long,73.8301,22.9031,False
+passenger,Lufthansa,244,2034,long,drop_in_saf_long,130.5241,kerosene_long,104.3622,26.1619,False
+passenger,Lufthansa,245,2034,long,drop_in_saf_long,158.72,kerosene_long,130.0627,28.6573,False
+passenger,Lufthansa,246,2034,long,drop_in_saf_long,157.8841,kerosene_long,129.301,28.5831,False
+passenger,Lufthansa,253,2031,medium,drop_in_saf_medium,69.0684,kerosene_medium,66.0818,2.9866,True
+passenger,Lufthansa,254,2046,medium,drop_in_saf_medium,-9.8612,kerosene_medium,-11.7814,1.9202,False
+passenger,Lufthansa,272,2038,long,drop_in_saf_long,176.3995,kerosene_long,142.5065,33.893,False
+passenger,Lufthansa,273,2033,long,drop_in_saf_long,141.0215,kerosene_long,117.3148,23.7067,False
+passenger,Lufthansa,277,2039,long,drop_in_saf_long,124.321,kerosene_long,96.3024,28.0186,False
+passenger,Lufthansa,290,2035,long,drop_in_saf_long,268.473,kerosene_long,220.1794,48.2936,False
+passenger,Lufthansa,291,2035,long,drop_in_saf_long,199.4012,kerosene_long,159.1554,40.2458,False
+passenger,Lufthansa,292,2039,long,drop_in_saf_long,219.8959,kerosene_long,181.791,38.1049,False
+passenger,Lufthansa,293,2036,long,drop_in_saf_long,178.0891,kerosene_long,141.3032,36.7859,False
+passenger,Lufthansa,294,2039,long,drop_in_saf_long,204.6332,kerosene_long,168.0019,36.6313,False
+passenger,Lufthansa,295,2039,long,drop_in_saf_long,140.5209,kerosene_long,110.2778,30.2431,False
+passenger,Lufthansa,296,2039,long,drop_in_saf_long,277.6544,kerosene_long,233.6276,44.0267,False
+passenger,Lufthansa,297,2039,long,drop_in_saf_long,232.9065,kerosene_long,193.4453,39.4612,False
+passenger,Lufthansa,299,2048,short,drop_in_saf_short,76.1917,efficient_turbofan_short,74.149,2.0427,False
+passenger,Lufthansa,308,2048,short,drop_in_saf_short,106.7718,efficient_turbofan_short,105.2202,1.5516,False
+passenger,Lufthansa,309,2048,short,drop_in_saf_short,91.953,efficient_turbofan_short,90.2226,1.7304,False
+passenger,Lufthansa,310,2048,short,drop_in_saf_short,82.7935,efficient_turbofan_short,80.8184,1.9751,False
+passenger,Lufthansa,312,2048,short,drop_in_saf_short,54.5806,efficient_turbofan_short,52.3247,2.2559,False
+passenger,Lufthansa,313,2048,short,drop_in_saf_short,-0.5815,efficient_turbofan_short,-3.5353,2.9538,False
+passenger,Lufthansa,315,2048,short,drop_in_saf_short,100.7344,efficient_turbofan_short,99.0786,1.6559,False
+passenger,Lufthansa,317,2048,short,drop_in_saf_short,95.3701,efficient_turbofan_short,93.6622,1.708,False
+passenger,Lufthansa,318,2030,medium,drop_in_saf_medium,104.2532,kerosene_medium,101.0467,3.2065,True
+passenger,Lufthansa,319,2030,medium,drop_in_saf_medium,153.302,kerosene_medium,148.8543,4.4476,True
+passenger,Lufthansa,320,2030,medium,drop_in_saf_medium,96.4091,kerosene_medium,93.3628,3.0463,True
+passenger,Lufthansa,321,2031,medium,drop_in_saf_medium,130.5613,kerosene_medium,125.9985,4.5628,True
+passenger,Lufthansa,322,2030,medium,drop_in_saf_medium,140.8245,kerosene_medium,136.7579,4.0666,True
+passenger,Lufthansa,323,2050,short,drop_in_saf_short,14.7423,efficient_turbofan_short,12.8281,1.9142,False
+passenger,Lufthansa,324,2050,short,drop_in_saf_short,-2.7916,efficient_turbofan_short,-5.1348,2.3432,False
+passenger,Lufthansa,326,2041,short,drop_in_saf_short,71.3881,efficient_turbofan_short,70.3438,1.0443,False
+passenger,Lufthansa,327,2041,short,drop_in_saf_short,74.1826,efficient_turbofan_short,73.2593,0.9233,False
+passenger,Lufthansa,329,2037,short,efficient_turbofan_short,59.0399,drop_in_saf_short,58.5838,0.4561,False
+passenger,Lufthansa,330,2037,short,drop_in_saf_short,33.0928,efficient_turbofan_short,32.5821,0.5107,False
+passenger,Lufthansa,333,2037,short,efficient_turbofan_short,52.3618,drop_in_saf_short,51.996,0.3657,False
+passenger,Lufthansa,334,2037,short,efficient_turbofan_short,54.1893,drop_in_saf_short,53.8096,0.3798,False
+passenger,Lufthansa,335,2037,short,drop_in_saf_short,44.8329,efficient_turbofan_short,44.829,0.004,False
+passenger,Lufthansa,336,2037,short,efficient_turbofan_short,47.8178,drop_in_saf_short,47.7695,0.0483,False
+passenger,Lufthansa,358,2037,short,efficient_turbofan_short,47.6399,drop_in_saf_short,47.3579,0.282,False
+passenger,Lufthansa,359,2037,short,efficient_turbofan_short,46.5891,drop_in_saf_short,46.3434,0.2457,False
+passenger,Lufthansa,360,2030,medium,drop_in_saf_medium,114.6563,kerosene_medium,111.1449,3.5114,True
+passenger,Lufthansa,361,2037,short,drop_in_saf_short,39.1534,efficient_turbofan_short,39.0898,0.0636,False
+passenger,Lufthansa,362,2037,short,efficient_turbofan_short,51.9564,drop_in_saf_short,51.4441,0.5123,False
+passenger,Lufthansa,363,2030,medium,drop_in_saf_medium,115.7257,kerosene_medium,112.1806,3.5452,True
+passenger,Lufthansa,364,2034,medium,drop_in_saf_medium,91.9014,kerosene_medium,86.8302,5.0712,True
+passenger,Lufthansa,365,2034,medium,drop_in_saf_medium,104.5624,kerosene_medium,98.9994,5.563,True
+passenger,Lufthansa,366,2041,short,drop_in_saf_short,66.0607,efficient_turbofan_short,65.1433,0.9174,False
+passenger,Lufthansa,367,2041,short,drop_in_saf_short,71.8108,efficient_turbofan_short,71.0866,0.7242,False
+passenger,Lufthansa,368,2034,medium,drop_in_saf_medium,95.5285,kerosene_medium,90.0209,5.5076,True
+passenger,Lufthansa,369,2034,medium,drop_in_saf_medium,92.8217,kerosene_medium,87.5929,5.2288,True
+passenger,Lufthansa,370,2035,medium,efficient_turbofan_medium,96.3241,drop_in_saf_medium,96.2742,0.0498,True
+passenger,Lufthansa,371,2035,medium,efficient_turbofan_medium,95.3211,drop_in_saf_medium,95.2923,0.0287,True
+passenger,Lufthansa,372,2035,medium,drop_in_saf_medium,89.0709,efficient_turbofan_medium,88.9097,0.1612,True
+passenger,Lufthansa,373,2035,medium,efficient_turbofan_medium,110.6627,drop_in_saf_medium,110.3562,0.3065,True
+passenger,Lufthansa,374,2035,medium,efficient_turbofan_medium,113.2602,drop_in_saf_medium,112.8586,0.4016,True
+passenger,Lufthansa,375,2035,medium,efficient_turbofan_medium,118.1305,drop_in_saf_medium,117.578,0.5526,True
+passenger,Lufthansa,376,2041,short,drop_in_saf_short,82.3065,efficient_turbofan_short,81.7654,0.5412,False
+passenger,Lufthansa,377,2041,short,drop_in_saf_short,80.8417,efficient_turbofan_short,80.2374,0.6043,False
+passenger,Lufthansa,378,2041,short,drop_in_saf_short,87.2208,efficient_turbofan_short,86.8017,0.4191,False
+passenger,Lufthansa,379,2041,short,drop_in_saf_short,69.0954,efficient_turbofan_short,68.2547,0.8407,False
+passenger,Lufthansa,390,2043,long,drop_in_saf_long,405.2024,kerosene_long (keep),386.6085,18.594,True
+passenger,Lufthansa,391,2043,long,drop_in_saf_long,411.2307,kerosene_long (keep),391.6808,19.5498,True
+passenger,Lufthansa,392,2039,long,drop_in_saf_long,351.1516,kerosene_long (keep),340.7488,10.4027,True
+passenger,Lufthansa,393,2039,long,drop_in_saf_long,332.9214,kerosene_long (keep),324.3644,8.557,True
+passenger,Lufthansa,394,2045,long,drop_in_saf_long,398.0644,kerosene_long (keep),375.9515,22.1129,True
+passenger,Lufthansa,395,2041,short,drop_in_saf_short,78.7039,efficient_turbofan_short,78.3192,0.3847,False
+passenger,Lufthansa,404,2041,short,drop_in_saf_short,66.939,efficient_turbofan_short,66.2661,0.6728,False
+passenger,Lufthansa,405,2041,short,drop_in_saf_short,69.054,efficient_turbofan_short,68.4543,0.5997,False
+passenger,Lufthansa,406,2042,long,drop_in_saf_long,135.0567,kerosene_long,104.4046,30.6521,False
+passenger,Lufthansa,407,2042,long,drop_in_saf_long,110.9281,kerosene_long,82.8119,28.1162,False
+passenger,Lufthansa,408,2042,long,drop_in_saf_long,89.7095,kerosene_long,63.8431,25.8665,False
+passenger,Lufthansa,409,2048,long,drop_in_saf_long,182.2692,kerosene_long,151.563,30.7062,False
+passenger,Lufthansa,410,2048,long,drop_in_saf_long,226.2812,kerosene_long,191.7415,34.5397,False
+passenger,Lufthansa,411,2038,long,drop_in_saf_long,233.4359,kerosene_long (keep),232.5129,0.923,True
+passenger,Lufthansa,412,2038,long,drop_in_saf_long,227.6736,kerosene_long (keep),227.3855,0.2881,True
+passenger,Lufthansa,413,2043,long,drop_in_saf_long,248.6004,kerosene_long,204.6491,43.9513,False
+passenger,Lufthansa,414,2043,long,drop_in_saf_long,221.7146,kerosene_long (keep),221.1405,0.574,True
+passenger,Lufthansa,415,2043,long,drop_in_saf_long,243.9894,kerosene_long (keep),240.8287,3.1608,True
+passenger,Lufthansa,416,2043,long,drop_in_saf_long,195.3749,kerosene_long,157.1852,38.1897,False
+passenger,Lufthansa,417,2044,long,drop_in_saf_long,223.9601,kerosene_long,181.7108,42.2493,False
+passenger,Lufthansa,418,2043,long,drop_in_saf_long,229.6984,kerosene_long (keep),228.2844,1.4141,True
+passenger,Lufthansa,419,2043,long,drop_in_saf_long,280.5734,kerosene_long (keep),273.6467,6.9266,True
+passenger,Lufthansa,420,2039,long,drop_in_saf_long,239.5104,kerosene_long (keep),239.1435,0.367,True
+passenger,Lufthansa,421,2045,long,drop_in_saf_long,160.5062,kerosene_long,124.3744,36.1319,False
+passenger,Lufthansa,422,2045,long,drop_in_saf_long,206.2789,kerosene_long,165.027,41.2519,False
+passenger,Lufthansa,423,2043,long,drop_in_saf_long,378.8682,kerosene_long (keep),362.1072,16.761,True
+passenger,Lufthansa,424,2043,long,drop_in_saf_long,367.8619,kerosene_long (keep),352.2205,15.6415,True
+passenger,Lufthansa,425,2044,long,drop_in_saf_long,321.4748,kerosene_long (keep),309.1138,12.361,True
+passenger,Lufthansa,426,2044,long,drop_in_saf_long,325.9532,kerosene_long (keep),313.2576,12.6955,True
+passenger,Lufthansa,427,2044,long,drop_in_saf_long,345.0236,kerosene_long (keep),330.2213,14.8023,True
+passenger,Lufthansa,428,2044,long,drop_in_saf_long,354.1496,kerosene_long (keep),338.4802,15.6694,True
+passenger,Lufthansa,429,2044,long,drop_in_saf_long,338.7528,kerosene_long (keep),324.6413,14.1115,True
+passenger,Lufthansa,430,2044,long,drop_in_saf_long,366.9739,kerosene_long (keep),349.8268,17.1472,True
+passenger,Lufthansa,431,2044,long,drop_in_saf_long,370.5793,kerosene_long (keep),353.0094,17.5699,True
+passenger,Lufthansa,432,2030,medium,drop_in_saf_medium,125.8229,kerosene_medium,122.6506,3.1724,True
+passenger,Lufthansa,433,2030,medium,drop_in_saf_medium,122.3361,kerosene_medium,119.2752,3.0609,True
+passenger,Lufthansa,434,2030,medium,drop_in_saf_medium,117.8231,kerosene_medium,114.731,3.0921,True
+passenger,Lufthansa,435,2030,medium,drop_in_saf_medium,113.1228,kerosene_medium,110.2267,2.8961,True
+passenger,Lufthansa,436,2030,medium,drop_in_saf_medium,131.1036,kerosene_medium,127.836,3.2676,True
+passenger,Lufthansa,437,2030,medium,drop_in_saf_medium,116.5737,kerosene_medium,113.6038,2.9698,True
+passenger,Lufthansa,438,2030,medium,drop_in_saf_medium,124.9592,kerosene_medium,121.7875,3.1716,True
+passenger,Lufthansa,439,2030,medium,drop_in_saf_medium,119.4385,kerosene_medium,116.3892,3.0494,True
+passenger,Lufthansa,440,2031,medium,drop_in_saf_medium,115.8325,kerosene_medium,112.2286,3.6038,True
+passenger,Lufthansa,441,2031,medium,drop_in_saf_medium,119.5044,kerosene_medium,115.7745,3.7299,True
+passenger,Lufthansa,442,2032,medium,drop_in_saf_medium,108.9901,kerosene_medium,104.8325,4.1577,True
+passenger,Lufthansa,443,2041,short,drop_in_saf_short,86.398,efficient_turbofan_short,85.9905,0.4075,False
+passenger,Lufthansa,444,2041,short,drop_in_saf_short,80.0857,efficient_turbofan_short,79.4703,0.6155,False
+passenger,Lufthansa,445,2033,medium,drop_in_saf_medium,121.6604,kerosene_medium,116.2216,5.4388,True
+passenger,Lufthansa,446,2041,short,drop_in_saf_short,80.1509,efficient_turbofan_short,79.503,0.6479,False
+passenger,Lufthansa,447,2041,short,drop_in_saf_short,78.33,efficient_turbofan_short,77.7315,0.5985,False
+passenger,Lufthansa,448,2041,short,drop_in_saf_short,66.48,efficient_turbofan_short,65.5453,0.9348,False
+passenger,Lufthansa,449,2041,short,drop_in_saf_short,79.9781,efficient_turbofan_short,79.2939,0.6842,False
+passenger,Lufthansa,450,2033,medium,drop_in_saf_medium,118.3003,kerosene_medium,113.1957,5.1046,True
+passenger,Lufthansa,451,2034,medium,drop_in_saf_medium,117.5138,kerosene_medium,111.4129,6.1009,True
+passenger,Lufthansa,452,2034,medium,drop_in_saf_medium,50.7254,kerosene_medium,46.8917,3.8337,True
+passenger,Lufthansa,453,2034,medium,drop_in_saf_medium,96.8732,kerosene_medium,91.5961,5.2771,True
+passenger,Lufthansa CityLine,247,2050,short,drop_in_saf_short,26.1732,efficient_turbofan_short,25.0279,1.1453,False
+passenger,Lufthansa CityLine,248,2050,short,drop_in_saf_short,22.9571,efficient_turbofan_short,21.7036,1.2535,False
+passenger,Lufthansa CityLine,249,2050,short,drop_in_saf_short,39.1464,efficient_turbofan_short,38.4377,0.7087,False
+passenger,Lufthansa CityLine,250,2048,short,drop_in_saf_short,28.6509,efficient_turbofan_short,26.4468,2.2041,False
+passenger,Lufthansa CityLine,251,2048,short,drop_in_saf_short,33.8301,efficient_turbofan_short,31.7187,2.1115,False
+passenger,Lufthansa CityLine,252,2048,short,drop_in_saf_short,15.4478,efficient_turbofan_short,13.0076,2.4402,False
+passenger,Lufthansa CityLine,255,2048,short,drop_in_saf_short,38.4088,efficient_turbofan_short,36.3793,2.0296,False
+passenger,Lufthansa CityLine,256,2048,short,drop_in_saf_short,37.1213,efficient_turbofan_short,35.0687,2.0526,False
+passenger,Lufthansa CityLine,257,2048,short,drop_in_saf_short,52.5906,efficient_turbofan_short,50.8147,1.7759,False
+passenger,Lufthansa CityLine,258,2048,short,drop_in_saf_short,31.9378,efficient_turbofan_short,29.7925,2.1453,False
+passenger,Lufthansa CityLine,259,2048,short,drop_in_saf_short,26.1375,efficient_turbofan_short,23.8885,2.249,False
+passenger,Lufthansa CityLine,260,2050,short,drop_in_saf_short,37.5857,efficient_turbofan_short,36.8245,0.7613,False
+passenger,Lufthansa CityLine,261,2050,short,drop_in_saf_short,40.183,efficient_turbofan_short,39.5091,0.6739,False
+passenger,Lufthansa CityLine,262,2050,short,drop_in_saf_short,56.0684,efficient_turbofan_short,55.9291,0.1393,False
+passenger,Sundair,519,2031,medium,drop_in_saf_medium,-22.3596,kerosene_medium,-23.0505,0.6908,False
+passenger,Sundair,520,2031,medium,drop_in_saf_medium,-18.9699,kerosene_medium,-19.7753,0.8054,False
+passenger,TUIfly,34,2035,medium,drop_in_saf_medium,50.4991,efficient_turbofan_medium,50.3278,0.1714,False
+passenger,TUIfly,35,2039,medium,drop_in_saf_medium,28.8905,efficient_turbofan_medium,27.4733,1.4172,False
+passenger,TUIfly,36,2039,medium,drop_in_saf_medium,47.9738,efficient_turbofan_medium,47.0845,0.8894,False
+passenger,TUIfly,37,2039,medium,drop_in_saf_medium,39.5386,efficient_turbofan_medium,38.4159,1.1227,False
+passenger,TUIfly,38,2039,medium,drop_in_saf_medium,45.7873,efficient_turbofan_medium,44.8375,0.9498,False
+passenger,TUIfly,166,2034,medium,drop_in_saf_medium,45.0901,kerosene_medium,40.3681,4.722,False
+passenger,TUIfly,475,2047,medium,drop_in_saf_medium,30.8114,efficient_turbofan_medium,27.8297,2.9817,False
+passenger,TUIfly,476,2044,medium,drop_in_saf_medium,25.6209,efficient_turbofan_medium,22.5293,3.0916,False
+passenger,TUIfly,477,2048,medium,drop_in_saf_medium,20.8767,efficient_turbofan_medium,18.0854,2.7913,False
+passenger,TUIfly,478,2050,medium,drop_in_saf_medium,-32.704,kerosene_medium,-33.2175,0.5135,False
+passenger,TUIfly,479,2048,medium,drop_in_saf_medium,37.3608,efficient_turbofan_medium,34.7271,2.6337,False
+passenger,TUIfly,480,2044,medium,drop_in_saf_medium,24.3484,efficient_turbofan_medium,21.2511,3.0973,False
+passenger,TUIfly,481,2048,medium,drop_in_saf_medium,27.4351,efficient_turbofan_medium,24.7065,2.7286,False
+passenger,TUIfly,482,2048,medium,drop_in_saf_medium,24.6811,efficient_turbofan_medium,21.9261,2.7549,False
+passenger,TUIfly,528,2039,medium,drop_in_saf_medium,36.4745,efficient_turbofan_medium,35.2671,1.2074,False
+passenger,TUIfly,529,2031,medium,drop_in_saf_medium,55.9663,kerosene_medium,52.6283,3.3381,False
+passenger,TUIfly,530,2036,medium,drop_in_saf_medium,35.5863,efficient_turbofan_medium,34.7719,0.8145,False
+passenger,TUIfly,531,2039,medium,drop_in_saf_medium,27.486,efficient_turbofan_medium,26.0299,1.456,False
+passenger,TUIfly,532,2040,medium,drop_in_saf_medium,41.8235,efficient_turbofan_medium,40.6017,1.2218,False
+passenger,TUIfly,533,2040,medium,drop_in_saf_medium,35.3552,efficient_turbofan_medium,33.9669,1.3883,False
+passenger,TUIfly,534,2032,medium,drop_in_saf_medium,53.2875,kerosene_medium,49.4486,3.8388,False
+passenger,TUIfly,535,2038,medium,drop_in_saf_medium,43.8031,efficient_turbofan_medium,42.9585,0.8445,False
+passenger,Universal Sky Carrier,242,2037,long,drop_in_saf_long,-119.2436,kerosene_long,-123.1644,3.9208,False
+cargo,AeroLogic,1,2039,long,drop_in_saf_freight_long,-319.5133,kerosene_freight_long (keep),-322.5111,2.9979,True
+cargo,AeroLogic,2,2042,long,drop_in_saf_freight_long,-293.9301,kerosene_freight_long,-357.9767,64.0467,False
+cargo,AeroLogic,5,2040,long,drop_in_saf_freight_long,-310.1475,kerosene_freight_long (keep),-319.732,9.5845,True
+cargo,AeroLogic,6,2040,long,drop_in_saf_freight_long,-311.2077,kerosene_freight_long (keep),-314.5169,3.3092,True
+cargo,AeroLogic,7,2041,long,drop_in_saf_freight_long,-300.7649,kerosene_freight_long (keep),-308.2651,7.5001,True
+cargo,AeroLogic,8,2041,long,drop_in_saf_freight_long,-299.7889,kerosene_freight_long (keep),-310.4547,10.6658,True
+cargo,AeroLogic,11,2049,long,drop_in_saf_freight_long,-253.692,kerosene_freight_long (keep),-255.3812,1.6892,True
+cargo,AeroLogic,14,2050,long,drop_in_saf_freight_long,-247.3683,kerosene_freight_long (keep),-248.5516,1.1833,True
+cargo,AeroLogic,18,2030,long,drop_in_saf_freight_long,-338.7148,kerosene_freight_long,-372.6626,33.9478,False
+cargo,AeroLogic,18,2031,long,drop_in_saf_freight_long,-340.8175,kerosene_freight_long,-380.6234,39.8059,False
+cargo,AeroLogic,18,2033,long,drop_in_saf_freight_long,-346.1521,kerosene_freight_long,-397.4879,51.3359,False
+cargo,AeroLogic,18,2034,long,drop_in_saf_freight_long,-347.7156,kerosene_freight_long,-406.4188,58.7032,False
+cargo,AeroLogic,18,2035,long,drop_in_saf_freight_long,-348.3005,kerosene_freight_long,-415.7937,67.4933,False
+cargo,DHL,94,2043,long,drop_in_saf_freight_long,-205.0553,kerosene_freight_long,-250.4813,45.426,False
+cargo,DHL,102,2031,long,drop_in_saf_freight_long,-293.3113,kerosene_freight_long,-301.7493,8.438,False
+cargo,DHL,454,2047,long,drop_in_saf_freight_long,-179.5603,kerosene_freight_long,-227.9613,48.401,False
+cargo,DHL,457,2047,medium,hydrogen_freight_medium,-89.0332,kerosene_freight_medium (keep),-102.3655,13.3323,True
+cargo,DHL,458,2050,medium,drop_in_saf_freight_medium,-97.9282,hydrogen_freight_medium,-100.7489,2.8207,False
+cargo,DHL,459,2050,medium,drop_in_saf_freight_medium,-98.0825,hydrogen_freight_medium,-100.3806,2.2981,False
+cargo,DHL,472,2047,medium,hydrogen_freight_medium,-90.8201,kerosene_freight_medium (keep),-99.8823,9.0622,True
+cargo,DHL,473,2047,medium,hydrogen_freight_medium,-89.8883,kerosene_freight_medium (keep),-101.1773,11.289,True
+cargo,DHL,474,2045,long,drop_in_saf_freight_long,-185.8677,kerosene_freight_long,-237.8875,52.0198,False
+cargo,DHL,543,2030,medium,hydrogen_freight_medium,-101.807,drop_in_saf_freight_medium,-107.3288,5.5218,False
+cargo,DHL,543,2031,medium,hydrogen_freight_medium,-101.645,drop_in_saf_freight_medium,-107.5404,5.8954,False
+cargo,DHL,543,2032,medium,hydrogen_freight_medium,-101.4891,drop_in_saf_freight_medium,-107.7935,6.3044,False
+cargo,DHL,543,2033,medium,hydrogen_freight_medium,-101.3394,drop_in_saf_freight_medium,-108.0772,6.7378,False
+cargo,DHL,543,2034,medium,hydrogen_freight_medium,-101.1963,drop_in_saf_freight_medium,-108.2346,7.0383,False
+cargo,DHL,543,2035,medium,hydrogen_freight_medium,-101.0598,drop_in_saf_freight_medium,-108.2934,7.2336,False
+cargo,DHL,543,2047,medium,drop_in_saf_freight_medium,-98.4033,hydrogen_freight_medium,-99.5843,1.181,False
+cargo,Lufthansa Cargo,462,2047,long,drop_in_saf_freight_long,-287.9877,kerosene_freight_long,-325.3106,37.323,False
+cargo,Lufthansa Cargo,463,2047,long,drop_in_saf_freight_long,-286.559,kerosene_freight_long,-325.436,38.8769,False
+cargo,Lufthansa Cargo,464,2048,long,drop_in_saf_freight_long,-281.5036,kerosene_freight_long,-322.8395,41.3359,False
+cargo,Lufthansa Cargo,469,2031,long,drop_in_saf_freight_long,-331.3117,kerosene_freight_long,-350.6836,19.3719,False
+cargo,Lufthansa Cargo,469,2034,long,drop_in_saf_freight_long,-334.6687,kerosene_freight_long,-363.2372,28.5684,False
+maritime,C-P.Offen,25,2030,deepsea,lng_deepsea,103.1873,marine_diesel_deepsea,98.6549,4.5325,False
+maritime,C-P.Offen,26,2030,deepsea,lng_deepsea,86.1377,marine_diesel_deepsea,83.768,2.3698,False
+maritime,CPO Cadiz Offen Reederei,35,2036,deepsea,lng_deepsea,-57.6343,marine_diesel_deepsea,-58.1982,0.5639,False
+maritime,CPO Genova Offen Reederei,2,2035,deepsea,lng_deepsea,101.8299,marine_diesel_deepsea,99.6593,2.1705,False
+maritime,E-Ship 1 GmbH & Co KG,44,2035,regional,lng_regional,130.594,marine_diesel_regional,128.5083,2.0857,False
+maritime,German Tanker Shipping GmbH,115,2032,regional,hydrogen_regional,154.8118,lng_regional,132.0289,22.7829,False
+maritime,German Tanker Shipping GmbH,124,2039,regional,hydrogen_regional,167.2427,lng_regional (keep),152.7818,14.4609,True
+maritime,H-P.Wegener,52,2036,regional,hydrogen_regional,47.0208,lng_regional (keep),39.2769,7.7439,True
+maritime,HLL Heavy Lift Svenja,43,2035,regional,lng_regional,16.5361,marine_diesel_regional,14.3288,2.2074,False
+maritime,Hapag-Lloyd AG,11,2037,deepsea,lng_deepsea,89.3052,marine_diesel_deepsea,88.7804,0.5247,False
+maritime,Norddeich Schiffahrts GmbH,51,2031,regional,lng_regional,48.3086,marine_diesel_regional (keep),47.8604,0.4482,True
+maritime,Norddeich Schiffahrts GmbH,51,2041,regional,hydrogen_regional,57.569,lng_regional (keep),50.4292,7.1398,True
+maritime,"Reederei Jurgen Ohle KG ms ""Hanni""",53,2036,regional,hydrogen_regional,13.0673,lng_regional (keep),12.7581,0.3092,True
+maritime,SAL Shipping UG (haftungsbeschrankt) & Co. KG MS “TRINA”,128,2033,regional,lng_regional,14.8867,marine_diesel_regional,13.4282,1.4585,False
+maritime,Seapike GmbH & Co KG,38,2034,regional,hydrogen_regional,110.5831,marine_diesel_regional,86.8045,23.7786,False
+maritime,Steingrund Schiffahrts GmbH,50,2031,regional,lng_regional,65.7823,marine_diesel_regional (keep),64.4082,1.3741,True
+maritime,"TMS "" Seacod"" GmbH & Co KG",71,2031,regional,lng_regional,157.0949,marine_diesel_regional,156.4076,0.6873,False
+maritime,"TMS "" Seacod"" GmbH & Co KG",71,2041,regional,hydrogen_regional,168.8867,lng_regional (keep),158.3059,10.5808,True
+maritime,"TMS ""SEASHARK"" GmbH & CO. KG",113,2039,regional,hydrogen_regional,82.0469,lng_regional (keep),73.125,8.9219,True
+maritime,"TMS ""SEATROUT"" GmbH & CO. KG",114,2041,regional,hydrogen_regional,107.8289,marine_diesel_regional (keep),99.7475,8.0814,True
+maritime,"TMS ""Seaconger"" GmbH & Co KG",40,2030,regional,lng_regional,147.2593,marine_diesel_regional,145.409,1.8503,False
+maritime,"TMS ""Seaconger"" GmbH & Co KG",40,2040,regional,hydrogen_regional,158.9603,lng_regional (keep),143.9102,15.0501,True
+maritime,"TMS ""Seasprat"" GmbH & Co. KG",72,2032,regional,hydrogen_regional,102.3759,marine_diesel_regional,85.063,17.313,False
+maritime,Vasi Moon Sg Co Ltd,41,2036,regional,hydrogen_regional,77.4467,lng_regional (keep),68.3926,9.0541,True
+maritime,Vega Scorpio Schifffahrts,47,2030,regional,lng_regional,54.4175,marine_diesel_regional (keep),53.2279,1.1897,True
+maritime,Vega Scorpio Schifffahrts,47,2040,regional,hydrogen_regional,68.2069,lng_regional (keep),54.25,13.9569,True
+maritime,VestVind II GmbH & Co KG,49,2040,regional,hydrogen_regional,13.3196,marine_diesel_regional (keep),3.4449,9.8747,True
+maritime,Vitamodo Scheepsbeheer BV,74,2036,regional,hydrogen_regional,63.0619,lng_regional (keep),47.6177,15.4442,True
+maritime,"ms ""Neubau 1179""",48,2036,regional,hydrogen_regional,54.5897,lng_regional (keep),39.0427,15.547,True

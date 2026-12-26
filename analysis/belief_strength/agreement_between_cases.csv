@@ -1,0 +1,28 @@
+sector,eps,cases,assets,same_in_every_year,same_in_every_year_pct,same_2035_pct,same_2040_pct,same_2045_pct,same_2050_pct,same_mean_2030_2050_pct
+passenger,0.3,six AN cases,474,379,80.0,99.2,97.3,86.3,84.2,93.0
+passenger,0.3,five AN cases without AN-ExPol,474,448,94.5,99.2,98.5,94.9,95.6,97.4
+passenger,0.3,all eight cases,474,324,68.4,96.6,92.0,78.5,80.8,88.8
+passenger,0.5,six AN cases,474,351,74.1,98.3,95.4,83.8,81.0,91.3
+passenger,0.5,five AN cases without AN-ExPol,474,426,89.9,98.3,96.4,92.2,93.7,95.7
+passenger,0.5,all eight cases,474,314,66.2,96.6,92.0,77.8,78.7,88.3
+passenger,0.7,six AN cases,474,310,65.4,96.8,92.2,77.0,76.4,87.7
+passenger,0.7,five AN cases without AN-ExPol,474,402,84.8,97.7,95.1,88.0,92.8,94.0
+passenger,0.7,all eight cases,474,294,62.0,95.8,89.9,74.7,74.7,86.1
+cargo,0.3,six AN cases,100,96,96.0,100.0,99.0,100.0,99.0,99.4
+cargo,0.3,five AN cases without AN-ExPol,100,99,99.0,100.0,100.0,100.0,99.0,99.8
+cargo,0.3,all eight cases,100,88,88.0,100.0,94.9,99.0,95.0,98.2
+cargo,0.5,six AN cases,99,80,80.8,94.8,91.8,94.8,88.9,93.8
+cargo,0.5,five AN cases without AN-ExPol,100,93,93.0,100.0,98.0,100.0,95.0,99.3
+cargo,0.5,all eight cases,99,79,79.8,94.8,89.7,93.8,88.9,93.2
+cargo,0.7,six AN cases,99,80,80.8,94.8,91.8,94.8,88.9,93.8
+cargo,0.7,five AN cases without AN-ExPol,100,95,95.0,100.0,100.0,100.0,95.0,99.6
+cargo,0.7,all eight cases,99,79,79.8,94.8,89.7,93.8,88.9,93.2
+maritime,0.3,six AN cases,131,126,96.2,96.2,96.2,97.7,97.7,97.2
+maritime,0.3,five AN cases without AN-ExPol,131,130,99.2,99.2,99.2,99.2,99.2,99.4
+maritime,0.3,all eight cases,131,120,91.6,94.7,92.4,93.9,93.9,94.1
+maritime,0.5,six AN cases,131,117,89.3,93.9,93.9,95.4,94.7,94.3
+maritime,0.5,five AN cases without AN-ExPol,131,128,97.7,99.2,98.5,98.5,98.5,98.6
+maritime,0.5,all eight cases,131,115,87.8,93.1,92.4,93.9,93.1,93.2
+maritime,0.7,six AN cases,131,113,86.3,92.4,92.4,93.9,93.1,92.9
+maritime,0.7,five AN cases without AN-ExPol,131,125,95.4,98.5,96.2,96.2,96.2,97.0
+maritime,0.7,all eight cases,131,113,86.3,92.4,92.4,93.9,93.1,92.9

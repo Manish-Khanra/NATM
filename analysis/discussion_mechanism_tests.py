@@ -1,7 +1,9 @@
-"""Decision-level tests behind the Discussion chapter. Usage (from repo root): python analysis/discussion_mechanism_tests.py {passenger|cargo|maritime}"""
+"""Decision-level tests behind the Discussion chapter. Usage (from repo root): python analysis/discussion_mechanism_tests.py {passenger|cargo|maritime}
+Only decisions of the analysis period (FIRST_YEAR to 2050) are counted."""
 import sys
 import glob
 import numpy as np, pandas as pd
+from transport_energy import FIRST_YEAR
 CASES={'AN-Mix':'technologiemix-risk-neutral','AN-Elec':'fokusstrom-risk-neutral','AN-H2':'fokush2-risk-neutral',
 'AN-LowDem':'nachfrageniedrig-risk-neutral','AN-HighDem':'hohenachfrage-risk-neutral','AN-ExPol':'aktuellepolitiken-risk-neutral',
 'WC-mean':'worstcasemean-risk-averse','WC-ES':'worstcasetailrisk-risk-averse'}
@@ -14,6 +16,7 @@ def fam(t):
     return t
 def load(s,c):
     f=pd.read_csv(glob.glob(path(s,c)+'*robust_frontier.csv')[0],usecols=['year','asset_id','operator_name','segment','action','candidate_technology','scenario_id','candidate_npv','selected_flag'])
+    f=f[f.year>=FIRST_YEAR].copy()
     f['cand']=f.candidate_technology+np.where(f.action=='continue_current','::continue','')
     f['asset_id']=f.asset_id.astype(str)
     return f
@@ -50,7 +53,7 @@ for c in ['WC-mean','WC-ES']:
 # nodes where worst pathway differs across candidates
 w=W['WC-mean']; ww=w.idxmin(axis=1); p('nodes where all candidates share worst pathway:',round((ww.groupby(level=[0,1,2]).nunique()==1).mean(),4))
 # minimax regret at the WC-mean nodes, conversion decisions
-r=w.groupby(level=[0,1,2]).transform('max')-w; mr=ch(-r.max(axis=1)); wc=ch(w.min(axis=1)); wm=ch(w@P['B_HoheNachfrage'].reindex(w.columns))
+r=w.groupby(level=[0,1,2]).transform('max')-w; mr=ch(-r.max(axis=1)); wc=ch(w.min(axis=1)); wm=S['WC-mean'].reindex(wc.index) # the options worst-case mean actually chose
 conv=lambda h:(~h.str.contains('continue')&(h.map(fam)!=foss)).sum()
 p('belief WC-mean effectively uses: share of nodes per worst pathway of the chosen option', w.min(axis=1).pipe(lambda m: w.idxmin(axis=1)).loc[pd.MultiIndex.from_tuples([(*k,v) for k,v in wm.items()])].value_counts(normalize=True).round(3).to_dict())
 p('nodes: conversions chosen by WC-mean',conv(wm),'maximin',conv(wc),'minimax-regret',conv(mr),'agreement regret/WC-mean',round((mr==wm).mean()*100,2))
@@ -66,14 +69,14 @@ for c in CASES:
         f['fam']=f.current_technology.map(fam)
     idc=[x for x in ('vessel_id','aircraft_id') if x in f and f[x].notna().any()][0]
     z=f[f.fam!=foss].groupby(['operator_name',idc]).year.min(); cy[c]=z; allk=f.groupby(['operator_name',idc]).year.min()
-Y=pd.DataFrame(cy); p('first year on alternative, delay vs AN-Mix (assets converting in both):')
+Y=pd.DataFrame(cy); Y=Y[Y['AN-Mix']>=FIRST_YEAR]; p('first year on alternative, delay vs AN-Mix (assets converting in the period under AN-Mix):',len(Y))
 for c in CASES:
     d=(Y[c]-Y['AN-Mix']).dropna(); p('  ',c,'n',len(d),'mean delay',round(d.mean(),2),'| delayed assets',(d>0).sum(),'earlier',(d<0).sum(),'median delay if delayed',d[d>0].median(),'| converts in Mix not here',(Y['AN-Mix'].notna()&Y[c].isna()).sum())
 # alt share spread: with and without ExPol
 if True:
     A=pd.DataFrame({c:fleet(s,c).groupby('year').fam.apply(lambda x:(x!=foss).mean()*100) for c in CASES})
     five=[c for c in B if c!='AN-ExPol']
-    p(pd.DataFrame({'spread6':A[list(B)].max(axis=1)-A[list(B)].min(axis=1),'spread5':A[five].max(axis=1)-A[five].min(axis=1),'mean6':A[list(B)].mean(axis=1),'mean5':A[five].mean(axis=1),'HighDem':A['AN-HighDem'],'WCm':A['WC-mean'],'WCes':A['WC-ES'],'ExPol':A['AN-ExPol']}).loc[[2028,2030,2033,2034,2035,2036,2038,2040,2043,2044,2045,2046,2048,2050]].round(1).to_string())
+    p(pd.DataFrame({'spread6':A[list(B)].max(axis=1)-A[list(B)].min(axis=1),'spread5':A[five].max(axis=1)-A[five].min(axis=1),'mean6':A[list(B)].mean(axis=1),'mean5':A[five].mean(axis=1),'HighDem':A['AN-HighDem'],'WCm':A['WC-mean'],'WCes':A['WC-ES'],'ExPol':A['AN-ExPol']}).loc[[2030,2033,2034,2035,2036,2038,2040,2043,2044,2045,2046,2048,2050]].round(1).to_string())
 print('\n'.join(out))
 
 # --- 2. at AN-Mix conversions: new alternative vs new fossil, and vs keeping the incumbent
@@ -98,7 +101,7 @@ ag=[x for x in a if 'age' in x and 'years' in x]; print('age 2025',len(a),a[ag].
 
 # --- 3. how early replacements are, decision margins, WC-mean vs WC-ES 2050 differences
 s=sys.argv[1];K=['operator_name','asset_id','year'];foss='marine_diesel' if s=='maritime' else 'kerosene'
-for c in ['AN-Mix','AN-ExPol','WC-mean','WC-ES']:
+for c in CASES:
     f=load(s,c).drop_duplicates(K+['cand','scenario_id']);sel=f[f.selected_flag].drop_duplicates(K).set_index(K).cand
     a=pd.read_csv(path(s,c)+'aircraft.csv',low_memory=False)
     i='vessel_id' if 'vessel_id' in a and a.vessel_id.notna().any() else 'aircraft_id'
@@ -108,7 +111,7 @@ for c in ['AN-Mix','AN-ExPol','WC-mean','WC-ES']:
     con=f[f.action=='continue_current'].drop_duplicates(K).set_index(K).index
     L=[(k[2],ry.replacement_year.get((k[0],k[1],k[2]-1),np.nan)-k[2],k in con) for k in q.index]
     L=pd.DataFrame(L,columns=['y','rem','early']);e=L[L.early]
-    print(s,c,'conv',len(L),'early',len(e),'remaining life q',e.rem.quantile([.1,.25,.5,.75,.9]).tolist(),'n rem',e.rem.notna().sum(),'by period',{p:(int(len(g)),int(g.early.sum())) for p,g in L.groupby(pd.cut(L.y,[2024,2026,2030,2035,2040,2045,2050]).astype(str))})
+    print(s,c,'conv',len(L),'early',len(e),'remaining life q',e.rem.value_counts().to_dict(),'n rem',e.rem.notna().sum(),'by period',{p:(int(len(g)),int(g.early.sum())) for p,g in L.groupby(pd.cut(L.y,[FIRST_YEAR-1,2035,2040,2045,2050]).astype(str))})
     # winner-runner-up under decision's own expected npv
     if c=='AN-Mix':
         sc=pd.read_csv(path(s,c)+'ambiguity_decision_scores.csv');n=sc.drop_duplicates(['operator_name','asset_id','decision_year','decision_id'])
